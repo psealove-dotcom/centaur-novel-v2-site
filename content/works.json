@@ -1,0 +1,16 @@
+{
+  "format": "works/0",
+  "note": "작품 식별자와 정본 텍스트 레이어 파일을 잇는다. 인용 실재 검사가 이 표로 정본을 찾는다. content/sources 는 읽기 전용이라 이 표를 그 밖에 둔다.",
+  "works": {
+    "dokgachon": {
+      "title": "독가촌 풍경",
+      "canonical": "content/sources/set16.md",
+      "set_id": "2026-수능-독가촌풍경"
+    },
+    "golmokan": {
+      "title": "골목 안",
+      "canonical": "content/sources/set10.md",
+      "set_id": "2024-수능-골목안"
+    }
+  }
+}

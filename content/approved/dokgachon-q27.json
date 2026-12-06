@@ -1,0 +1,2471 @@
+{
+  "format": "question-bundle/0",
+  "work": "dokgachon",
+  "status": "approved",
+  "question": {
+    "number": 27,
+    "stem": "[A]에 대한 이해로 적절하지 않은 것은?",
+    "polarity": "negative",
+    "answer": 5,
+    "paper": "홀수형",
+    "points": "2점",
+    "bogi": null,
+    "scope": {
+      "kind": "지정 구간",
+      "label": "[A]",
+      "passage_segments": [
+        1,
+        2
+      ],
+      "basis": "사이트 구간 제목의 [A] 표기. 정본 레이어에는 [A] 괄선의 시작·끝 위치가 없다 2026-11-16 교사가 사이트 값(구간 1·2)으로 확정"
+    },
+    "source": [
+      {
+        "kind": "answer_key",
+        "ref": "content/sources/set16.md 문항 27",
+        "quote": "정답: ⑤ (출처: 평가원 정답표 홀수형 · 검토자 업로드)"
+      },
+      {
+        "kind": "site",
+        "ref": "QUESTIONS[27]"
+      },
+      {
+        "kind": "teacher",
+        "ref": "2026-11-16 교사 결정: 배점 2점, [A] = 구간 1·2(사이트 값으로 확정)"
+      }
+    ]
+  },
+  "annotations": [
+    {
+      "id": "dokgachon.a04",
+      "source_ref": "EXCERPTS[1][0].highlights[3]",
+      "span": "오랜만에 증오가 되살아나서",
+      "passage_segment": 1,
+      "tools": {
+        "primary": "07",
+        "secondary": []
+      },
+      "conditions": [
+        {
+          "tool": "07",
+          "key": "before",
+          "approved": [
+            {
+              "id": "dokgachon.a04.before.v1",
+              "label": "과거의 증오",
+              "accept": [
+                "과거의 증오"
+              ],
+              "source": [
+                {
+                  "kind": "card",
+                  "ref": "docs/reference/card_set16.md 3-1 도구 07",
+                  "quote": "온 씨의 압박으로 과거의 증오가 되살아나지만"
+                },
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[1][0].highlights[3].body",
+                  "quote": "허명두의 ‘증오’는 새로 생긴 감정이 아니라 되살아난 감정이다."
+                },
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[1][0].highlights[3].body",
+                  "quote": "인물의 감정을 단발적 반응이 아니라 과거 경험의 호출로 읽는다."
+                }
+              ]
+            }
+          ],
+          "misjudgments": [
+            {
+              "id": "dokgachon.a04.before.m1",
+              "label": "단발적 반응",
+              "accept": [
+                "단발적 반응",
+                "단발적인 반응"
+              ],
+              "trap": 11,
+              "rebuttal_span": "오랜만에 증오가 되살아나서",
+              "source": [
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[1][0].highlights[3].body",
+                  "quote": "인물의 감정을 단발적 반응이 아니라 과거 경험의 호출로 읽는다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tool": "07",
+          "key": "trigger",
+          "approved": [
+            {
+              "id": "dokgachon.a04.trigger.v1",
+              "label": "온 씨의 압박",
+              "accept": [
+                "온 씨의 압박",
+                "압박"
+              ],
+              "source": [
+                {
+                  "kind": "card",
+                  "ref": "docs/reference/card_set16.md 3-1 도구 07",
+                  "quote": "온 씨의 압박으로 과거의 증오가 되살아나지만"
+                }
+              ]
+            }
+          ],
+          "misjudgments": []
+        },
+        {
+          "tool": "07",
+          "key": "after",
+          "approved": [
+            {
+              "id": "dokgachon.a04.after.v1",
+              "label": "증오가 되살아남",
+              "accept": [
+                "증오가 되살아나",
+                "되살아난 감정",
+                "감정의 재현"
+              ],
+              "source": [
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[1][0].highlights[3].body",
+                  "quote": "허명두의 ‘증오’는 새로 생긴 감정이 아니라 되살아난 감정이다."
+                },
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[2][0].highlights[1].body — 다른 주석 a08의 해설(B3)",
+                  "quote": "감정의 재현(‘되살아나서’)과 억제(‘억누르며’)가 함께 나타나는 결"
+                }
+              ]
+            }
+          ],
+          "misjudgments": [
+            {
+              "id": "dokgachon.a04.after.m1",
+              "label": "새로 생긴 감정",
+              "accept": [
+                "새로 생긴 감정",
+                "새로 생긴 증오"
+              ],
+              "trap": 11,
+              "rebuttal_span": "오랜만에 증오가 되살아나서",
+              "source": [
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[1][0].highlights[3].body",
+                  "quote": "허명두의 ‘증오’는 새로 생긴 감정이 아니라 되살아난 감정이다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tool": "07",
+          "key": "change_type",
+          "approved": [],
+          "misjudgments": [],
+          "not_applicable": {
+            "reason": "기존 자료는 이 장면의 내면을 인식 변화가 아니라 감정의 재현·억제로 적었다(카드 3-1 도구 07 \"뚜렷한 인식 변화보다 감정 억제와 자기 합리화가 중심\", 사이트 \"새로 생긴 감정이 아니라 되살아난 감정\"). 도구상자 개념 07은 감정 변화와 인식 변화를 구별하라고 한다. 변화 유형 7종 가운데 이 구절의 값을 적은 자료는 없다.",
+            "source": [
+              {
+                "kind": "card",
+                "ref": "docs/reference/card_set16.md 3-1 도구 07",
+                "quote": "뚜렷한 인식 변화보다 감정 억제와 자기 합리화가 중심"
+              },
+              {
+                "kind": "toolbox",
+                "ref": "docs/reference/현대소설_서사_개념도구상자_v4_2.md 개념 07 헷갈리기 쉬운 점 1",
+                "quote": "모든 작품에 인식 변화가 있는 것은 아니다."
+              },
+              {
+                "kind": "toolbox",
+                "ref": "docs/reference/현대소설_서사_개념도구상자_v4_2.md 개념 07 헷갈리기 쉬운 점 2",
+                "quote": "감정 변화와 인식 변화를 구별한다."
+              },
+              {
+                "kind": "site",
+                "ref": "EXCERPTS[1][0].highlights[3].body",
+                "quote": "허명두의 ‘증오’는 새로 생긴 감정이 아니라 되살아난 감정이다."
+              }
+            ]
+          }
+        }
+      ],
+      "core_note": {
+        "text": "온 씨의 압박으로 허명두에게 과거의 증오가 되살아난다.",
+        "layers": [
+          "FACT",
+          "INFERENCE"
+        ],
+        "requires": [
+          "before",
+          "after"
+        ]
+      },
+      "extended_note": {
+        "source": {
+          "kind": "site",
+          "ref": "EXCERPTS[1][0].highlights[3].body"
+        },
+        "reveal": "after_question"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "question",
+          "text": "허명두의 증오에 대해, 이 장면 이전의 상태가 본문에 제시되어 있는가? 그 감정은 무엇을 계기로 나타나는가?"
+        },
+        {
+          "level": 2,
+          "type": "mark_span",
+          "span": "되살아나서"
+        },
+        {
+          "level": 3,
+          "type": "reveal",
+          "ref": "extended_note"
+        }
+      ],
+      "scope": "지정 구간",
+      "selected_by": [
+        "title_or_body",
+        "evidence_panel"
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "dokgachon.a05",
+      "source_ref": "EXCERPTS[1][0].highlights[4]",
+      "span": "서툰 짓은 하지 마시오",
+      "passage_segment": 1,
+      "tools": {
+        "primary": "06",
+        "secondary": []
+      },
+      "conditions": [
+        {
+          "tool": "06",
+          "key": "addressee",
+          "approved": [
+            {
+              "id": "dokgachon.a05.addressee.v1",
+              "label": "허명두",
+              "accept": [
+                "허명두",
+                "허 선생"
+              ],
+              "source": [
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[1][0].highlights[4].body",
+                  "quote": "온 씨는 허명두의 행위를 ‘서툰 짓’으로 평가한다."
+                },
+                {
+                  "kind": "canonical",
+                  "ref": "content/sources/set16.md 지문",
+                  "quote": "이봐요. 허 선생. 더 이상 서툰 짓은 하지 마시오."
+                }
+              ]
+            }
+          ],
+          "misjudgments": [
+            {
+              "id": "dokgachon.a05.addressee.m1",
+              "label": "독가촌 사람들",
+              "accept": [
+                "독가촌 사람들",
+                "마을 사람들"
+              ],
+              "trap": 11,
+              "rebuttal_span": "이봐요. 허 선생.",
+              "source": [
+                {
+                  "kind": "canonical",
+                  "ref": "content/sources/set16.md 지문",
+                  "quote": "이봐요. 허 선생. 더 이상 서툰 짓은 하지 마시오."
+                },
+                {
+                  "kind": "teacher",
+                  "ref": "2026-11-16 교사 지시: 필수 칸 사실형 오판 Claude 초안(2026-11-16 교사 승인)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tool": "06",
+          "key": "surface",
+          "approved": [
+            {
+              "id": "dokgachon.a05.surface.v1",
+              "label": "허명두의 행위를 ‘서툰 짓’으로 평가하고 같은 표현을 다시 씀",
+              "accept": [
+                "평가어의 반복"
+              ],
+              "source": [
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[1][0].highlights[4].body",
+                  "quote": "온 씨는 허명두의 행위를 ‘서툰 짓’으로 평가한다. 같은 표현이 “서툰 짓을 벌이려고 하다가는”에서 다시 등장 — 평가어의 반복으로"
+                }
+              ]
+            }
+          ],
+          "misjudgments": [
+            {
+              "id": "dokgachon.a05.surface.m1",
+              "label": "허명두가 8·15 직후에 한 일을 물음",
+              "accept": [
+                "8·15 직후에 한 일",
+                "과거 행적을 물음"
+              ],
+              "trap": 11,
+              "rebuttal_span": "더 이상 서툰 짓은 하지 마시오",
+              "source": [
+                {
+                  "kind": "canonical",
+                  "ref": "content/sources/set16.md 지문",
+                  "quote": "더 이상 서툰 짓은 하지 마시오."
+                },
+                {
+                  "kind": "teacher",
+                  "ref": "2026-11-16 교사 지시: 필수 칸 사실형 오판 Claude 초안(2026-11-16 교사 승인)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tool": "06",
+          "key": "act",
+          "approved": [
+            {
+              "id": "dokgachon.a05.act.v1",
+              "label": "경고",
+              "accept": [
+                "경고"
+              ],
+              "source": [
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[1][0].highlights[4].body",
+                  "quote": "평가어의 반복으로 경고의 강도를 끌어올리는 발화 전략."
+                },
+                {
+                  "kind": "card",
+                  "ref": "docs/reference/card_set16.md 문항 1 함정 선지 분석",
+                  "quote": "평가 반복 경고(④) 적절"
+                }
+              ]
+            }
+          ],
+          "misjudgments": [
+            {
+              "id": "dokgachon.a05.act.m1",
+              "label": "질문",
+              "accept": [
+                "질문",
+                "물음"
+              ],
+              "trap": 11,
+              "rebuttal_span": "서툰 짓은 하지 마시오",
+              "source": [
+                {
+                  "kind": "card",
+                  "ref": "카드 06 '읽는 법' 3(도구 조건 틀 act 어휘)",
+                  "quote": "질문·요청·명령·경고·비난·해명·회피·설득·결심 표명"
+                },
+                {
+                  "kind": "teacher",
+                  "ref": "2026-11-16 교사 지시: 필수 칸 사실형 오판 Claude 초안(2026-11-16 교사 승인)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tool": "06",
+          "key": "response",
+          "approved": [
+            {
+              "id": "dokgachon.a05.response.v1",
+              "label": "허명두가 정면으로 응수함",
+              "accept": [
+                "정면 응수",
+                "정면으로 응수",
+                "응수"
+              ],
+              "source": [
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[2][0].highlights[0].body — 다른 주석 a07의 해설(B3)",
+                  "quote": "온 씨의 협박·경고가 끝난 직후, 허명두는 ‘하나도 무섭지 않으니 해보라’며 정면으로 응수한다."
+                },
+                {
+                  "kind": "card",
+                  "ref": "docs/reference/card_set16.md 문항 1 정답 근거",
+                  "quote": "허명두는 온 씨의 압박에 \"협박은 하나도 무섭지 않으니 어디 한번 해볼 대로 해보라지\"로 정면 응수"
+                }
+              ]
+            }
+          ],
+          "misjudgments": [
+            {
+              "id": "dokgachon.a05.response.m1",
+              "label": "허명두가 에둘러 말하여 상대의 관심을 다른 곳으로 돌림",
+              "accept": [
+                "에둘러 말하여",
+                "에두름",
+                "관심을 다른 곳으로 돌림",
+                "관심 전환"
+              ],
+              "trap": 10,
+              "rebuttal_span": "어디 한번 해볼 대로 해보라지",
+              "source": [
+                {
+                  "kind": "card",
+                  "ref": "docs/reference/card_set16.md 문항 1 함정 선지 분석",
+                  "quote": "⑤ 함정 유형: #10 앞절 옳음·뒷절 틀림"
+                },
+                {
+                  "kind": "card",
+                  "ref": "docs/reference/card_set16.md 문항 1 정답 근거",
+                  "quote": "에둘러 말하거나 관심을 다른 곳으로 돌리지 않았다. 앞절(온 씨의 공격적 태도)은 참, 뒷절(에두름·관심 전환)이 거짓."
+                },
+                {
+                  "kind": "sol",
+                  "ref": "QUESTIONS[27].sol",
+                  "quote": "‘에둘러 말하여 관심을 다른 곳으로 돌렸다’는 본문과 충돌(앞절 옳음+뒷절 틀림)."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "core_note": {
+        "text": "온 씨는 허명두에게 그의 행위를 ‘서툰 짓’이라 평가하는 말을 거듭 쓰며 경고한다.",
+        "layers": [
+          "FACT",
+          "INFERENCE"
+        ],
+        "requires": [
+          "addressee",
+          "surface",
+          "act"
+        ]
+      },
+      "extended_note": {
+        "source": {
+          "kind": "site",
+          "ref": "EXCERPTS[1][0].highlights[4].body"
+        },
+        "reveal": "after_question"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "question",
+          "text": "온 씨는 누구에게 이 말을 하며, 이 말로 무엇을 하려 하는가?"
+        },
+        {
+          "level": 2,
+          "type": "mark_span",
+          "span": "서툰 짓을 벌이려고 하다가는"
+        },
+        {
+          "level": 3,
+          "type": "reveal",
+          "ref": "extended_note"
+        }
+      ],
+      "scope": "지정 구간",
+      "selected_by": [
+        "title_or_body",
+        "evidence_panel"
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "dokgachon.a06",
+      "source_ref": "EXCERPTS[1][0].highlights[5]",
+      "span": "당신이 무슨 짓을 꾸미고 있는지 다들 알고 있소",
+      "passage_segment": 1,
+      "tools": {
+        "primary": "06",
+        "secondary": []
+      },
+      "conditions": [
+        {
+          "tool": "06",
+          "key": "addressee",
+          "approved": [
+            {
+              "id": "dokgachon.a06.addressee.v1",
+              "label": "허명두",
+              "accept": [
+                "허명두",
+                "허 선생"
+              ],
+              "source": [
+                {
+                  "kind": "card",
+                  "ref": "docs/reference/card_set16.md 발췌 2 분석",
+                  "quote": "온 씨가 ⓑ를 듣고 허명두를 찾아가 대화를 나누면서 확인하거나 판단한 내용(\"무슨 짓을 꾸미고 있는지 다들 알고 있소\")"
+                },
+                {
+                  "kind": "canonical",
+                  "ref": "content/sources/set16.md 지문",
+                  "quote": "이봐요. 허 선생."
+                }
+              ]
+            }
+          ],
+          "misjudgments": []
+        },
+        {
+          "tool": "06",
+          "key": "surface",
+          "approved": [
+            {
+              "id": "dokgachon.a06.surface.v1",
+              "label": "단순한 의심이 아니라 ‘다들 알고 있다’는 확정형으로 말함",
+              "accept": [
+                "확정형"
+              ],
+              "source": [
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[1][0].highlights[5].body",
+                  "quote": "온 씨는 단순한 의심이 아니라 ‘다들 알고 있다’는 확정형으로 말한다."
+                }
+              ]
+            }
+          ],
+          "misjudgments": [
+            {
+              "id": "dokgachon.a06.surface.m1",
+              "label": "단순한 의심",
+              "accept": [
+                "단순한 의심",
+                "의심"
+              ],
+              "trap": 11,
+              "rebuttal_span": "다들 알고 있소",
+              "source": [
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[1][0].highlights[5].body",
+                  "quote": "온 씨는 단순한 의심이 아니라 ‘다들 알고 있다’는 확정형으로 말한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tool": "06",
+          "key": "act",
+          "approved": [
+            {
+              "id": "dokgachon.a06.act.v1",
+              "label": "경고·압박",
+              "accept": [
+                "경고",
+                "압박"
+              ],
+              "source": [
+                {
+                  "kind": "card",
+                  "ref": "docs/reference/card_set16.md 3-1 도구 06",
+                  "quote": "온 씨 \"당신이 무슨 짓을 꾸미고 있는지 다들 알고 있소\" — 경고·압박의 발화"
+                },
+                {
+                  "kind": "card",
+                  "ref": "docs/reference/card_set16.md 발췌 1 분석",
+                  "quote": "온 씨의 \"다들 알고 있소\"·경고는 공동체의 감시·압박을"
+                }
+              ]
+            }
+          ],
+          "misjudgments": []
+        },
+        {
+          "tool": "06",
+          "key": "response",
+          "approved": [
+            {
+              "id": "dokgachon.a06.response.v1",
+              "label": "허명두가 정면으로 응수함",
+              "accept": [
+                "정면 응수",
+                "정면으로 응수",
+                "응수"
+              ],
+              "source": [
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[2][0].highlights[0].body — 다른 주석 a07의 해설(B3)",
+                  "quote": "온 씨의 협박·경고가 끝난 직후, 허명두는 ‘하나도 무섭지 않으니 해보라’며 정면으로 응수한다."
+                },
+                {
+                  "kind": "card",
+                  "ref": "docs/reference/card_set16.md 3-3 도구 간 연결",
+                  "quote": "06 ↔ 08 | 발화의 압박이 갈등을 표면화 | 온 씨 경고 ↔ 허명두 응수"
+                }
+              ]
+            }
+          ],
+          "misjudgments": [
+            {
+              "id": "dokgachon.a06.response.m1",
+              "label": "허명두가 에둘러 말하여 상대의 관심을 다른 곳으로 돌림",
+              "accept": [
+                "에둘러 말하여",
+                "에두름",
+                "관심을 다른 곳으로 돌림",
+                "관심 전환"
+              ],
+              "trap": 10,
+              "rebuttal_span": "어디 한번 해볼 대로 해보라지",
+              "source": [
+                {
+                  "kind": "card",
+                  "ref": "docs/reference/card_set16.md 문항 1 함정 선지 분석",
+                  "quote": "⑤ 함정 유형: #10 앞절 옳음·뒷절 틀림"
+                },
+                {
+                  "kind": "card",
+                  "ref": "docs/reference/card_set16.md 발췌 1 분석",
+                  "quote": "허명두의 \"협박은 하나도 무섭지 않으니\"는 정면 응수를 실행 — 27번 ⑤가 \"에둘러 말하여 관심을 돌림\"으로 왜곡하는 지점."
+                },
+                {
+                  "kind": "sol",
+                  "ref": "QUESTIONS[27].sol",
+                  "quote": "‘에둘러 말하여 관심을 다른 곳으로 돌렸다’는 본문과 충돌(앞절 옳음+뒷절 틀림)."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "core_note": {
+        "text": "온 씨는 허명두에게 ‘다들 알고 있다’는 확정형으로 말하며 경고·압박한다.",
+        "layers": [
+          "FACT",
+          "INFERENCE"
+        ],
+        "requires": [
+          "surface"
+        ]
+      },
+      "extended_note": {
+        "source": {
+          "kind": "site",
+          "ref": "EXCERPTS[1][0].highlights[5].body"
+        },
+        "reveal": "after_question"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "question",
+          "text": "온 씨는 상대가 하는 일에 대해 무엇을 어떤 말투로 말하며, 이 말로 무엇을 하려 하는가?"
+        },
+        {
+          "level": 2,
+          "type": "mark_span",
+          "span": "다들 알고 있소"
+        },
+        {
+          "level": 3,
+          "type": "reveal",
+          "ref": "extended_note"
+        }
+      ],
+      "scope": "지정 구간",
+      "selected_by": [
+        "title_or_body",
+        "evidence_panel"
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "dokgachon.a07",
+      "source_ref": "EXCERPTS[2][0].highlights[0]",
+      "span": "어디 한번 해볼 대로 해보라지",
+      "passage_segment": 2,
+      "tools": {
+        "primary": "06",
+        "secondary": []
+      },
+      "conditions": [
+        {
+          "tool": "06",
+          "key": "addressee",
+          "approved": [
+            {
+              "id": "dokgachon.a07.addressee.v1",
+              "label": "온 씨",
+              "accept": [
+                "온 씨"
+              ],
+              "source": [
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[2][0].highlights[0].body",
+                  "quote": "온 씨의 협박·경고가 끝난 직후, 허명두는"
+                }
+              ]
+            }
+          ],
+          "misjudgments": []
+        },
+        {
+          "tool": "06",
+          "key": "surface",
+          "approved": [
+            {
+              "id": "dokgachon.a07.surface.v1",
+              "label": "하나도 무섭지 않으니 해보라",
+              "accept": [
+                "하나도 무섭지 않으니 해보라",
+                "협박은 하나도 무섭지 않으니"
+              ],
+              "source": [
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[2][0].highlights[0].body",
+                  "quote": "‘하나도 무섭지 않으니 해보라’며"
+                },
+                {
+                  "kind": "card",
+                  "ref": "docs/reference/card_set16.md 3-1 도구 06",
+                  "quote": "허명두 \"협박은 하나도 무섭지 않으니\" — 정면 응수"
+                }
+              ]
+            }
+          ],
+          "misjudgments": [
+            {
+              "id": "dokgachon.a07.surface.m1",
+              "label": "협박이 두렵다고 말함",
+              "accept": [
+                "협박이 두렵다",
+                "두렵다"
+              ],
+              "trap": 11,
+              "rebuttal_span": "그런 협박은 하나도 무섭지 않으니",
+              "source": [
+                {
+                  "kind": "canonical",
+                  "ref": "content/sources/set16.md 지문",
+                  "quote": "그런 협박은 하나도 무섭지 않으니 어디 한번 해볼 대로 해보라지."
+                },
+                {
+                  "kind": "teacher",
+                  "ref": "2026-11-16 교사 지시: 필수 칸 사실형 오판 Claude 초안(2026-11-16 교사 승인)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tool": "06",
+          "key": "act",
+          "approved": [
+            {
+              "id": "dokgachon.a07.act.v1",
+              "label": "정면 응수",
+              "accept": [
+                "정면 응수",
+                "정면으로 응수",
+                "응수"
+              ],
+              "source": [
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[2][0].highlights[0].body",
+                  "quote": "정면으로 응수한다"
+                },
+                {
+                  "kind": "card",
+                  "ref": "docs/reference/card_set16.md 문항 1 정답 근거",
+                  "quote": "정면 응수"
+                }
+              ]
+            }
+          ],
+          "misjudgments": [
+            {
+              "id": "dokgachon.a07.act.m1",
+              "label": "에둘러 말하여 상대의 관심을 다른 곳으로 돌림",
+              "accept": [
+                "에둘러 말하여",
+                "에두름",
+                "관심을 다른 곳으로 돌림",
+                "관심 전환"
+              ],
+              "trap": 10,
+              "rebuttal_span": "어디 한번 해볼 대로 해보라지",
+              "source": [
+                {
+                  "kind": "card",
+                  "ref": "docs/reference/card_set16.md 문항 1 함정 선지 분석",
+                  "quote": "⑤ 함정 유형: #10 앞절 옳음·뒷절 틀림"
+                },
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[2][0].highlights[0].body",
+                  "quote": "에둘러 말하거나 관심을 다른 곳으로 돌리지 않는다"
+                },
+                {
+                  "kind": "card",
+                  "ref": "docs/reference/card_set16.md 문항 1 정답 근거",
+                  "quote": "뒷절(에두름·관심 전환)이 거짓."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tool": "06",
+          "key": "response",
+          "approved": [
+            {
+              "id": "dokgachon.a07.response.v1",
+              "label": "온 씨가 일어서며 같은 경고를 되풀이함",
+              "accept": [
+                "재경고",
+                "다시 한 번 반복"
+              ],
+              "source": [
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[2][0].highlights[2].title — 다른 주석 a09의 해설(B3)",
+                  "quote": "온 씨의 재경고 — 같은 말의 반복"
+                },
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[2][0].highlights[2].body — 다른 주석 a09의 해설(B3)",
+                  "quote": "온 씨는 일어서면서 ‘당신 같은 사람이 날뛰던 시대는 지나가고 있다’는 말을 다시 한 번 반복한다."
+                },
+                {
+                  "kind": "canonical",
+                  "ref": "content/sources/set16.md 지문",
+                  "quote": "허명두 씨는 증오를 억누르며 말했는데 온 씨도 거연히 일어났다."
+                }
+              ]
+            }
+          ],
+          "misjudgments": [
+            {
+              "id": "dokgachon.a07.response.m1",
+              "label": "온 씨의 관심이 다른 곳으로 돌려짐",
+              "accept": [
+                "관심이 다른 곳으로 돌려짐",
+                "관심이 돌려짐",
+                "관심이 다른 곳으로 감"
+              ],
+              "trap": 10,
+              "rebuttal_span": "내가 한 말 명심하시오",
+              "source": [
+                {
+                  "kind": "card",
+                  "ref": "docs/reference/card_set16.md 문항 1 정답 근거",
+                  "quote": "에둘러 말하거나 관심을 다른 곳으로 돌리지 않았다."
+                },
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[2][0].highlights[0].body",
+                  "quote": "에둘러 말하거나 관심을 다른 곳으로 돌리지 않는다."
+                },
+                {
+                  "kind": "sol",
+                  "ref": "QUESTIONS[27].sol",
+                  "quote": "‘에둘러 말하여 관심을 다른 곳으로 돌렸다’는 본문과 충돌(앞절 옳음+뒷절 틀림)."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "core_note": {
+        "text": "허명두는 온 씨에게 하나도 무섭지 않으니 해 보라고 말하며 정면으로 응수하고, 온 씨는 일어서며 같은 경고를 되풀이한다.",
+        "layers": [
+          "FACT",
+          "INFERENCE"
+        ],
+        "requires": [
+          "surface",
+          "act",
+          "response"
+        ]
+      },
+      "extended_note": {
+        "source": {
+          "kind": "site",
+          "ref": "EXCERPTS[2][0].highlights[0].body"
+        },
+        "reveal": "after_question"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "question",
+          "text": "온 씨의 말이 끝난 직후, 허명두는 이 말로 무엇을 하려 하는가? 온 씨는 이에 실제로 어떻게 반응하는가?"
+        },
+        {
+          "level": 2,
+          "type": "mark_span",
+          "span": "그런 협박은 하나도 무섭지 않으니"
+        },
+        {
+          "level": 3,
+          "type": "reveal",
+          "ref": "extended_note"
+        }
+      ],
+      "scope": "지정 구간",
+      "selected_by": [
+        "title_or_body",
+        "evidence_panel"
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "dokgachon.a08",
+      "source_ref": "EXCERPTS[2][0].highlights[1]",
+      "span": "증오를 억누르며",
+      "passage_segment": 2,
+      "tools": {
+        "primary": "07",
+        "secondary": []
+      },
+      "conditions": [
+        {
+          "tool": "07",
+          "key": "before",
+          "approved": [
+            {
+              "id": "dokgachon.a08.before.v1",
+              "label": "되살아난 증오",
+              "accept": [
+                "되살아난 증오"
+              ],
+              "source": [
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[2][0].highlights[1].body",
+                  "quote": "허명두는 되살아난 증오를 이 대목에서 억누르며 말한다."
+                },
+                {
+                  "kind": "card",
+                  "ref": "docs/reference/card_set16.md 발췌 1 분석",
+                  "quote": "\"증오가 되살아나서\"→\"증오를 억누르며\""
+                }
+              ]
+            }
+          ],
+          "misjudgments": [
+            {
+              "id": "dokgachon.a08.before.m1",
+              "label": "새로 생긴 증오",
+              "accept": [
+                "새로 생긴 증오",
+                "새로 생긴 감정"
+              ],
+              "trap": 11,
+              "rebuttal_span": "오랜만에 증오가 되살아나서",
+              "source": [
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[1][0].highlights[3].body — 다른 주석 a04의 해설(B3)",
+                  "quote": "허명두의 ‘증오’는 새로 생긴 감정이 아니라 되살아난 감정이다."
+                },
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[2][0].highlights[1].body",
+                  "quote": "허명두는 되살아난 증오를 이 대목에서 억누르며 말한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tool": "07",
+          "key": "after",
+          "approved": [
+            {
+              "id": "dokgachon.a08.after.v1",
+              "label": "억눌린 적의",
+              "accept": [
+                "억눌린 적의",
+                "감정 억제",
+                "억제"
+              ],
+              "source": [
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[2][0].highlights[1].title",
+                  "quote": "억눌린 적의"
+                },
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[2][0].highlights[1].body",
+                  "quote": "감정의 재현(‘되살아나서’)과 억제(‘억누르며’)가 함께 나타나는 결"
+                },
+                {
+                  "kind": "card",
+                  "ref": "docs/reference/card_set16.md 3-1 도구 07",
+                  "quote": "뚜렷한 인식 변화보다 감정 억제와 자기 합리화가 중심"
+                }
+              ]
+            }
+          ],
+          "misjudgments": [
+            {
+              "id": "dokgachon.a08.after.m1",
+              "label": "뚜렷한 인식 변화",
+              "accept": [
+                "뚜렷한 인식 변화",
+                "인식 변화",
+                "인식의 변화"
+              ],
+              "trap": 3,
+              "rebuttal_span": "증오를 억누르며",
+              "source": [
+                {
+                  "kind": "card",
+                  "ref": "docs/reference/card_set16.md 3-1 도구 07",
+                  "quote": "뚜렷한 인식 변화보다 감정 억제와 자기 합리화가 중심"
+                },
+                {
+                  "kind": "toolbox",
+                  "ref": "docs/reference/현대소설_서사_개념도구상자_v4_2.md 개념 07 헷갈리기 쉬운 점 2",
+                  "quote": "감정 변화와 인식 변화를 구별한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tool": "07",
+          "key": "change_type",
+          "approved": [],
+          "misjudgments": [],
+          "not_applicable": {
+            "reason": "기존 자료는 이 장면의 내면을 인식 변화가 아니라 감정의 억제로 적었다(카드 3-1 도구 07 \"뚜렷한 인식 변화보다 감정 억제와 자기 합리화가 중심\", 사이트 \"감정의 재현(‘되살아나서’)과 억제(‘억누르며’)가 함께 나타나는 결\"). 도구상자 개념 07은 감정 변화와 인식 변화를 구별하라고 한다. 변화 유형 7종 가운데 이 구절의 값을 적은 자료는 없다.",
+            "source": [
+              {
+                "kind": "card",
+                "ref": "docs/reference/card_set16.md 3-1 도구 07",
+                "quote": "뚜렷한 인식 변화보다 감정 억제와 자기 합리화가 중심"
+              },
+              {
+                "kind": "toolbox",
+                "ref": "docs/reference/현대소설_서사_개념도구상자_v4_2.md 개념 07 헷갈리기 쉬운 점 1",
+                "quote": "모든 작품에 인식 변화가 있는 것은 아니다."
+              },
+              {
+                "kind": "toolbox",
+                "ref": "docs/reference/현대소설_서사_개념도구상자_v4_2.md 개념 07 헷갈리기 쉬운 점 2",
+                "quote": "감정 변화와 인식 변화를 구별한다."
+              },
+              {
+                "kind": "site",
+                "ref": "EXCERPTS[2][0].highlights[1].body",
+                "quote": "감정의 재현(‘되살아나서’)과 억제(‘억누르며’)가 함께 나타나는 결"
+              }
+            ]
+          }
+        },
+        {
+          "tool": "07",
+          "key": "action",
+          "approved": [
+            {
+              "id": "dokgachon.a08.action.v1",
+              "label": "증오를 억누르고 응수함",
+              "accept": [
+                "억누르고 응수",
+                "응수",
+                "억누르며 말한다"
+              ],
+              "source": [
+                {
+                  "kind": "card",
+                  "ref": "docs/reference/card_set16.md 3-1 도구 07",
+                  "quote": "과거의 증오가 되살아나지만 이를 억누르고 응수한다(\"증오를 억누르며\")."
+                },
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[2][0].highlights[1].body",
+                  "quote": "허명두는 되살아난 증오를 이 대목에서 억누르며 말한다."
+                }
+              ]
+            }
+          ],
+          "misjudgments": []
+        }
+      ],
+      "core_note": {
+        "text": "허명두는 되살아난 증오를 억누른다.",
+        "layers": [
+          "FACT",
+          "INFERENCE"
+        ],
+        "requires": [
+          "before",
+          "after"
+        ]
+      },
+      "extended_note": {
+        "source": {
+          "kind": "site",
+          "ref": "EXCERPTS[2][0].highlights[1].body"
+        },
+        "reveal": "after_question"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "question",
+          "text": "허명두의 증오는 앞에서 어떤 상태로 제시되었고, 이 대목에서는 어떤 상태인가? 그 감정은 행동으로 어떻게 이어지는가?"
+        },
+        {
+          "level": 2,
+          "type": "mark_span",
+          "span": "오랜만에 증오가 되살아나서"
+        },
+        {
+          "level": 3,
+          "type": "reveal",
+          "ref": "extended_note"
+        }
+      ],
+      "scope": "지정 구간",
+      "selected_by": [
+        "title_or_body",
+        "evidence_panel"
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "dokgachon.a09",
+      "source_ref": "EXCERPTS[2][0].highlights[2]",
+      "span": "내가 한 말 명심하시오",
+      "passage_segment": 2,
+      "tools": {
+        "primary": "06",
+        "secondary": []
+      },
+      "conditions": [
+        {
+          "tool": "06",
+          "key": "addressee",
+          "approved": [
+            {
+              "id": "dokgachon.a09.addressee.v1",
+              "label": "허명두",
+              "accept": [
+                "허명두"
+              ],
+              "source": [
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[2][0].highlights[2].body",
+                  "quote": "이 반복된 문장은 뒤(㉤)에서 허명두가 곱씹는 대상이 된다."
+                },
+                {
+                  "kind": "canonical",
+                  "ref": "content/sources/set16.md 지문",
+                  "quote": "온 씨가 찾아와서 자신에게 하였던 말을 그가 곰곰 생각해 보는 것도 그 때문이었다."
+                }
+              ]
+            }
+          ],
+          "misjudgments": []
+        },
+        {
+          "tool": "06",
+          "key": "surface",
+          "approved": [
+            {
+              "id": "dokgachon.a09.surface.v1",
+              "label": "‘당신 같은 사람이 날뛰던 시대는 지나가고 있다’는 말을 다시 한 번 반복함",
+              "accept": [
+                "다시 한 번 반복",
+                "같은 말의 반복"
+              ],
+              "source": [
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[2][0].highlights[2].body",
+                  "quote": "온 씨는 일어서면서 ‘당신 같은 사람이 날뛰던 시대는 지나가고 있다’는 말을 다시 한 번 반복한다."
+                },
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[2][0].highlights[2].title",
+                  "quote": "온 씨의 재경고 — 같은 말의 반복"
+                }
+              ]
+            }
+          ],
+          "misjudgments": [
+            {
+              "id": "dokgachon.a09.surface.m1",
+              "label": "앞에서 하지 않은 새 요구를 덧붙임",
+              "accept": [
+                "새 요구",
+                "새로운 요구"
+              ],
+              "trap": 11,
+              "rebuttal_span": "당신 같은 사람이 날뛰던 시대는 서서히 지나가고 있다는 것을",
+              "source": [
+                {
+                  "kind": "canonical",
+                  "ref": "content/sources/set16.md 지문",
+                  "quote": "내가 한 말 명심하시오. 당신 같은 사람이 날뛰던 시대는 서서히 지나가고 있다는 것을."
+                },
+                {
+                  "kind": "teacher",
+                  "ref": "2026-11-16 교사 지시: 필수 칸 사실형 오판 Claude 초안(2026-11-16 교사 승인)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tool": "06",
+          "key": "act",
+          "approved": [
+            {
+              "id": "dokgachon.a09.act.v1",
+              "label": "경고",
+              "accept": [
+                "경고",
+                "재경고"
+              ],
+              "source": [
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[2][0].highlights[2].title",
+                  "quote": "온 씨의 재경고"
+                },
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[2][0].highlights[2].body",
+                  "quote": "처음 경고를 종결부에서 되풀이함으로써 발화의 무게를 남기고"
+                }
+              ]
+            }
+          ],
+          "misjudgments": [
+            {
+              "id": "dokgachon.a09.act.m1",
+              "label": "해명",
+              "accept": [
+                "해명"
+              ],
+              "trap": 11,
+              "rebuttal_span": "내가 한 말 명심하시오",
+              "source": [
+                {
+                  "kind": "card",
+                  "ref": "카드 06 '읽는 법' 3(도구 조건 틀 act 어휘)",
+                  "quote": "질문·요청·명령·경고·비난·해명·회피·설득·결심 표명"
+                },
+                {
+                  "kind": "teacher",
+                  "ref": "2026-11-16 교사 지시: 필수 칸 사실형 오판 Claude 초안(2026-11-16 교사 승인)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tool": "06",
+          "key": "response",
+          "approved": [
+            {
+              "id": "dokgachon.a09.response.v1",
+              "label": "허명두가 뒤에서 이 말을 곱씹음",
+              "accept": [
+                "곱씹는",
+                "곰곰 생각"
+              ],
+              "source": [
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[2][0].highlights[2].body",
+                  "quote": "이 반복된 문장은 뒤(㉤)에서 허명두가 곱씹는 대상이 된다."
+                },
+                {
+                  "kind": "canonical",
+                  "ref": "content/sources/set16.md 지문",
+                  "quote": "온 씨가 찾아와서 자신에게 하였던 말을 그가 곰곰 생각해 보는 것도 그 때문이었다."
+                }
+              ]
+            }
+          ],
+          "misjudgments": []
+        }
+      ],
+      "core_note": {
+        "text": "온 씨는 일어서며 허명두에게 앞서 한 말을 다시 한 번 되풀이하여 경고하고, 허명두는 뒤에 이 말을 곱씹는다.",
+        "layers": [
+          "FACT",
+          "INFERENCE"
+        ],
+        "requires": [
+          "surface",
+          "act"
+        ]
+      },
+      "extended_note": {
+        "source": {
+          "kind": "site",
+          "ref": "EXCERPTS[2][0].highlights[2].body"
+        },
+        "reveal": "after_question"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "question",
+          "text": "온 씨는 일어서며 이 말로 무엇을 하려 하는가? 앞에서 한 말과 견주어 보고, 상대가 이 말을 실제로 어떻게 받아들이는지도 찾아보자."
+        },
+        {
+          "level": 2,
+          "type": "mark_span",
+          "span": "당신 같은 사람들이 날뛰던 시대는 서서히 지나가고 있는 거요"
+        },
+        {
+          "level": 3,
+          "type": "reveal",
+          "ref": "extended_note"
+        }
+      ],
+      "scope": "출제 지문",
+      "selected_by": [
+        "evidence_panel"
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "dokgachon.a25",
+      "source_ref": "teacher:2026-11-16(사이트 하이라이트 없음)",
+      "span": "선생께서는 8․15 직후에 무슨 청년당 일에",
+      "passage_segment": 1,
+      "tools": {
+        "primary": "06",
+        "secondary": []
+      },
+      "conditions": [
+        {
+          "tool": "06",
+          "key": "addressee",
+          "approved": [
+            {
+              "id": "dokgachon.a25.addressee.v1",
+              "label": "허명두",
+              "accept": [
+                "허명두",
+                "허 선생"
+              ],
+              "source": [
+                {
+                  "kind": "canonical",
+                  "ref": "content/sources/set16.md 지문",
+                  "quote": "“실례지만 선생께서는 8․15 직후에 무슨 청년당 일에……?”"
+                },
+                {
+                  "kind": "teacher",
+                  "ref": "2026-11-16 교사 지시: 선지 ①의 질문 장면 주석 Claude 초안(2026-11-16 교사 승인). 사이트 하이라이트 없음"
+                }
+              ]
+            }
+          ],
+          "misjudgments": [
+            {
+              "id": "dokgachon.a25.addressee.m1",
+              "label": "독가촌 사람들",
+              "accept": [
+                "독가촌 사람들",
+                "마을 사람들"
+              ],
+              "trap": 11,
+              "rebuttal_span": "실례지만 선생께서는",
+              "source": [
+                {
+                  "kind": "canonical",
+                  "ref": "content/sources/set16.md 지문",
+                  "quote": "“실례지만 선생께서는 8․15 직후에 무슨 청년당 일에……?”"
+                },
+                {
+                  "kind": "teacher",
+                  "ref": "2026-11-16 교사 지시: 필수 칸 사실형 오판 Claude 초안(2026-11-16 교사 승인)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tool": "06",
+          "key": "surface",
+          "approved": [
+            {
+              "id": "dokgachon.a25.surface.v1",
+              "label": "8·15 직후 청년당 일을 했는지 말끝을 흐리며 물음",
+              "accept": [
+                "청년당",
+                "8·15 직후"
+              ],
+              "source": [
+                {
+                  "kind": "canonical",
+                  "ref": "content/sources/set16.md 지문",
+                  "quote": "“실례지만 선생께서는 8․15 직후에 무슨 청년당 일에……?”"
+                },
+                {
+                  "kind": "teacher",
+                  "ref": "2026-11-16 교사 지시: 선지 ①의 질문 장면 주석 Claude 초안(2026-11-16 교사 승인). 사이트 하이라이트 없음"
+                }
+              ]
+            }
+          ],
+          "misjudgments": []
+        },
+        {
+          "tool": "06",
+          "key": "act",
+          "approved": [
+            {
+              "id": "dokgachon.a25.act.v1",
+              "label": "질문",
+              "accept": [
+                "질문",
+                "물음"
+              ],
+              "source": [
+                {
+                  "kind": "card",
+                  "ref": "docs/reference/card_set16.md 문항 1 함정 선지 분석",
+                  "quote": "①~④: [A] 대화의 사실 판정 — 질문 주고받기(①)·불쾌·과거 감정(②)·짐작 확인(③)·평가 반복 경고(④) 적절"
+                },
+                {
+                  "kind": "teacher",
+                  "ref": "2026-11-16 교사 지시: 선지 ①의 질문 장면 주석 Claude 초안(2026-11-16 교사 승인). 사이트 하이라이트 없음"
+                }
+              ]
+            }
+          ],
+          "misjudgments": [
+            {
+              "id": "dokgachon.a25.act.m1",
+              "label": "경고",
+              "accept": [
+                "경고"
+              ],
+              "trap": 11,
+              "rebuttal_span": "무슨 청년당 일에",
+              "source": [
+                {
+                  "kind": "card",
+                  "ref": "카드 06 '읽는 법' 3(도구 조건 틀 act 어휘)",
+                  "quote": "질문·요청·명령·경고·비난·해명·회피·설득·결심 표명"
+                },
+                {
+                  "kind": "teacher",
+                  "ref": "2026-11-16 교사 지시: 필수 칸 사실형 오판 Claude 초안(2026-11-16 교사 승인)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tool": "06",
+          "key": "response",
+          "approved": [
+            {
+              "id": "dokgachon.a25.response.v1",
+              "label": "허명두가 그때 날뛴 이들을 ‘못난 것들’이라 답하자 온 씨가 ‘역시 그러셨구만’ 하고 받음",
+              "accept": [
+                "역시 그러셨구만",
+                "못난 것들"
+              ],
+              "source": [
+                {
+                  "kind": "canonical",
+                  "ref": "content/sources/set16.md 지문",
+                  "quote": "“8ㆍ15 직후라? 그때 참 별의별 못난 것들이 제 세상 만났다고 착각하며 날뛰었지요.” “역시 그러셨구만.”"
+                },
+                {
+                  "kind": "card",
+                  "ref": "docs/reference/card_set16.md 문항 1 함정 선지 분석",
+                  "quote": "①~④: [A] 대화의 사실 판정 — 질문 주고받기(①)·불쾌·과거 감정(②)·짐작 확인(③)·평가 반복 경고(④) 적절"
+                },
+                {
+                  "kind": "teacher",
+                  "ref": "2026-11-16 교사 지시: 선지 ①의 질문 장면 주석 Claude 초안(2026-11-16 교사 승인). 사이트 하이라이트 없음"
+                }
+              ]
+            }
+          ],
+          "misjudgments": [
+            {
+              "id": "dokgachon.a25.response.m1",
+              "label": "허명두가 대답하지 않고 화제를 돌림",
+              "accept": [
+                "대답하지 않음",
+                "화제를 돌림"
+              ],
+              "trap": 11,
+              "rebuttal_span": "그때 참 별의별 못난 것들이 제 세상",
+              "source": [
+                {
+                  "kind": "canonical",
+                  "ref": "content/sources/set16.md 지문",
+                  "quote": "“8ㆍ15 직후라? 그때 참 별의별 못난 것들이 제 세상 만났다고 착각하며 날뛰었지요.”"
+                },
+                {
+                  "kind": "teacher",
+                  "ref": "2026-11-16 교사 지시: 필수 칸 사실형 오판 Claude 초안(2026-11-16 교사 승인)"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "core_note": {
+        "text": "온 씨는 허명두에게 8·15 직후 청년당 일을 했는지 묻고, 허명두가 그때 날뛴 이들을 ‘못난 것들’이라 답하자 ‘역시 그러셨구만’ 하고 받는다.",
+        "layers": [
+          "FACT"
+        ],
+        "requires": [
+          "addressee",
+          "act",
+          "response"
+        ]
+      },
+      "extended_note": {
+        "source": {
+          "kind": "card",
+          "ref": "docs/reference/card_set16.md 문항 1 함정 선지 분석",
+          "quote": "①~④: [A] 대화의 사실 판정 — 질문 주고받기(①)·불쾌·과거 감정(②)·짐작 확인(③)·평가 반복 경고(④) 적절"
+        },
+        "reveal": "after_question"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "question",
+          "text": "온 씨는 누구에게 무엇을 묻는가? 상대의 답을 들은 온 씨는 어떻게 말하는가?"
+        },
+        {
+          "level": 2,
+          "type": "mark_span",
+          "span": "역시 그러셨구만"
+        },
+        {
+          "level": 3,
+          "type": "reveal",
+          "ref": "extended_note"
+        }
+      ],
+      "scope": "지정 구간",
+      "selected_by": [
+        "teacher"
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "dokgachon.a26",
+      "source_ref": "teacher:2026-11-16(사이트 하이라이트 없음)",
+      "span": "왜? 나를 본 적이라도?",
+      "passage_segment": 1,
+      "tools": {
+        "primary": "06",
+        "secondary": []
+      },
+      "conditions": [
+        {
+          "tool": "06",
+          "key": "addressee",
+          "approved": [
+            {
+              "id": "dokgachon.a26.addressee.v1",
+              "label": "온 씨",
+              "accept": [
+                "온 씨"
+              ],
+              "source": [
+                {
+                  "kind": "canonical",
+                  "ref": "content/sources/set16.md 지문",
+                  "quote": "“왜? 나를 본 적이라도?”"
+                },
+                {
+                  "kind": "teacher",
+                  "ref": "2026-11-16 교사 지시: 선지 ①의 질문 장면 주석 Claude 초안(2026-11-16 교사 승인). 사이트 하이라이트 없음"
+                }
+              ]
+            }
+          ],
+          "misjudgments": []
+        },
+        {
+          "tool": "06",
+          "key": "surface",
+          "approved": [
+            {
+              "id": "dokgachon.a26.surface.v1",
+              "label": "자신을 본 적이 있는지 되물음",
+              "accept": [
+                "본 적이라도",
+                "되물음"
+              ],
+              "source": [
+                {
+                  "kind": "canonical",
+                  "ref": "content/sources/set16.md 지문",
+                  "quote": "“왜? 나를 본 적이라도?”"
+                },
+                {
+                  "kind": "teacher",
+                  "ref": "2026-11-16 교사 지시: 선지 ①의 질문 장면 주석 Claude 초안(2026-11-16 교사 승인). 사이트 하이라이트 없음"
+                }
+              ]
+            }
+          ],
+          "misjudgments": []
+        },
+        {
+          "tool": "06",
+          "key": "act",
+          "approved": [
+            {
+              "id": "dokgachon.a26.act.v1",
+              "label": "질문",
+              "accept": [
+                "질문",
+                "물음"
+              ],
+              "source": [
+                {
+                  "kind": "card",
+                  "ref": "docs/reference/card_set16.md 문항 1 함정 선지 분석",
+                  "quote": "①~④: [A] 대화의 사실 판정 — 질문 주고받기(①)·불쾌·과거 감정(②)·짐작 확인(③)·평가 반복 경고(④) 적절"
+                },
+                {
+                  "kind": "teacher",
+                  "ref": "2026-11-16 교사 지시: 선지 ①의 질문 장면 주석 Claude 초안(2026-11-16 교사 승인). 사이트 하이라이트 없음"
+                }
+              ]
+            }
+          ],
+          "misjudgments": [
+            {
+              "id": "dokgachon.a26.act.m1",
+              "label": "해명",
+              "accept": [
+                "해명"
+              ],
+              "trap": 11,
+              "rebuttal_span": "나를 본 적이라도?",
+              "source": [
+                {
+                  "kind": "card",
+                  "ref": "카드 06 '읽는 법' 3(도구 조건 틀 act 어휘)",
+                  "quote": "질문·요청·명령·경고·비난·해명·회피·설득·결심 표명"
+                },
+                {
+                  "kind": "teacher",
+                  "ref": "2026-11-16 교사 지시: 필수 칸 사실형 오판 Claude 초안(2026-11-16 교사 승인)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tool": "06",
+          "key": "response",
+          "approved": [
+            {
+              "id": "dokgachon.a26.response.v1",
+              "label": "온 씨가 많이 보았고 지금도 보고 있다고 답한 뒤 경고로 넘어감",
+              "accept": [
+                "많이 보았지요",
+                "지금도 많이 보고"
+              ],
+              "source": [
+                {
+                  "kind": "canonical",
+                  "ref": "content/sources/set16.md 지문",
+                  "quote": "“많이 보았지요. 지금도 많이 보고 있고, 이봐요. 허 선생."
+                },
+                {
+                  "kind": "teacher",
+                  "ref": "2026-11-16 교사 지시: 선지 ①의 질문 장면 주석 Claude 초안(2026-11-16 교사 승인). 사이트 하이라이트 없음"
+                }
+              ]
+            }
+          ],
+          "misjudgments": [
+            {
+              "id": "dokgachon.a26.response.m1",
+              "label": "온 씨가 대답을 피함",
+              "accept": [
+                "대답을 피함",
+                "회피"
+              ],
+              "trap": 11,
+              "rebuttal_span": "많이 보았지요",
+              "source": [
+                {
+                  "kind": "canonical",
+                  "ref": "content/sources/set16.md 지문",
+                  "quote": "“많이 보았지요. 지금도 많이 보고 있고, 이봐요. 허 선생."
+                },
+                {
+                  "kind": "teacher",
+                  "ref": "2026-11-16 교사 지시: 필수 칸 사실형 오판 Claude 초안(2026-11-16 교사 승인)"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "core_note": {
+        "text": "허명두는 온 씨에게 자신을 본 적이 있는지 되묻고, 온 씨는 많이 보았고 지금도 보고 있다고 답한 뒤 경고로 넘어간다.",
+        "layers": [
+          "FACT"
+        ],
+        "requires": [
+          "act",
+          "response"
+        ]
+      },
+      "extended_note": {
+        "source": {
+          "kind": "card",
+          "ref": "docs/reference/card_set16.md 문항 1 함정 선지 분석",
+          "quote": "①~④: [A] 대화의 사실 판정 — 질문 주고받기(①)·불쾌·과거 감정(②)·짐작 확인(③)·평가 반복 경고(④) 적절"
+        },
+        "reveal": "after_question"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "question",
+          "text": "허명두는 온 씨의 말에 어떤 꼴의 말로 답하는가? 온 씨는 그 말에 어떻게 답하는가?"
+        },
+        {
+          "level": 2,
+          "type": "mark_span",
+          "span": "많이 보았지요"
+        },
+        {
+          "level": 3,
+          "type": "reveal",
+          "ref": "extended_note"
+        }
+      ],
+      "scope": "지정 구간",
+      "selected_by": [
+        "teacher"
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "dokgachon.a18",
+      "source_ref": "EXCERPTS[4][0].highlights[3]",
+      "span": "야금야금 집들을 사두게 된 것",
+      "passage_segment": 4,
+      "tools": {
+        "primary": "05",
+        "secondary": []
+      },
+      "conditions": [
+        {
+          "tool": "05",
+          "key": "fact",
+          "approved": [
+            {
+              "id": "dokgachon.a18.fact.v1",
+              "label": "관청을 드나들며 독가촌의 집들을 사들여 옴",
+              "accept": [
+                "집들을 사들여",
+                "집들을 사두",
+                "관청을 드나들며"
+              ],
+              "source": [
+                {
+                  "kind": "toolbox",
+                  "ref": "docs/reference/현대소설_서사_개념도구상자_v4_2.md Part 3 2단계",
+                  "quote": "허명두 | 관청을 드나들며 독가촌의 집들을 사들여 온 인물"
+                },
+                {
+                  "kind": "canonical",
+                  "ref": "content/sources/set16.md 지문",
+                  "quote": "허명두 씨가 관청을 들락거리고 야금야금 집들을 사두게 된 것이 이 때문이었다."
+                }
+              ]
+            }
+          ],
+          "misjudgments": []
+        },
+        {
+          "tool": "05",
+          "key": "attitude",
+          "approved": [
+            {
+              "id": "dokgachon.a18.attitude.v1",
+              "label": "은밀한 사익 추구",
+              "accept": [
+                "은밀한 사익 추구",
+                "사익",
+                "자기 이익",
+                "은밀함",
+                "공동체 몰래"
+              ],
+              "source": [
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[4][0].highlights[3].title",
+                  "quote": "은밀한 사익 추구 — 온 씨가 말한 ‘짓’의 실체"
+                },
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[4][0].highlights[3].body",
+                  "quote": "‘야금야금’은 속도와 은밀함을 함께 함축한다. 허명두는 외부 기업의 요청 뒤 공동체 몰래 자기 이익의 구도를 짜고 있다."
+                }
+              ]
+            }
+          ],
+          "misjudgments": []
+        }
+      ],
+      "core_note": {
+        "text": "허명두는 관청을 드나들며 독가촌의 집들을 사들여 왔고, 이 행동에는 공동체 몰래 자기 이익을 좇는 태도가 드러난다.",
+        "layers": [
+          "FACT",
+          "INFERENCE"
+        ],
+        "requires": [
+          "fact",
+          "attitude"
+        ]
+      },
+      "extended_note": {
+        "source": {
+          "kind": "site",
+          "ref": "EXCERPTS[4][0].highlights[3].body"
+        },
+        "reveal": "after_question"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "question",
+          "text": "허명두가 실제로 한 행동은 무엇인가? 그 행동이 이루어지는 방식을 나타내는 말은 어떤 태도를 드러내는가?"
+        },
+        {
+          "level": 2,
+          "type": "mark_span",
+          "span": "야금야금"
+        },
+        {
+          "level": 3,
+          "type": "reveal",
+          "ref": "extended_note"
+        }
+      ],
+      "scope": "출제 지문",
+      "selected_by": [
+        "title_or_body"
+      ],
+      "status": "approved"
+    }
+  ],
+  "overlays": [
+    {
+      "annotation": "dokgachon.a18",
+      "given": true
+    }
+  ],
+  "syntheses": [
+    {
+      "id": "dokgachon.q27.s01",
+      "annotations": [
+        "dokgachon.a04",
+        "dokgachon.a08"
+      ],
+      "kind": "order",
+      "prompt": "허명두의 증오는 앞에서 어떤 상태로 제시되었고, 뒤 대목에서는 어떤 상태인가? 이전 상태와 이후 상태를 연결해 보세요.",
+      "approved": [
+        {
+          "id": "dokgachon.q27.s01.v1",
+          "label": "감정의 재현(‘되살아나서’)과 억제(‘억누르며’)가 함께 나타남",
+          "accept": [
+            "감정의 재현과 억제",
+            "재현과 억제",
+            "되살아난 증오를 억누름"
+          ],
+          "source": [
+            {
+              "kind": "site",
+              "ref": "EXCERPTS[2][0].highlights[1].body",
+              "quote": "허명두는 되살아난 증오를 이 대목에서 억누르며 말한다. 감정의 재현(‘되살아나서’)과 억제(‘억누르며’)가 함께 나타나는 결"
+            },
+            {
+              "kind": "card",
+              "ref": "docs/reference/card_set16.md 발췌 1 분석",
+              "quote": "(도구 07) \"증오가 되살아나서\"→\"증오를 억누르며\" — 억눌린 적의(27번 ② 적절)."
+            },
+            {
+              "kind": "card",
+              "ref": "docs/reference/card_set16.md 3-1 도구 07",
+              "quote": "온 씨의 압박으로 과거의 증오가 되살아나지만 이를 억누르고 응수한다(\"증오를 억누르며\")."
+            }
+          ]
+        }
+      ],
+      "misjudgments": [
+        {
+          "id": "dokgachon.q27.s01.m1",
+          "label": "뚜렷한 인식 변화가 나타남",
+          "accept": [
+            "인식 변화",
+            "인식의 변화",
+            "뚜렷한 인식 변화"
+          ],
+          "trap": 3,
+          "rebuttal_span": "증오를 억누르며",
+          "source": [
+            {
+              "kind": "card",
+              "ref": "docs/reference/card_set16.md 3-1 도구 07",
+              "quote": "뚜렷한 인식 변화보다 감정 억제와 자기 합리화가 중심"
+            },
+            {
+              "kind": "toolbox",
+              "ref": "docs/reference/현대소설_서사_개념도구상자_v4_2.md 개념 07 헷갈리기 쉬운 점 2",
+              "quote": "감정 변화와 인식 변화를 구별한다."
+            },
+            {
+              "kind": "site",
+              "ref": "EXCERPTS[2][0].highlights[1].body",
+              "quote": "감정의 재현(‘되살아나서’)과 억제(‘억누르며’)가 함께 나타나는 결"
+            }
+          ]
+        },
+        {
+          "id": "dokgachon.q27.s01.m2",
+          "label": "새로 생긴 증오가 나타남",
+          "accept": [
+            "새로 생긴 감정",
+            "새로 생긴 증오",
+            "새로운 감정"
+          ],
+          "trap": 11,
+          "rebuttal_span": "오랜만에 증오가 되살아나서",
+          "source": [
+            {
+              "kind": "site",
+              "ref": "EXCERPTS[1][0].highlights[3].body",
+              "quote": "허명두의 ‘증오’는 새로 생긴 감정이 아니라 되살아난 감정이다."
+            },
+            {
+              "kind": "card",
+              "ref": "docs/reference/card_set16.md 3-1 도구 07",
+              "quote": "온 씨의 압박으로 과거의 증오가 되살아나지만 이를 억누르고 응수한다(\"증오를 억누르며\")."
+            }
+          ]
+        }
+      ],
+      "source": [
+        {
+          "kind": "site",
+          "ref": "EXCERPTS[2][0].highlights[1].body",
+          "quote": "감정의 재현(‘되살아나서’)과 억제(‘억누르며’)가 함께 나타나는 결 — 인물의 내면이 직접 진술되며 27번 ②의 판단 근거가 된다."
+        },
+        {
+          "kind": "card",
+          "ref": "docs/reference/card_set16.md 발췌 1 분석",
+          "quote": "(도구 07) \"증오가 되살아나서\"→\"증오를 억누르며\" — 억눌린 적의(27번 ② 적절)."
+        }
+      ]
+    }
+  ],
+  "choices": [
+    {
+      "id": "dokgachon.q27.c1",
+      "number": 1,
+      "text": "온 씨와 허명두는 서로에게 질문을 하며 상대의 반응을 살폈다.",
+      "verdict": "appropriate",
+      "segments": [
+        {
+          "id": "dokgachon.q27.c1.a",
+          "role": "front",
+          "text": "온 씨와 허명두는 서로에게 질문을 하며",
+          "truth": true,
+          "evidence": "linked"
+        },
+        {
+          "id": "dokgachon.q27.c1.b",
+          "role": "back",
+          "text": "상대의 반응을 살폈다.",
+          "truth": true,
+          "evidence": "linked"
+        }
+      ],
+      "segmentation": {
+        "basis": "proposed"
+      },
+      "traps": [],
+      "status": "approved"
+    },
+    {
+      "id": "dokgachon.q27.c2",
+      "number": 2,
+      "text": "허명두는 온 씨의 발언에 불쾌해하며 과거에 자신이 느꼈던 감정을 떠올렸다.",
+      "verdict": "appropriate",
+      "segments": [
+        {
+          "id": "dokgachon.q27.c2.a",
+          "role": "front",
+          "text": "허명두는 온 씨의 발언에 불쾌해하며",
+          "truth": true,
+          "evidence": "none"
+        },
+        {
+          "id": "dokgachon.q27.c2.b",
+          "role": "back",
+          "text": "과거에 자신이 느꼈던 감정을 떠올렸다.",
+          "truth": true,
+          "evidence": "linked"
+        }
+      ],
+      "segmentation": {
+        "basis": "proposed"
+      },
+      "traps": [],
+      "status": "approved"
+    },
+    {
+      "id": "dokgachon.q27.c3",
+      "number": 3,
+      "text": "온 씨는 허명두와 대화를 나누며 상대에 대한 자신의 짐작이 맞았다고 생각하였다.",
+      "verdict": "appropriate",
+      "segments": [
+        {
+          "id": "dokgachon.q27.c3.a",
+          "role": "front",
+          "text": "온 씨는 허명두와 대화를 나누며",
+          "truth": true,
+          "evidence": "none"
+        },
+        {
+          "id": "dokgachon.q27.c3.b",
+          "role": "back",
+          "text": "상대에 대한 자신의 짐작이 맞았다고 생각하였다.",
+          "truth": true,
+          "evidence": "linked"
+        }
+      ],
+      "segmentation": {
+        "basis": "proposed"
+      },
+      "traps": [],
+      "status": "approved"
+    },
+    {
+      "id": "dokgachon.q27.c4",
+      "number": 4,
+      "text": "온 씨는 상대의 행위를 평가하는 표현을 반복하며 허명두에게 꾸미고 있는 일을 그만두라고 경고하였다.",
+      "verdict": "appropriate",
+      "segments": [
+        {
+          "id": "dokgachon.q27.c4.a",
+          "role": "front",
+          "text": "온 씨는 상대의 행위를 평가하는 표현을 반복하며",
+          "truth": true,
+          "evidence": "linked"
+        },
+        {
+          "id": "dokgachon.q27.c4.b",
+          "role": "back",
+          "text": "허명두에게 꾸미고 있는 일을 그만두라고 경고하였다.",
+          "truth": true,
+          "evidence": "linked"
+        }
+      ],
+      "segmentation": {
+        "basis": "proposed"
+      },
+      "traps": [],
+      "status": "approved"
+    },
+    {
+      "id": "dokgachon.q27.c5",
+      "number": 5,
+      "text": "온 씨가 공격적인 태도를 보이자 허명두는 에둘러 말하여 상대의 관심을 다른 곳으로 돌릴 수 있었다.",
+      "verdict": "inappropriate",
+      "segments": [
+        {
+          "id": "dokgachon.q27.c5.a",
+          "role": "front",
+          "text": "온 씨가 공격적인 태도를 보이자",
+          "truth": true,
+          "evidence": "linked"
+        },
+        {
+          "id": "dokgachon.q27.c5.b",
+          "role": "back",
+          "text": "허명두는 에둘러 말하여 상대의 관심을 다른 곳으로 돌릴 수 있었다.",
+          "truth": false,
+          "evidence": "linked"
+        }
+      ],
+      "segmentation": {
+        "basis": "source",
+        "source": {
+          "kind": "sol",
+          "ref": "assets/pages/dokgachon.js QUESTIONS[27].sol",
+          "quote": "앞절 옳음+뒷절 틀림"
+        }
+      },
+      "traps": [
+        10
+      ],
+      "status": "approved"
+    }
+  ],
+  "links": [
+    {
+      "annotation": "dokgachon.a04",
+      "choice": "dokgachon.q27.c2",
+      "segment": "dokgachon.q27.c2.b",
+      "relation": "supports",
+      "source": [
+        {
+          "kind": "site",
+          "ref": "EXCERPTS[1][0].highlights[3].body",
+          "quote": "27번 선지 ②(‘과거에 자신이 느꼈던 감정을 떠올렸다’)의 직접 근거"
+        }
+      ]
+    },
+    {
+      "synthesis": "dokgachon.q27.s01",
+      "choice": "dokgachon.q27.c2",
+      "relation": "supports",
+      "source": [
+        {
+          "kind": "site",
+          "ref": "EXCERPTS[2][0].highlights[1].body",
+          "quote": "감정의 재현(‘되살아나서’)과 억제(‘억누르며’)가 함께 나타나는 결 — 인물의 내면이 직접 진술되며 27번 ②의 판단 근거가 된다."
+        },
+        {
+          "kind": "card",
+          "ref": "docs/reference/card_set16.md 발췌 1 분석",
+          "quote": "(도구 07) \"증오가 되살아나서\"→\"증오를 억누르며\" — 억눌린 적의(27번 ② 적절)."
+        }
+      ],
+      "segment": "dokgachon.q27.c2.b"
+    },
+    {
+      "annotation": "dokgachon.a06",
+      "choice": "dokgachon.q27.c3",
+      "segment": "dokgachon.q27.c3.b",
+      "relation": "supports",
+      "source": [
+        {
+          "kind": "site",
+          "ref": "EXCERPTS[1][0].highlights[5].body",
+          "quote": "27번 선지 ③(‘상대에 대한 자신의 짐작이 맞았다고 생각’)의 근거"
+        }
+      ]
+    },
+    {
+      "annotation": "dokgachon.a05",
+      "choice": "dokgachon.q27.c4",
+      "relation": "supports",
+      "source": [
+        {
+          "kind": "site",
+          "ref": "EXCERPTS[1][0].highlights[4].body",
+          "quote": "27번 선지 ④의 직접 근거"
+        }
+      ],
+      "segment": "dokgachon.q27.c4.a"
+    },
+    {
+      "annotation": "dokgachon.a07",
+      "choice": "dokgachon.q27.c5",
+      "segment": "dokgachon.q27.c5.b",
+      "relation": "contradicts",
+      "source": [
+        {
+          "kind": "site",
+          "ref": "EXCERPTS[2][0].highlights[0].body",
+          "quote": "27번 ⑤(‘에둘러 말하여 상대의 관심을 다른 곳으로 돌릴 수 있었다’)는 본문과 충돌한다"
+        }
+      ]
+    },
+    {
+      "annotation": "dokgachon.a05",
+      "choice": "dokgachon.q27.c4",
+      "segment": "dokgachon.q27.c4.b",
+      "relation": "supports",
+      "source": [
+        {
+          "kind": "site",
+          "ref": "EXCERPTS[1][0].highlights[4].body",
+          "quote": "평가어의 반복으로 경고의 강도를 끌어올리는 발화 전략."
+        },
+        {
+          "kind": "teacher",
+          "ref": "2026-11-16 교사 결정: 구간 b(경고)"
+        }
+      ]
+    },
+    {
+      "annotation": "dokgachon.a07",
+      "choice": "dokgachon.q27.c5",
+      "segment": "dokgachon.q27.c5.a",
+      "relation": "supports",
+      "source": [
+        {
+          "kind": "card",
+          "ref": "docs/reference/card_set16.md 문항 1 정답 근거",
+          "quote": "앞절(온 씨의 공격적 태도)은 참, 뒷절(에두름·관심 전환)이 거짓."
+        },
+        {
+          "kind": "teacher",
+          "ref": "2026-11-16 교사 결정: 구간 a"
+        }
+      ]
+    },
+    {
+      "annotation": "dokgachon.a09",
+      "choice": "dokgachon.q27.c4",
+      "segment": "dokgachon.q27.c4.b",
+      "relation": "supports",
+      "source": [
+        {
+          "kind": "site",
+          "ref": "EXCERPTS[2][0].highlights[2].title",
+          "quote": "온 씨의 재경고 — 같은 말의 반복"
+        },
+        {
+          "kind": "teacher",
+          "ref": "2026-11-16 교사 결정: a09 → ④ 뒷절(Claude 제안, 자료에 연결이 적혀 있지 않음)"
+        }
+      ]
+    },
+    {
+      "annotation": "dokgachon.a25",
+      "choice": "dokgachon.q27.c1",
+      "segment": "dokgachon.q27.c1.a",
+      "relation": "supports",
+      "source": [
+        {
+          "kind": "card",
+          "ref": "docs/reference/card_set16.md 문항 1 함정 선지 분석",
+          "quote": "①~④: [A] 대화의 사실 판정 — 질문 주고받기(①)·불쾌·과거 감정(②)·짐작 확인(③)·평가 반복 경고(④) 적절"
+        },
+        {
+          "kind": "answer_key",
+          "ref": "content/sources/set16.md 문항 27",
+          "quote": "정답: ⑤ (출처: 평가원 정답표 홀수형 · 검토자 업로드)"
+        },
+        {
+          "kind": "teacher",
+          "ref": "2026-11-16 교사 지시: 선지 ①의 질문 장면 주석 Claude 초안(2026-11-16 교사 승인). 사이트 하이라이트 없음"
+        }
+      ]
+    },
+    {
+      "annotation": "dokgachon.a25",
+      "choice": "dokgachon.q27.c1",
+      "segment": "dokgachon.q27.c1.b",
+      "relation": "supports",
+      "source": [
+        {
+          "kind": "card",
+          "ref": "docs/reference/card_set16.md 문항 1 함정 선지 분석",
+          "quote": "①~④: [A] 대화의 사실 판정 — 질문 주고받기(①)·불쾌·과거 감정(②)·짐작 확인(③)·평가 반복 경고(④) 적절"
+        },
+        {
+          "kind": "answer_key",
+          "ref": "content/sources/set16.md 문항 27",
+          "quote": "정답: ⑤ (출처: 평가원 정답표 홀수형 · 검토자 업로드)"
+        },
+        {
+          "kind": "teacher",
+          "ref": "2026-11-16 교사 지시: 선지 ①의 질문 장면 주석 Claude 초안(2026-11-16 교사 승인). 사이트 하이라이트 없음"
+        }
+      ]
+    },
+    {
+      "annotation": "dokgachon.a26",
+      "choice": "dokgachon.q27.c1",
+      "segment": "dokgachon.q27.c1.a",
+      "relation": "supports",
+      "source": [
+        {
+          "kind": "card",
+          "ref": "docs/reference/card_set16.md 문항 1 함정 선지 분석",
+          "quote": "①~④: [A] 대화의 사실 판정 — 질문 주고받기(①)·불쾌·과거 감정(②)·짐작 확인(③)·평가 반복 경고(④) 적절"
+        },
+        {
+          "kind": "answer_key",
+          "ref": "content/sources/set16.md 문항 27",
+          "quote": "정답: ⑤ (출처: 평가원 정답표 홀수형 · 검토자 업로드)"
+        },
+        {
+          "kind": "teacher",
+          "ref": "2026-11-16 교사 지시: 선지 ①의 질문 장면 주석 Claude 초안(2026-11-16 교사 승인). 사이트 하이라이트 없음"
+        }
+      ]
+    }
+  ],
+  "open_issues": [
+    {
+      "id": "I01",
+      "target": "question.scope",
+      "issue": "[A]의 범위를 정본 이미지로 확인하지 않았다. 사이트는 구간 1·2를 [A]로 표기한다. [2026-11-16 교사 결정: 사이트 값(구간 1·2)으로 확정.]",
+      "status": "해소"
+    },
+    {
+      "id": "I02",
+      "target": "question.points",
+      "issue": "배점: 사이트 2점, 정본 레이어 \"2점(추정)\", 도구상자 \"[3점] 표기 없음\". 확정 값이 없다. [2026-11-16 교사 결정: 2점(사이트 값)으로 확정.]",
+      "status": "해소"
+    },
+    {
+      "id": "I03",
+      "target": "dokgachon.q27.c1",
+      "issue": "선지 ①에는 근거 주석이 없다. 근거 없음으로 둘지 교사가 주석을 추가할지 정해야 한다. [2026-11-16 메모: A3으로 연결표가 지문 구절을 직접 가리킬 수 있게 되었으나, ①의 근거 구절을 특정한 기존 자료(카드 문항 1 \"질문 주고받기(①)\", 사이트 sol·근거 패널)가 없어 c1.a·c1.b는 none 그대로 두었다] [2026-11-16 교사 지시로 질문 장면 주석 a25(온 씨의 물음)·a26(허명두의 되물음)을 Claude가 초안하고 ① 앞절·뒷절에 이었다. 승인은 I20.]",
+      "status": "해소"
+    },
+    {
+      "id": "I04",
+      "target": "dokgachon.a09, dokgachon.a18",
+      "issue": "a09는 근거 패널에만, a18은 본문의 \"27번\" 언급에만 근거가 있고 어느 선지와도 연결이 적혀 있지 않다. [2026-11-16 메모: B6에 따라 발문 범위([A], 구간 1·2) 밖인 a18에 덧붙임 {given: true}를 두었다. 27번에서 a18은 학생이 만들지 않고 핵심 주석이 주어진다. 연결이 없는 문제는 그대로라 미결로 둔다. B5에 따라 requires를 고를 연결이 없어 a09·a18의 requires는 바꾸지 않았다] [2026-11-16 a18은 주어진 주석(B6). a09는 교사 결정으로 ④ 뒷절에 이었다(Claude 제안). 필수 칸 surface·act.]",
+      "status": "해소"
+    },
+    {
+      "id": "I05",
+      "target": "links: a08→c2, a05→c4",
+      "issue": "선지 단위로만 연결이 적혀 있고 앞절·뒷절 중 어디의 근거인지는 적혀 있지 않다. (W2-1 참고: a05의 사이트 제목 \"27번 ④의 근거 — ‘평가하는 표현’의 반복\"은 c4.a의 문면과 같은 어구를 인용한다. 본문 \"경고의 강도\"는 c4.b의 '경고'와 겹친다. 구간 연결은 바꾸지 않았다.) [2026-11-16 메모: a08→c2 연결은 종합 s01→c2로 바뀌었다(I16). 구간 미정은 그대로다] [2026-11-16 교사 결정: a05 → ④ 앞절·뒷절, 종합 s01 → ② 뒷절(I17).]",
+      "status": "해소"
+    },
+    {
+      "id": "I06",
+      "target": "choices c1~c4 segmentation",
+      "issue": "앞절·뒷절은 연결 어미 \"-며\"에서 기계적으로 나눈 제안이다. 나누는 지점은 교사 확인이 필요하다. [2026-11-16 교사 위임(추천안): \"-며\"에서 나눈 앞절·뒷절을 그대로 쓴다.]",
+      "status": "해소"
+    },
+    {
+      "id": "I07",
+      "target": "dokgachon.a07 act",
+      "issue": "승인 값 \"정면 응수\"가 카드 06의 발화 행위 목록(질문·요청·명령·경고·비난·해명·회피·설득·결심 표명 등)에 없다. 목록이 열린 목록이라 허용했다. (W2-1: a06 act의 \"경고·압박\"도 '압박'이 목록에 없다.) [2026-11-16 교사 위임(추천안): act 목록이 열린 목록이므로 \"정면 응수\"·\"경고·압박\"을 허용한다.]",
+      "status": "해소"
+    },
+    {
+      "id": "I08",
+      "target": "tools",
+      "issue": "카드 set16은 27번 적용 도구를 06·05로 적었는데 7개 주석의 도구는 07이 2개, 06이 4개, 05가 1개다. [2026-11-16 교사 위임(추천안): 주석별 도구(07·06·05)를 그대로 둔다. 카드의 06·05는 문항 단위 표기다.]",
+      "status": "해소"
+    },
+    {
+      "id": "I09",
+      "target": "dokgachon.a04 trigger",
+      "issue": "틀의 value_kind는 span(지문 구절)인데 기존 자료는 \"온 씨의 압박으로\"(카드 3-1)라고만 적었고 어느 구절인지 특정하지 않았다. label은 카드 문구로 채웠다. 구절 지정은 교사가 정한다. [2026-11-16 교사 위임(추천안): a04 trigger는 선택 칸이 되었으므로 카드 문구 값으로 둔다. 구절 지정은 하지 않는다.]",
+      "status": "해소"
+    },
+    {
+      "id": "I10",
+      "target": "dokgachon.a04 change_type, dokgachon.a08 change_type",
+      "issue": "변화 유형은 닫힌 어휘 7종인데 기존 자료는 \"감정의 재현\"·\"억제\"(사이트), \"뚜렷한 인식 변화보다 감정 억제와 자기 합리화가 중심\"(카드 3-1)이라고만 적었다. 7종 어느 것에도 해당한다고 적힌 곳이 없어 값을 비워 두었다. 카드 07 '헷갈리기 쉬운 점' 1·2(모든 작품에 인식 변화가 있지 않음, 감정 변화와 인식 변화 구별)에 비추어 이 조건을 비워 둘 수 있는지(구조 문제)도 정해야 한다. [2026-11-16 해소: A4에 따라 a04·a08의 change_type을 해당 없음(not_applicable)으로 두었다. 사유 출처는 카드 3-1 도구 07, 도구상자 개념 07 헷갈리기 쉬운 점 1·2, 사이트 a04·a08 본문. 승인 값·오판은 비웠고 두 주석의 requires에는 원래 change_type이 없다]",
+      "status": "해소"
+    },
+    {
+      "id": "I11",
+      "target": "dokgachon.a05 response, dokgachon.a06 response, dokgachon.a07 response",
+      "issue": "이 세 값은 해당 주석의 본문이 아니라 다른 주석 본문(a05·a06 ← a07 본문, a07 ← a09 제목·본문)과 카드에서 가져왔다. 지문에서 바로 뒤에 오는 반응이라는 점은 정본으로 확인되지만, 다른 주석의 해설을 근거로 쓰는 것을 허용할지 정해야 한다. [2026-11-16 해소: B3에 따라 허용. 해당 출처의 ref 끝에 '— 다른 주석 aNN의 해설(B3)'을 붙였다: a05·a06 response ← a07, a07 response ← a09(제목·본문), a04 after ← a08. 새로 넣은 오판 a08.before.m1의 출처(a04 해설)도 같은 표시를 했다. a06은 28번 파일도 같게 바꿨다]",
+      "status": "해소"
+    },
+    {
+      "id": "I12",
+      "target": "dokgachon.a06 → dokgachon.q27.c3.b",
+      "issue": "연결의 근거인 사이트 본문의 해석(\"짐작을 사실로 굳혔음\")은 도구 06의 조건 어디에도 담기지 않는다. 핵심 주석에 넣지 않았으므로, 학생이 a06의 조건을 모두 채워도 ③ 뒷절의 내용은 조건으로 확인되지 않는다. 조건을 더할지(보조 도구 07 등), 확장 해설로만 둘지 정해야 한다. [2026-11-16 교사 결정: ③ 뒷절의 해석은 확장 해설(사이트 본문)에서만 보인다.]",
+      "status": "해소"
+    },
+    {
+      "id": "I13",
+      "target": "dokgachon.q27.c3.a, dokgachon.q27.c5.a",
+      "issue": "c3.a는 7개 주석 어느 본문에도 언급이 없어 evidence를 none으로 바꿨다. c5.a는 a07 본문에 \"앞절(온 씨의 공격적 태도)은 참\"이라는 판정이 있으나 a07의 구절은 허명두의 말이어서 근거 연결로 보지 않고 tbd로 두었다. [2026-11-16 교사 결정: a07 → ⑤ 앞절. ③ 앞절은 근거 없음 그대로.]",
+      "status": "해소"
+    },
+    {
+      "id": "I14",
+      "target": "dokgachon.a18 repetition, character",
+      "issue": "반복 양상과 성격 추론을 적은 기존 자료가 없다. 카드 05는 순서를 지키게 하므로 반복 양상이 비면 성격 추론도 채우지 않았다. 핵심 주석은 본문 사실과 상황적 태도만으로 썼다. [2026-11-16 교사 결정: a18의 repetition·character 칸을 뺐다(29번 공유 본체도 같음).]",
+      "status": "해소"
+    },
+    {
+      "id": "I15",
+      "target": "dokgachon.a04 action, dokgachon.a08 trigger",
+      "issue": "a04 행동 여부: 카드 3-1의 \"되살아나지만 이를 억누르고 응수한다\"는 a08의 구절(\"증오를 억누르며\")에 걸린 문장이어서 a04 값으로 쓰지 않았다. a08 변화의 근거: 증오를 억누르는 계기를 적은 기존 자료가 없다. [2026-11-16 교사 결정: a04 action·a08 trigger 칸을 뺐다.]",
+      "status": "해소"
+    },
+    {
+      "id": "I16",
+      "target": "syntheses: dokgachon.q27.s01, links: s01→c2",
+      "issue": "2026-11-16 A2 반영. 사이트 a08 본문 \"감정의 재현(‘되살아나서’)과 억제(‘억누르며’)가 함께 나타나는 결 — … 27번 ②의 판단 근거가 된다\"는 a04 구절과 a08 구절을 함께 묶어 ②의 근거로 든다. 그래서 a04·a08을 묶는 종합 s01을 두고, 기존 a08→c2 연결(같은 문장 출처)을 s01→c2로 바꿨다. a04→c2.b 연결은 그대로다. 판단이 필요한 점: (1) kind를 'order'로 둔 근거는 카드 발췌 1의 화살표(\"증오가 되살아나서\"→\"증오를 억누르며\")와 카드 3-1 \"되살아나지만 이를 억누르고\"이고, 사이트는 \"함께 나타나는 결\"이라 적었다. (2) prompt(종합 질문)를 적은 자료가 없어 ‘미정’다. (3) 27번의 오답 선지(⑤)와 함정은 이 종합과 관련이 없어 사전 등록 오판이 없다(승인 검사에서 걸린다). (4) s01→c2가 앞절(\"불쾌해하며\")과 뒷절(\"과거에 자신이 느꼈던 감정을 떠올렸다\") 중 어느 쪽의 근거인지 적은 자료가 없어 구간을 정하지 않았다(c2.a는 tbd 그대로). [2026-11-16 해소: A12에 따라 (2) prompt 초안과 (3) 오판 초안 2개를 넣었다. 남은 (1)(4)는 I17로, 오판 초안의 판단 지점은 I18로 옮겼다]",
+      "status": "해소"
+    },
+    {
+      "id": "I17",
+      "target": "syntheses: dokgachon.q27.s01 kind, links: s01→c2",
+      "issue": "I16에서 옮김. (1) kind를 'order'로 둔 근거는 카드 발췌 1의 화살표(\"증오가 되살아나서\"→\"증오를 억누르며\")와 카드 3-1 \"되살아나지만 이를 억누르고\"이고, 사이트는 \"함께 나타나는 결\"이라 적었다. (2) s01→c2가 앞절(\"불쾌해하며\")과 뒷절 중 어느 쪽의 근거인지 적은 자료가 없어 구간을 정하지 않았다(c2.a는 tbd 그대로). [2026-11-16 (1) 교사 위임(추천안): kind order 유지. (2) 교사 결정: s01 → ② 뒷절. ② 앞절은 근거 없음.]",
+      "status": "해소"
+    },
+    {
+      "id": "I18",
+      "target": "syntheses: dokgachon.q27.s01 prompt, misjudgments m1·m2 (A12 초안)",
+      "issue": "2026-11-16 A12 반영. (1) prompt 초안은 a08 1단계 힌트(\"허명두의 증오는 앞에서 어떤 상태로 제시되었고, 이 대목에서는 어떤 상태인가?\")와 카드 07 핵심 판정 질문 1·2(\"이전 상태가 본문에 실제로 제시되는가?\", \"계기와 이후 상태가 근거로 연결되는가?\")의 어구로, 28번 s01 prompt의 \"…연결해 보세요\" 꼴을 따랐다. (2) 오판 2개는 27번 오답 선지가 아니라 기존 자료의 명시적 부정에서 가져왔다. m1 \"뚜렷한 인식 변화가 나타남\"은 카드 3-1 도구 07 \"뚜렷한 인식 변화보다 감정 억제와 자기 합리화가 중심\"과 도구상자 개념 07 헷갈리기 쉬운 점 2, m2 \"새로 생긴 증오가 나타남\"은 사이트 a04 본문 \"새로 생긴 감정이 아니라 되살아난 감정이다\"가 근거다. 오답 선지 밖에서 오판을 가져와도 되는지는 B1(오판 근거의 범위)이 정해지지 않았다. (3) 두 오판의 함정 번호는 ‘미정’다. 부속자료 C에서 m1은 #3 심리 과장(\"미세한 판단 이동을 극적 변화로\")이 후보지만 자료가 이 대응을 적지 않았다(B4). (4) 반박 구절은 m1 \"증오를 억누르며\"(a08 구절), m2 \"오랜만에 증오가 되살아나서\"(a04 구절)로, 출처 문장이 가리키는 지문 구절이다. (5) m2의 내용은 a04 단독(after 값 \"증오가 되살아남\")과도 맞서므로 a04 조건 오판으로 둘 수도 있다. [2026-11-16 메모: B1로 오판 근거에 '해설이 부정한 판단'이 포함되어 (2)는 풀렸다. (5)는 s01.m2를 그대로 두고 a04.after.m1(\"새로 생긴 감정\")을 따로 더했다. (3) 함정 번호는 B4 대응표 승인 전이라 ‘미정’ 그대로다] [2026-11-16 교사가 27번 초안 전부를 승인했다(\"Approve all drafts\").]",
+      "status": "해소"
+    },
+    {
+      "id": "I19",
+      "target": "B1·B5·B7·B8 반영 초안(2026-11-16)",
+      "issue": "교사 결정 B에 따라 바꾼 것은 모두 초안이며 교사 승인이 필요하다. (1) B5 requires: 연결표에서 각 주석이 가리키는 구간의 판정에 쓰이는 칸만 남겼다(a04 before·after, a05 addressee·surface·act, a06 surface, a07 surface·act·response, a08 before·after). a09·a18은 연결이 없어 바꾸지 않았다(I04). (2) requires를 줄이면서 핵심 주석이 requires 밖 조건 내용을 말하지 않도록 문장에서 그 부분을 지웠다(a04 '온 씨의 압박으로', a05·a06 '허명두는 이에 정면으로 응수한다', a06 '허명두에게 … 경고·압박하고', a07 '온 씨에게', a08 '채 응수'). a06 새 문장은 사이트 a06 본문 문장을 그대로 썼다. (3) B1 오판 초안 6개: a04.before.m1, a04.after.m1, a06.surface.m1, a07.response.m1, a08.before.m1, a08.after.m1. trap은 B4 승인 전이라 모두 ‘미정’. (4) B8: a05.surface '서툰 짓', a06.surface '다들 알고 있다', a08.before '증오', a09.surface '날뛰던 시대는 지나가고 있다'를 accept에서 뺐다. a18.attitude는 지문 글자를 담은 accept가 없어 바꾸지 않았다(사전 점검 상-3의 '나머지 한쪽' 문제는 B8 범위 밖). 검토표 8절. [2026-11-16 교사 결정] 핵심 주석 문장은 줄이기 전의 원문으로 되돌렸다. requires 초안은 그대로다. 그래서 핵심 주석이 필수 칸으로 확인하지 않는 내용도 말한다. [2026-11-16 교사가 27번 초안 전부를 승인했다(\"Approve all drafts\").]",
+      "status": "해소"
+    },
+    {
+      "id": "I20",
+      "target": "dokgachon.a25, dokgachon.a26, 필수 칸 사실형 오판",
+      "issue": "2026-11-16 교사 지시로 Claude가 쓴 초안이다. 주석 2개(구절·조건 값·핵심 주석·힌트, ① 연결 3건)와 오판 12개(a25 3, a26 2, 기존 주석 a05 3·a07 1·a09 2)는 지문 사실과 카드 06 발화 행위 목록에서만 가져왔다. 함정 번호는 모두 11(사실 왜곡)로 두었으나 act 오판(질문·경고·해명)은 발화 행위를 잘못 고른 것이어서 11이 맞는지 교사 확인이 필요하다. [2026-11-16 교사가 27번 초안 전부를 승인했다(\"Approve all drafts\").]",
+      "status": "해소"
+    },
+    {
+      "id": "I21",
+      "target": "dokgachon.a04.before, dokgachon.a05.surface",
+      "issue": "[2026-11-20 교사 결정(\"Remove all three\"): a04.before 허용 표현 \"과거 경험\"를 뺐다. 입력 매칭 확장 시험 세트(tests/ai-boundary/keyword-cases-27-30.md)에서 승인 문장이 주장하는 내용을 확인하지 않고 승인되는 표현으로 지적됨] [2026-11-20 교사 결정(\"Remove all three\"): a05.surface 허용 표현 \"평가어\"를 뺐다. 입력 매칭 확장 시험 세트(tests/ai-boundary/keyword-cases-27-30.md)에서 승인 문장이 주장하는 내용을 확인하지 않고 승인되는 표현으로 지적됨]",
+      "status": "해소"
+    },
+    {
+      "id": "I22",
+      "target": "dokgachon.a05.core_note.text, dokgachon.a06.core_note.text, dokgachon.a08.core_note.text",
+      "issue": "[2026-11-30 교사 결정(\"Yes, all four\", W6-1 교육 검토 상-2)] 핵심 주석이 필수 칸 없이 정답을 가르는 판단을 먼저 말한다(content/review/w6-1.pedagogy-review.md 상-2). dokgachon.a05.core_note: \"온 씨는 허명두에게 그의 행위를 ‘서툰 짓’이라 평가하는 말을 거듭 쓰며 경고하고, 허명두는 이에 정면으로 응수한다.\" → \"온 씨는 허명두에게 그의 행위를 ‘서툰 짓’이라 평가하는 말을 거듭 쓰며 경고한다.\". 끝 절 \"허명두는 이에 정면으로 응수한다\"는 필수 아닌 response 칸의 판단이고 정답 ⑤ 뒷절을 가른다. 문장을 새로 쓰지 않고 그 절만 지웠다(어미만 맞춤) / dokgachon.a06.core_note: \"온 씨는 허명두에게 ‘다들 알고 있다’는 확정형으로 말하며 경고·압박하고, 허명두는 이에 정면으로 응수한다.\" → \"온 씨는 허명두에게 ‘다들 알고 있다’는 확정형으로 말하며 경고·압박한다.\". 끝 절 \"허명두는 이에 정면으로 응수한다\"는 필수 아닌 response 칸의 판단이고 정답 ⑤ 뒷절을 가른다(28번에서는 주어진 주석이라 27번 ⑤를 미리 보였다: W6-1 하-4). 문장을 새로 쓰지 않고 그 절만 지웠다(어미만 맞춤) / dokgachon.a08.core_note: \"허명두는 되살아난 증오를 억누른 채 응수한다.\" → \"허명두는 되살아난 증오를 억누른다.\". \"응수한다\"는 필수 아닌 action 칸의 판단이다. 문장을 새로 쓰지 않고 그 절만 지웠다(어미만 맞춤). 교사 재승인 필요.",
+      "status": "해소"
+    }
+  ]
+}

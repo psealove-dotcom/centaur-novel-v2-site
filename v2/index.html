@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="data:,">
+  <title>센토어의 국어 영역 2.0 — 문항 학습</title>
+  <link rel="stylesheet" href="../assets/editorial.css">
+  <link rel="stylesheet" href="../assets/study-ui.css">
+  <link rel="stylesheet" href="../assets/readability.css">
+  <link rel="stylesheet" href="./app.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body class="editorial-work v2-app" data-panel="passage">
+  <div id="preview-banner" class="v2-preview-banner" role="alert" hidden>검수 전 데이터 — 학생용 아님</div>
+
+  <header class="top-bar v2-top">
+    <div class="brand">
+      <span class="brand-title" id="work-title">센토어의 국어 영역 2.0</span>
+      <span class="brand-sub" id="work-sub"></span>
+    </div>
+    <div class="actions">
+      <button type="button" data-action="exportRecord">기록 내보내기</button>
+      <button type="button" data-action="reset">처음부터 다시 하기</button>
+    </div>
+  </header>
+
+  <nav id="bundle-bar" class="v2-bundle-bar" aria-label="유형 묶음 진행" hidden></nav>
+
+  <p id="next-step" class="v2-next" aria-live="polite"></p>
+
+  <div id="load-message" class="study-resume v2-load" hidden></div>
+
+  <main id="summary" class="v2-summary" hidden></main>
+
+  <main id="app" class="v2-layout" hidden>
+    <section class="v2-pane v2-pane-passage" id="pane-passage" aria-labelledby="h-passage">
+      <div class="v2-pane-head">
+        <h2 id="h-passage">지문</h2>
+        <p class="v2-pane-guide">근거가 되는 문장을 누르세요.</p>
+      </div>
+      <div id="passage" class="v2-passage excerpt-prose"></div>
+      <p id="find-message" class="v2-find-message" aria-live="polite"></p>
+    </section>
+
+    <section class="v2-pane v2-pane-bench" id="pane-bench" aria-labelledby="h-bench">
+      <div class="v2-pane-head">
+        <h2 id="h-bench">주석 작업대</h2>
+      </div>
+      <div id="bench"></div>
+    </section>
+
+    <div class="v2-side">
+      <section class="v2-pane v2-pane-question" id="pane-question" aria-labelledby="h-question">
+        <div class="v2-pane-head">
+          <h2 id="h-question">문항</h2>
+        </div>
+        <div id="question"></div>
+      </section>
+
+      <section class="v2-pane v2-pane-map" id="pane-map" aria-labelledby="h-map">
+        <div class="v2-pane-head">
+          <h2 id="h-map">독해 지도</h2>
+        </div>
+        <div id="map"></div>
+      </section>
+    </div>
+  </main>
+
+  <nav class="v2-tabs" id="tabs" aria-label="화면 전환" hidden>
+    <button type="button" data-action="panel" data-panel="passage">지문</button>
+    <button type="button" data-action="panel" data-panel="bench">작업대</button>
+    <button type="button" data-action="panel" data-panel="question">문항</button>
+    <button type="button" data-action="panel" data-panel="map">독해 지도</button>
+  </nav>
+</body>
+</html>

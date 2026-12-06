@@ -1,0 +1,67 @@
+/* Shared screen typography. User reading preferences and print layouts take precedence. */
+@media screen {
+ body { font-size:17px; }
+ .editorial-home,.editorial-toolbox { --muted:#4e5c55; --ink-mute:#4e5c55; }
+ :is(.editorial-home,.editorial-toolbox) :is(.nav a,.btn,.filter-btn,.chip,.filter-label,.search-box input) { font-size:16px; }
+ .editorial-toolbox #dictSearch { font-size:16px; }
+ :is(.editorial-home,.editorial-toolbox) :is(.section-desc,.work-sum,.found-card p,.step-detail,.dict-meaning,.dict-desc) { font-size:17px; line-height:1.85; }
+ .editorial-home :is(.work-author,.exam-round,.legend,.section-count,.cover-entry p,.study-area-tags span) { font-size:14px; line-height:1.7; color:#40564a; }
+ :is(.editorial-home,.editorial-toolbox) :is(.editorial-eyebrow,.editorial-caption,.editorial-art figcaption,.section-num,.concept-tag,.concept-num,.step-tools,.dict-example,.footer-meta) { font-size:14px; line-height:1.7; letter-spacing:normal; }
+ .editorial-guide>summary { font-size:16px; }
+ .editorial-toolbox :is(.concept-definition,.concept-block p,.concept-block ol,.concept-block ul,.concept-block .work-item,.star-callout,.guide-box p,.step-detail p,.step-detail li) { font-size:18px; line-height:1.9; }
+ .editorial-toolbox .concept-block h4 { font-size:17px; line-height:1.6; letter-spacing:normal; color:#254b41; }
+ .editorial-toolbox .star-callout::before { font-size:14px; letter-spacing:normal; color:#755419; }
+ .editorial-toolbox :is(.concept-tag,.dict-example) { color:#4e5c55; }
+ .editorial-toolbox :is(.concept-more summary,.concept-permalink,.filter-btn,.step-tools) { font-size:16px; }
+ .editorial-toolbox :is(td,th) { font-size:16px; line-height:1.8; }
+ .editorial-toolbox table :is(td,th):first-child { font-size:16px; }
+ .editorial-toolbox :is(.dict-ex,.filter-btn .count,.diagram-pair .diagram-label,.diagram-sequences small) { font-size:14px; line-height:1.75; }
+ .editorial-toolbox :is(.atlas-controls,.atlas-actions,.atlas-return,.atlas-relations button,.atlas-example strong) { font-size:16px; line-height:1.75; }
+ .editorial-toolbox :is(.atlas-definition p,.atlas-example p) { font-size:18px; line-height:1.9; }
+ .editorial-toolbox :is(.atlas-preview h4,.atlas-relations button strong) { font-size:16px; }
+ .editorial-toolbox :is(.atlas-legend,.atlas-eyebrow,.atlas-map-intro>span,.atlas-status,.atlas-node-number) { font-size:14px; letter-spacing:normal; }
+ .editorial-toolbox .atlas-node-name { font-size:16px; line-height:1.5; }
+ .editorial-toolbox .atlas-node { min-height:94px; }
+ .editorial-toolbox .atlas-node-number { color:#4e6548; }
+ .editorial-toolbox .atlas-node[aria-pressed=true] .atlas-node-number { color:#e1ebdb; }
+ .editorial-toolbox .atlas-map-intro p { font-size:16px; }
+ .editorial-work :is(.hero-meta,.stage-focus,.quick-list,.excerpt-position,.excerpt-guideline,.excerpt-note,.bogi-note,.question p,.think-box p,.card p,.card li,.hl-card-body,.hl-modal-content,.answer-table,.answer-table .after) { font-size:17px; line-height:1.85; }
+ .editorial-work :is(.excerpt-prose,.excerpt-body-summary) { font-size:20px; line-height:1.95; }
+ .editorial-work :is(.qbox-stem,.qbox-choices,.qbox-bogi p) { font-size:18px; line-height:1.9; }
+ .editorial-work .qbox-choices li { font-size:18px; }
+ .editorial-work :is(.stage-label,.excerpt-guide,.qbox-bogi-label) { font-size:16px; line-height:1.7; letter-spacing:normal; }
+ .editorial-work :is(.stage-num,.brand-sub) { font-size:14px; letter-spacing:normal; }
+ html .editorial-work :is(.vw-ev,.vw-hint) { font-size:14px; line-height:1.7; }
+ .editorial-work .hl-num { font-size:12px; }
+ .editorial-work :is(.term-note,.term-note p) { font-size:17px; line-height:1.85; }
+ .editorial-work :is(.compare-tag,.bogi-pattern) { font-size:14px; letter-spacing:normal; }
+ .editorial-work .term-note-label { font-size:14px; line-height:1.7; letter-spacing:normal; color:var(--ink-soft); }
+ .editorial-work :is(.tag,.q-badge,.excerpt-tag,.excerpt-position-label,.hl-card-num,.hl-card-tool,.think-box-label,.stage-nav-btn-dir,.stage-pill-space,.stage-pill-num) { font-size:14px; line-height:1.6; letter-spacing:normal; }
+ .editorial-work :is(.stage-pill-label,.stage-nav-btn-title,.quick-card h2,details.answer-table summary) { font-size:16px; line-height:1.6; }
+ .editorial-work .qbox-head>span[style] { font-size:14px!important; color:var(--ink-soft)!important; letter-spacing:normal!important; }
+ .editorial-work :is(.excerpt-tag,.excerpt-position-text,.stage-focus,.page-footer) { color:var(--ink-soft); }
+ .editorial-work .top-bar .actions :is(a,button) { font-size:15px; min-height:44px; }
+ :is(.study-controls,.study-settings,.study-resume,.study-question-tools,.study-steps) { font-size:16px; }
+ :is(.study-choice-status,.study-settings p,.study-resume .study-note,.study-steps summary::after) { font-size:14px; }
+ :is(.foot,.page-footer,.footer-src,.footer-meta) { font-size:14px; line-height:1.85; }
+ :is(.foot,.page-footer,.footer-src) .src-note { font-size:14px; line-height:1.85; }
+ .editorial-home .foot,.editorial-toolbox .footer-src { color:#4e5c55; }
+ :is(.filter-btn,.chip,.search-clear) { min-height:44px; }
+ :is(a,button,input,select,summary):focus-visible { outline:3px solid #ad643c; outline-offset:4px; }
+ .quick-list li { gap:12px; }
+ @media(max-width:700px) {
+  .editorial-home .topbar-inner { flex-wrap:wrap; gap:4px 16px; padding:10px 0; }
+  .editorial-home .nav a { font-size:14px; min-height:44px; }
+  .editorial-work header.top-bar { flex-wrap:wrap; gap:8px; }
+  .editorial-work header.top-bar>.brand { max-width:100%; }
+  .editorial-work header.top-bar .actions { gap:6px; }
+  .editorial-work .top-bar .actions :is(a,button) { font-size:14px; }
+  .editorial-toolbox .top-bar-inner .nav a { font-size:15px; min-height:44px; }
+  .editorial-toolbox .concept-head { gap:12px; }
+  .editorial-toolbox .concept-tag { font-size:14px; }
+  .editorial-work .quick-list li { flex-wrap:wrap; }
+  .editorial-work .quick-list li>span { overflow-wrap:anywhere; }
+  .editorial-work :is(.excerpt-prose,.excerpt-body-summary) { font-size:19px; }
+  .study-choice .study-choice-content { gap:8px; min-width:0; }
+ }
+}

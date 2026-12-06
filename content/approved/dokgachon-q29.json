@@ -1,0 +1,1289 @@
+{
+  "format": "question-bundle/0",
+  "work": "dokgachon",
+  "status": "approved",
+  "question": {
+    "number": 29,
+    "stem": "‘독가촌’에 대한 설명으로 가장 적절한 것은?",
+    "polarity": "positive",
+    "answer": 1,
+    "paper": "홀수형",
+    "points": "2점",
+    "bogi": null,
+    "scope": {
+      "kind": "출제 지문",
+      "label": "‘독가촌’",
+      "passage_segments": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "basis": "발문은 지문의 구간 표지([A]·㉠~㉤·ⓐ·ⓑ)가 아니라 대상('독가촌')을 지정한다(카드 1-2 \"'독가촌' 단일 대상 지정형\"). 도구상자 Part 2 0단계의 적용 범위 구분(지문 전체 / [A]~[E] / ㉠~㉤ / ⓐ~ⓖ)에 따라 지문 전체로 두었다. 사이트 근거 패널은 구간 3·4·5(parts:[3,4,5])만 보이고, 구간 1에도 '독가촌'이 두 번 나온다(온 씨의 발화)"
+    },
+    "source": [
+      {
+        "kind": "answer_key",
+        "ref": "content/sources/set16.md 문항 29",
+        "quote": "**정답**: ①  (출처: 평가원 정답표 홀수형 · 검토자 업로드)"
+      },
+      {
+        "kind": "site",
+        "ref": "QUESTIONS[29]"
+      },
+      {
+        "kind": "card",
+        "ref": "docs/reference/card_set16.md 1-2 출제 패턴 요약",
+        "quote": "29번은 '독가촌' 단일 대상 지정형이며 정답이 개발로 인한 관심 유입을 진술한다"
+      },
+      {
+        "kind": "toolbox",
+        "ref": "docs/reference/현대소설_서사_개념도구상자_v4_2.md Part 3 0단계",
+        "quote": "| 29 | '독가촌'에 대한 설명으로 가장 적절한 것은? | [3점] 표기 없음 | 없음 | ① |"
+      },
+      {
+        "kind": "teacher",
+        "ref": "2026-11-16 교사 위임(추천안): 배점 2점을 사이트 값으로, 범위는 출제 지문(구간 1~5) 그대로 둠. 27번 결정(배점 2점, 사이트 값으로 확정) 준용"
+      }
+    ]
+  },
+  "annotations": [
+    {
+      "id": "dokgachon.a13",
+      "source_ref": "EXCERPTS[3][0].highlights[3]",
+      "span": "불모의 황무지였던 이곳 독가촌 일대가 하루아침에 각광을 받는 지대로 둔갑이 되었기 때문",
+      "passage_segment": 3,
+      "tools": {
+        "primary": "09",
+        "secondary": []
+      },
+      "conditions": [
+        {
+          "tool": "09",
+          "key": "condition",
+          "approved": [
+            {
+              "id": "dokgachon.a13.condition.v1",
+              "label": "불모의 황무지가 하루아침에 각광을 받는 지대로 둔갑함(공간의 변모)",
+              "accept": [
+                "공간의 변모",
+                "각광을 받는 지대로 둔갑",
+                "황무지가 각광받는 지대로",
+                "황무지에서 각광받는 지대로"
+              ],
+              "source": [
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[3][0].highlights[3].title",
+                  "quote": "공간의 변모 — 갈등의 발원지"
+                },
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[3][0].highlights[3].body",
+                  "quote": "황무지가 ‘각광받는 지대’로 ‘둔갑’했다는 표현이 그 급작스러움과 외부성을 함축한다."
+                },
+                {
+                  "kind": "canonical",
+                  "ref": "content/sources/set16.md 지문",
+                  "quote": "아무도 거들떠보지 않던 심심산골, 불모의 황무지였던 이곳 독가촌 일대가 하루아침에 각광을 받는 지대로 둔갑이 되었기 때문에 생긴 일이었다."
+                }
+              ]
+            }
+          ],
+          "misjudgments": [
+            {
+              "id": "dokgachon.a13.condition.m1",
+              "label": "주민의 노력으로 각광을 받는 지대가 됨",
+              "accept": [
+                "주민의 노력으로 각광",
+                "주민의 노력",
+                "마을 사람들의 노력"
+              ],
+              "trap": 1,
+              "rebuttal_span": "하루아침에 각광을 받는 지대로 둔갑이 되었기",
+              "source": [
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[3][0].highlights[4].body — 다른 주석 a14의 해설(B3)",
+                  "quote": "독가촌이 ‘각광받는 지대’가 된 것은 주민의 노력이 아니라 외부 조건(고속도로·관광) 때문이며"
+                },
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[3][0].highlights[3].body",
+                  "quote": "황무지가 ‘각광받는 지대’로 ‘둔갑’했다는 표현이 그 급작스러움과 외부성을 함축한다."
+                },
+                {
+                  "kind": "card",
+                  "ref": "docs/reference/card_set16.md 문항 3 함정 선지 분석",
+                  "quote": "⑤ 함정 유형: #1 인과 전도 — 피땀은 농촌 개척용, 관광 조건은 입지적 요인"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tool": "09",
+          "key": "enables",
+          "approved": [
+            {
+              "id": "dokgachon.a13.enables.v1",
+              "label": "‘이러한 사단’(온 씨와의 충돌)이 벌어진 근본 원인이 됨",
+              "accept": [
+                "이러한 사단의 근본 원인",
+                "근본 원인",
+                "사건을 발생시키는 조건",
+                "갈등의 발원지",
+                "갈등을 촉발"
+              ],
+              "source": [
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[3][0].highlights[3].body",
+                  "quote": "‘이러한 사단’(온 씨와의 충돌)이 벌어진 근본 원인은 공간의 변모다."
+                },
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[3][0].highlights[3].body",
+                  "quote": "배경이 단순한 무대가 아니라 사건을 발생시키는 조건임을 보여 준다."
+                },
+                {
+                  "kind": "canonical",
+                  "ref": "content/sources/set16.md 지문",
+                  "quote": "이러한 사단이 벌어지게 된 것은 다름이 아니었다."
+                },
+                {
+                  "kind": "toolbox",
+                  "ref": "docs/reference/현대소설_서사_개념도구상자_v4_2.md 개념 09 「독가촌 풍경」",
+                  "quote": "독가촌은 생활 공동체이면서 외부 자본의 개발 대상이 된 공간이다. 의미의 변화가 갈등을 촉발한다."
+                }
+              ]
+            }
+          ],
+          "misjudgments": [
+            {
+              "id": "dokgachon.a13.enables.m1",
+              "label": "단순한 무대",
+              "accept": [
+                "단순한 무대",
+                "무대"
+              ],
+              "trap": 8,
+              "rebuttal_span": "이러한 사단이 벌어지게 된 것은",
+              "source": [
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[3][0].highlights[3].body",
+                  "quote": "배경이 단순한 무대가 아니라 사건을 발생시키는 조건임을 보여 준다."
+                },
+                {
+                  "kind": "teacher",
+                  "ref": "2026-11-16 교사 위임(추천안): trap 8(공간 의미 혼동 — 사건을 발생시키는 조건인 공간의 기능을 '단순한 무대'로 바꿔치기)(2026-11-16 교사 승인)"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "core_note": {
+        "text": "불모의 황무지였던 독가촌이 하루아침에 각광을 받는 지대로 둔갑한 공간의 변모가 ‘이러한 사단’, 곧 온 씨와의 충돌이 벌어진 근본 원인이다.",
+        "layers": [
+          "FACT",
+          "INFERENCE"
+        ],
+        "requires": [
+          "condition"
+        ]
+      },
+      "extended_note": {
+        "source": {
+          "kind": "site",
+          "ref": "EXCERPTS[3][0].highlights[3].body"
+        },
+        "reveal": "after_question"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "question",
+          "text": "이 공간은 어떤 상태에서 어떤 상태로 바뀌었는가? 그 변화는 앞에서 벌어진 일과 어떻게 이어지는가?"
+        },
+        {
+          "level": 2,
+          "type": "mark_span",
+          "span": "이러한 사단이 벌어지게 된 것은"
+        },
+        {
+          "level": 3,
+          "type": "reveal",
+          "ref": "extended_note"
+        }
+      ],
+      "scope": "출제 지문",
+      "selected_by": [
+        "evidence_panel"
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "dokgachon.a14",
+      "source_ref": "EXCERPTS[3][0].highlights[4]",
+      "span": "고속도로와 접속이 되게 될 교통 요충지가 되었을 뿐 아니라 관광지로서의 좋은 조건을 모두 구비",
+      "passage_segment": 3,
+      "tools": {
+        "primary": "15",
+        "secondary": []
+      },
+      "conditions": [
+        {
+          "tool": "15",
+          "key": "event",
+          "approved": [
+            {
+              "id": "dokgachon.a14.event.v1",
+              "label": "고속도로·관광 조건으로 각광을 받는 지대가 되어 외부 사람들의 관심이 유입됨",
+              "accept": [
+                "외부 사람들의 관심 유입",
+                "외부 사람들의 관심이 유입",
+                "외부의 관심",
+                "관심이 유입"
+              ],
+              "source": [
+                {
+                  "kind": "card",
+                  "ref": "docs/reference/card_set16.md 발췌 4 분석",
+                  "quote": "(도구 15) 고속도로·관광 조건으로 \"각광을 받는 지대로 둔갑\" → 외부 사람들의 관심 유입(29번 정답 ①)."
+                },
+                {
+                  "kind": "card",
+                  "ref": "docs/reference/card_set16.md 문항 3 정답 근거",
+                  "quote": "독가촌이 고속도로 접속 교통 요충지·관광 조건으로 \"각광을 받는 지대로 둔갑\"하며 외부(기업·온 씨 등)의 관심이 유입 — 발췌 4."
+                },
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[3][0].highlights[4].body",
+                  "quote": "독가촌이 ‘각광받는 지대’가 된 것은 주민의 노력이 아니라 외부 조건(고속도로·관광) 때문이며, 그 결과 외부 사람들의 관심이 유입된다"
+                }
+              ]
+            }
+          ],
+          "misjudgments": [
+            {
+              "id": "dokgachon.a14.event.m1",
+              "label": "여전히 아무도 거들떠보지 않는 곳으로 남음",
+              "accept": [
+                "아무도 거들떠보지 않음",
+                "외부의 관심을 받지 못함",
+                "관심을 받지 못함"
+              ],
+              "trap": 11,
+              "rebuttal_span": "하루아침에 각광을 받는 지대로 둔갑이 되었기",
+              "source": [
+                {
+                  "kind": "canonical",
+                  "ref": "content/sources/set16.md 지문",
+                  "quote": "아무도 거들떠보지 않던 심심산골, 불모의 황무지였던 이곳 독가촌 일대가 하루아침에 각광을 받는 지대로 둔갑이 되었기 때문에 생긴 일이었다."
+                },
+                {
+                  "kind": "teacher",
+                  "ref": "2026-11-16 교사 지시: 필수 칸 사실형 오판 Claude 초안(2026-11-16 교사 승인)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tool": "15",
+          "key": "conflict_condition",
+          "approved": [
+            {
+              "id": "dokgachon.a14.conflict_condition.v1",
+              "label": "외부 조건(고속도로·관광)으로 가치가 높아진 독가촌",
+              "accept": [
+                "외부 조건이 결정한 가치",
+                "외부 조건",
+                "가치가 외부 조건에 의해 결정",
+                "개발로 가치가 높아진 독가촌"
+              ],
+              "source": [
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[3][0].highlights[4].title",
+                  "quote": "외부 조건이 결정한 가치 (29번 ①)"
+                },
+                {
+                  "kind": "sol",
+                  "ref": "QUESTIONS[29].sol",
+                  "quote": "가치가 외부 조건(교통·관광)에 의해 결정된다."
+                },
+                {
+                  "kind": "card",
+                  "ref": "docs/reference/card_set16.md 3-1 도구 15",
+                  "quote": "개발로 가치가 높아진 독가촌에서 공동체 보존의 명분과 개인적 실리 추구의 충돌·자기 합리화"
+                }
+              ]
+            }
+          ],
+          "misjudgments": [
+            {
+              "id": "dokgachon.a14.conflict_condition.m1",
+              "label": "주민의 노력으로 가치가 높아짐",
+              "accept": [
+                "주민의 노력",
+                "주민의 노력으로",
+                "마을 사람들의 노력"
+              ],
+              "trap": 1,
+              "rebuttal_span": "피땀 흘려 오늘의 독가촌으로 개척해 온",
+              "source": [
+                {
+                  "kind": "card",
+                  "ref": "docs/reference/card_set16.md 문항 3 함정 선지 분석",
+                  "quote": "⑤ 함정 유형: #1 인과 전도 — 피땀은 농촌 개척용, 관광 조건은 입지적 요인"
+                },
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[3][0].highlights[4].body",
+                  "quote": "반면 29번 ⑤(‘관광 조건을 갖추려고 마을 사람들이 피땀 흘려 노력’)는 인과를 뒤집은 왜곡이다."
+                },
+                {
+                  "kind": "card",
+                  "ref": "docs/reference/card_set16.md 발췌 4 분석",
+                  "quote": "⑤(\"관광 조건을 갖추려고 마을 사람들이 피땀 흘려\")는 인과 왜곡 — 피땀은 농촌 개척을 위한 것."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "core_note": {
+        "text": "독가촌은 고속도로·관광이라는 외부 조건으로 가치가 높아져 각광을 받는 지대가 되었고, 그 결과 외부 사람들의 관심이 유입된다.",
+        "layers": [
+          "FACT",
+          "INFERENCE"
+        ],
+        "requires": [
+          "event",
+          "conflict_condition"
+        ]
+      },
+      "extended_note": {
+        "source": {
+          "kind": "site",
+          "ref": "EXCERPTS[3][0].highlights[4].body"
+        },
+        "reveal": "after_question"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "question",
+          "text": "독가촌이 각광을 받게 된 것은 무엇 때문인가? 그 결과 독가촌에는 어떤 일이 일어나는가?"
+        },
+        {
+          "level": 2,
+          "type": "mark_span",
+          "span": "오늘의 달라진 인문지리의 환경"
+        },
+        {
+          "level": 3,
+          "type": "reveal",
+          "ref": "extended_note"
+        }
+      ],
+      "scope": "출제 지문",
+      "selected_by": [
+        "title_or_body",
+        "evidence_panel"
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "dokgachon.a16",
+      "source_ref": "EXCERPTS[4][0].highlights[1]",
+      "span": "지목(地目) 변경은 해 두었지만 서류상으로는 그 모든 가옥들이 무허가 주택",
+      "passage_segment": 4,
+      "tools": {
+        "primary": "09",
+        "secondary": []
+      },
+      "conditions": [
+        {
+          "tool": "09",
+          "key": "condition",
+          "approved": [
+            {
+              "id": "dokgachon.a16.condition.v1",
+              "label": "행정 권력의 결정(지목 변경)과 법적 모호함(무허가·권리금)",
+              "accept": [
+                "행정 권력의 결정",
+                "법적 모호함",
+                "제도적 배경"
+              ],
+              "source": [
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[4][0].highlights[1].body",
+                  "quote": "독가촌의 변모는 자연적 변화가 아니라 행정 권력의 결정(지목 변경)과 법적 모호함(무허가·권리금) 위에 놓여 있다."
+                },
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[4][0].highlights[1].title",
+                  "quote": "제도적 배경 — 갈등 뒤의 행정·자본"
+                },
+                {
+                  "kind": "canonical",
+                  "ref": "content/sources/set16.md 지문",
+                  "quote": "행정 당국은 지목(地目) 변경은 해 두었지만 서류상으로는 그 모든 가옥들이 무허가 주택이나 다름없었으며, 따라서 집들의 매매는 권리금에 다름이 아니었다."
+                }
+              ]
+            }
+          ],
+          "misjudgments": [
+            {
+              "id": "dokgachon.a16.condition.m1",
+              "label": "자연적 변화",
+              "accept": [
+                "자연적 변화"
+              ],
+              "trap": 11,
+              "rebuttal_span": "지목(地目) 변경은 해 두었지만",
+              "source": [
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[4][0].highlights[1].body",
+                  "quote": "독가촌의 변모는 자연적 변화가 아니라 행정 권력의 결정(지목 변경)과 법적 모호함(무허가·권리금) 위에 놓여 있다."
+                },
+                {
+                  "kind": "teacher",
+                  "ref": "2026-11-16 교사 위임(추천안): trap 11(지문은 행정 당국이 지목 변경을 해 두었다고 적는다)(2026-11-16 교사 승인)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tool": "09",
+          "key": "enables",
+          "approved": [
+            {
+              "id": "dokgachon.a16.enables.v1",
+              "label": "인물 갈등의 뒤에서 제도·자본·행정이 함께 작동함",
+              "accept": [
+                "제도·자본·행정이 함께 작동",
+                "갈등 뒤의 행정·자본",
+                "사회적 배경"
+              ],
+              "source": [
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[4][0].highlights[1].body",
+                  "quote": "인물 갈등의 뒤에서 제도·자본·행정이 함께 작동한다 — 사회적 배경의 전형."
+                },
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[4][0].highlights[1].title",
+                  "quote": "제도적 배경 — 갈등 뒤의 행정·자본"
+                }
+              ]
+            }
+          ],
+          "misjudgments": [
+            {
+              "id": "dokgachon.a16.enables.m1",
+              "label": "집들의 매매가 막힘",
+              "accept": [
+                "매매가 막힘",
+                "집을 사고팔 수 없음",
+                "집들을 사고팔 수 없게 됨"
+              ],
+              "trap": 11,
+              "rebuttal_span": "따라서 집들의 매매는 권리금에 다름이 아니었다",
+              "source": [
+                {
+                  "kind": "canonical",
+                  "ref": "content/sources/set16.md 지문",
+                  "quote": "행정 당국은 지목(地目) 변경은 해 두었지만 서류상으로는 그 모든 가옥들이 무허가 주택이나 다름없었으며, 따라서 집들의 매매는 권리금에 다름이 아니었다."
+                },
+                {
+                  "kind": "canonical",
+                  "ref": "content/sources/set16.md 지문",
+                  "quote": "허명두 씨가 관청을 들락거리고 야금야금 집들을 사두게 된 것이 이 때문이었다."
+                },
+                {
+                  "kind": "teacher",
+                  "ref": "2026-11-16 교사 지시: 필수 칸 사실형 오판 Claude 초안(2026-11-16 교사 승인)"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "core_note": {
+        "text": "독가촌에는 행정 권력의 결정(지목 변경)과 법적 모호함(무허가·권리금)이 놓여 있고, 인물 갈등의 뒤에서는 제도·자본·행정이 함께 작동한다.",
+        "layers": [
+          "FACT",
+          "INFERENCE"
+        ],
+        "requires": [
+          "condition",
+          "enables"
+        ]
+      },
+      "extended_note": {
+        "source": {
+          "kind": "site",
+          "ref": "EXCERPTS[4][0].highlights[1].body"
+        },
+        "reveal": "after_question"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "question",
+          "text": "행정 당국이 해 둔 일과 서류상의 실제 상태는 어떻게 다른가? 이런 조건은 인물들 사이의 일 뒤에서 어떻게 작동하는가?"
+        },
+        {
+          "level": 2,
+          "type": "mark_span",
+          "span": "권리금에 다름이 아니었다"
+        },
+        {
+          "level": 3,
+          "type": "reveal",
+          "ref": "extended_note"
+        }
+      ],
+      "scope": "출제 지문",
+      "selected_by": [
+        "evidence_panel"
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "dokgachon.a17",
+      "source_ref": "EXCERPTS[4][0].highlights[2]",
+      "span": "불하를 내게 될 적에는 이미 지어진 집 임자에게 기득권을 부여하게 될 터",
+      "passage_segment": 4,
+      "tools": {
+        "primary": "09",
+        "secondary": []
+      },
+      "conditions": [
+        {
+          "tool": "09",
+          "key": "condition",
+          "approved": [
+            {
+              "id": "dokgachon.a17.condition.v1",
+              "label": "기득권 부여는 ‘불하를 내게 될 적에는’이라는 미래 시점의 사안",
+              "accept": [
+                "미래 시점의 사안",
+                "미래의 일",
+                "불하 시 부여될 미래 사안",
+                "미래"
+              ],
+              "source": [
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[4][0].highlights[2].body",
+                  "quote": "기득권 부여는 ‘불하를 내게 될 적에는’이라는 미래 시점의 사안이다."
+                },
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[4][0].highlights[2].title",
+                  "quote": "29번 ②의 반례 — 기득권은 ‘미래’의 일"
+                },
+                {
+                  "kind": "canonical",
+                  "ref": "content/sources/set16.md 지문",
+                  "quote": "물론 불하를 내게 될 적에는 이미 지어진 집 임자에게 기득권을 부여하게 될 터이었다."
+                }
+              ]
+            }
+          ],
+          "misjudgments": [
+            {
+              "id": "dokgachon.a17.condition.m1",
+              "label": "기득권이 이미 부여됨",
+              "accept": [
+                "이미 부여",
+                "이미 기득권을 받음",
+                "기득권을 받은 뒤"
+              ],
+              "trap": 1,
+              "rebuttal_span": "불하를 내게 될 적에는",
+              "source": [
+                {
+                  "kind": "card",
+                  "ref": "docs/reference/card_set16.md 문항 3 함정 선지 분석",
+                  "quote": "② 함정 유형: 시제·주체 왜곡 — 기득권은 불하 시 부여될 미래 사안, '부여받고서'가 거짓"
+                },
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[4][0].highlights[2].body",
+                  "quote": "29번 ②는 허명두가 ‘기득권을 부여받고서’ 집을 사들인다고 하나, 본문은 그가 미래의 기득권을 노리고 미리 사두는 중임을 말한다 — 시제가 뒤집힌 오독."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tool": "09",
+          "key": "enables",
+          "approved": [
+            {
+              "id": "dokgachon.a17.enables.v1",
+              "label": "허명두가 미래의 기득권을 노리고 집들을 미리 사 둠",
+              "accept": [
+                "미래의 기득권을 노리고",
+                "미리 사 둠",
+                "미리 사두는 중"
+              ],
+              "source": [
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[4][0].highlights[2].body",
+                  "quote": "본문은 그가 미래의 기득권을 노리고 미리 사두는 중임을 말한다"
+                },
+                {
+                  "kind": "canonical",
+                  "ref": "content/sources/set16.md 지문",
+                  "quote": "허명두 씨가 관청을 들락거리고 야금야금 집들을 사두게 된 것이 이 때문이었다."
+                }
+              ]
+            }
+          ],
+          "misjudgments": [
+            {
+              "id": "dokgachon.a17.enables.m1",
+              "label": "기득권을 부여받고서 집들을 사들임",
+              "accept": [
+                "기득권을 부여받고서",
+                "부여받고서 사들임",
+                "기득권을 받은 뒤 사들임"
+              ],
+              "trap": 1,
+              "rebuttal_span": "불하를 내게 될 적에는",
+              "source": [
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[4][0].highlights[2].body",
+                  "quote": "29번 ②는 허명두가 ‘기득권을 부여받고서’ 집을 사들인다고 하나, 본문은 그가 미래의 기득권을 노리고 미리 사두는 중임을 말한다 — 시제가 뒤집힌 오독."
+                },
+                {
+                  "kind": "card",
+                  "ref": "docs/reference/card_set16.md 문항 3 함정 선지 분석",
+                  "quote": "② 함정 유형: 시제·주체 왜곡 — 기득권은 불하 시 부여될 미래 사안, '부여받고서'가 거짓"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "core_note": {
+        "text": "기득권 부여는 ‘불하를 내게 될 적에는’이라는 미래 시점의 사안이고, 허명두는 이 미래의 기득권을 노리고 집들을 미리 사 둔다.",
+        "layers": [
+          "FACT",
+          "INFERENCE"
+        ],
+        "requires": [
+          "condition",
+          "enables"
+        ]
+      },
+      "extended_note": {
+        "source": {
+          "kind": "site",
+          "ref": "EXCERPTS[4][0].highlights[2].body"
+        },
+        "reveal": "after_question"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "question",
+          "text": "기득권이 부여되는 때는 언제로 제시되어 있는가? 허명두가 집들을 사 두는 일은 그때와 어떤 관계에 있는가?"
+        },
+        {
+          "level": 2,
+          "type": "mark_span",
+          "span": "불하를 내게 될 적에는"
+        },
+        {
+          "level": 3,
+          "type": "reveal",
+          "ref": "extended_note"
+        }
+      ],
+      "scope": "출제 지문",
+      "selected_by": [
+        "title_or_body",
+        "evidence_panel"
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "dokgachon.a20",
+      "source_ref": "EXCERPTS[5][0].highlights[0]",
+      "span": "전국 각처에서 찾아든 사람들이 이곳 독가촌에 정착하여 그럭저럭 안정을 얻을 만하게 된 이즈음 이곳이 외부의 자본에 의해 관광지로 돼 버린다면",
+      "passage_segment": 5,
+      "tools": {
+        "primary": "02",
+        "secondary": []
+      },
+      "conditions": [
+        {
+          "tool": "02",
+          "key": "speaker",
+          "approved": [
+            {
+              "id": "dokgachon.a20.speaker.v1",
+              "label": "이야기 외부 서술자",
+              "accept": [
+                "이야기 외부 서술자",
+                "이야기 외부의 서술자",
+                "서술자"
+              ],
+              "source": [
+                {
+                  "kind": "canonical",
+                  "ref": "content/sources/set16.md 문항 30 〈보기〉",
+                  "quote": "윗글에서 서술자는 부정적 인물인 허명두에게 초점화하여 그의 내면을 서술하였다."
+                },
+                {
+                  "kind": "card",
+                  "ref": "docs/reference/card_set16.md 2. 작품 기본 정보",
+                  "quote": "3인칭 — 이야기 외부 서술자"
+                }
+              ]
+            }
+          ],
+          "misjudgments": []
+        },
+        {
+          "tool": "02",
+          "key": "focalizer",
+          "approved": [
+            {
+              "id": "dokgachon.a20.focalizer.v1",
+              "label": "허명두",
+              "accept": [
+                "허명두",
+                "허명두 씨"
+              ],
+              "source": [
+                {
+                  "kind": "canonical",
+                  "ref": "content/sources/set16.md 문항 30 〈보기〉",
+                  "quote": "윗글에서 서술자는 부정적 인물인 허명두에게 초점화하여 그의 내면을 서술하였다."
+                },
+                {
+                  "kind": "card",
+                  "ref": "docs/reference/card_set16.md 2. 작품 기본 정보",
+                  "quote": "허명두 — 서술자가 '부정적 인물' 허명두에게 초점화해 그의 내면을 서술(30번 〈보기〉 명시)"
+                }
+              ]
+            }
+          ],
+          "misjudgments": []
+        },
+        {
+          "tool": "02",
+          "key": "judge",
+          "approved": [
+            {
+              "id": "dokgachon.a20.judge.v1",
+              "label": "허명두",
+              "accept": [
+                "허명두",
+                "허명두 씨"
+              ],
+              "source": [
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[5][0].highlights[0].body",
+                  "quote": "㉢에서 허명두는 온 씨가 우려하는 ‘안정의 위협’을 자기 안에서 정확히 재구성한다"
+                },
+                {
+                  "kind": "card",
+                  "ref": "docs/reference/card_set16.md 발췌 3 분석",
+                  "quote": "㉢에서 허명두는 온 씨가 우려하는 바(정착민의 안정 위협)와 그 주장의 옳음을"
+                }
+              ]
+            }
+          ],
+          "misjudgments": [
+            {
+              "id": "dokgachon.a20.judge.m1",
+              "label": "서술자",
+              "accept": [
+                "서술자",
+                "이야기 외부 서술자"
+              ],
+              "trap": 2,
+              "rebuttal_span": "온 씨가 무슨 이야기를 하고 싶어 하는지 모르는 바는 아니었다",
+              "source": [
+                {
+                  "kind": "toolbox",
+                  "ref": "docs/reference/현대소설_서사_개념도구상자_v4_2.md Part 3 1단계",
+                  "quote": "이야기 외부의 서술자가 허명두의 내면과 판단에 밀착한다. 허명두의 생각이 자세히 제시되어도 작품이 그 생각에 동의하는 것은 아니다."
+                },
+                {
+                  "kind": "toolbox",
+                  "ref": "docs/reference/현대소설_서사_개념도구상자_v4_2.md 개념 02 헷갈리기 쉬운 점 3",
+                  "quote": "초점 인물의 판단을 객관적 사실로 바꾸지 않는다."
+                },
+                {
+                  "kind": "card",
+                  "ref": "docs/reference/card_set16.md 문항 4 정답 근거",
+                  "quote": "㉢에서 허명두는 온 씨의 생각(전국 각처 정착민의 안정 위협)과 그 주장의 옳음을 헤아린다."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "core_note": {
+        "text": "이야기 외부 서술자가 허명두에게 초점화하여 서술하며, 이 대목에 담긴 판단은 허명두의 것이다.",
+        "layers": [
+          "FACT",
+          "INFERENCE"
+        ],
+        "requires": [
+          "judge"
+        ]
+      },
+      "extended_note": {
+        "source": {
+          "kind": "site",
+          "ref": "EXCERPTS[5][0].highlights[0].body"
+        },
+        "reveal": "after_question"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "question",
+          "text": "이 대목에 담긴 걱정은 원래 누구의 생각인가? 허명두는 그 생각을 어떻게 받아들이며, 변화가 무엇 때문에 일어난다고 보는가?"
+        },
+        {
+          "level": 2,
+          "type": "mark_span",
+          "span": "외부의 자본에 의해"
+        },
+        {
+          "level": 3,
+          "type": "reveal",
+          "ref": "extended_note"
+        }
+      ],
+      "scope": "지정 구간",
+      "selected_by": [
+        "evidence_panel"
+      ],
+      "status": "approved"
+    }
+  ],
+  "choices": [
+    {
+      "id": "dokgachon.q29.c1",
+      "number": 1,
+      "text": "고속도로가 연결될 것이 알려진 후 외부 사람들의 관심을 받게 된 곳이다.",
+      "verdict": "appropriate",
+      "segments": [
+        {
+          "id": "dokgachon.q29.c1.a",
+          "text": "고속도로가 연결될 것이 알려진 후 외부 사람들의 관심을 받게 된 곳이다.",
+          "truth": true,
+          "evidence": "linked"
+        }
+      ],
+      "segmentation": {
+        "basis": "proposed"
+      },
+      "traps": [],
+      "status": "approved"
+    },
+    {
+      "id": "dokgachon.q29.c2",
+      "number": 2,
+      "text": "허명두가 지목 변경으로 기득권을 부여받고서 집들을 사들이고 있는 곳이다.",
+      "verdict": "inappropriate",
+      "segments": [
+        {
+          "id": "dokgachon.q29.c2.a",
+          "role": "front",
+          "text": "허명두가 지목 변경으로 기득권을 부여받고서",
+          "truth": false,
+          "evidence": "linked"
+        },
+        {
+          "id": "dokgachon.q29.c2.b",
+          "role": "back",
+          "text": "집들을 사들이고 있는 곳이다.",
+          "truth": true,
+          "evidence": "linked"
+        }
+      ],
+      "segmentation": {
+        "basis": "proposed",
+        "source": {
+          "kind": "card",
+          "ref": "docs/reference/card_set16.md 문항 3 함정 선지 분석",
+          "quote": "② 함정 유형: 시제·주체 왜곡 — 기득권은 불하 시 부여될 미래 사안, '부여받고서'가 거짓"
+        }
+      },
+      "traps": [
+        1
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "dokgachon.q29.c3",
+      "number": 3,
+      "text": "마을 사람들이 농사를 지어 왔지만 여전히 경제적으로 자립하기 어려운 곳이다.",
+      "verdict": "inappropriate",
+      "segments": [
+        {
+          "id": "dokgachon.q29.c3.a",
+          "role": "front",
+          "text": "마을 사람들이 농사를 지어 왔지만",
+          "truth": true,
+          "evidence": "none"
+        },
+        {
+          "id": "dokgachon.q29.c3.b",
+          "role": "back",
+          "text": "여전히 경제적으로 자립하기 어려운 곳이다.",
+          "truth": false,
+          "evidence": "linked"
+        }
+      ],
+      "segmentation": {
+        "basis": "proposed",
+        "source": {
+          "kind": "card",
+          "ref": "docs/reference/card_set16.md 문항 3 함정 선지 분석",
+          "quote": "③ 함정 유형: 사실 왜곡 — \"어느 정도 자립할 수 있는 터전도 굳혀 놓은\" (어느 정도 자립 가능한 터전 마련)"
+        }
+      },
+      "traps": [
+        11
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "dokgachon.q29.c4",
+      "number": 4,
+      "text": "온 씨가 마을 사람들과 함께 농업 중심의 기존 생활양식을 바꾸려 하는 곳이다.",
+      "verdict": "inappropriate",
+      "segments": [
+        {
+          "id": "dokgachon.q29.c4.a",
+          "text": "온 씨가 마을 사람들과 함께 농업 중심의 기존 생활양식을 바꾸려 하는 곳이다.",
+          "truth": false,
+          "evidence": "linked"
+        }
+      ],
+      "segmentation": {
+        "basis": "proposed"
+      },
+      "traps": [
+        2
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "dokgachon.q29.c5",
+      "number": 5,
+      "text": "관광지로서의 좋은 조건을 갖추게 하려고 마을 사람들이 피땀 흘려 노력한 곳이다.",
+      "verdict": "inappropriate",
+      "segments": [
+        {
+          "id": "dokgachon.q29.c5.a",
+          "text": "관광지로서의 좋은 조건을 갖추게 하려고 마을 사람들이 피땀 흘려 노력한 곳이다.",
+          "truth": false,
+          "evidence": "linked"
+        }
+      ],
+      "segmentation": {
+        "basis": "proposed"
+      },
+      "traps": [
+        1
+      ],
+      "status": "approved"
+    }
+  ],
+  "links": [
+    {
+      "annotation": "dokgachon.a14",
+      "choice": "dokgachon.q29.c1",
+      "segment": "dokgachon.q29.c1.a",
+      "relation": "supports",
+      "source": [
+        {
+          "kind": "site",
+          "ref": "EXCERPTS[3][0].highlights[4].body",
+          "quote": "그 결과 외부 사람들의 관심이 유입된다 — 29번 정답 ①."
+        },
+        {
+          "kind": "sol",
+          "ref": "QUESTIONS[29].sol",
+          "quote": "고속도로 연결이 알려진 후 외부 사람들의 관심을 받게 된 곳."
+        }
+      ]
+    },
+    {
+      "annotation": "dokgachon.a13",
+      "choice": "dokgachon.q29.c1",
+      "segment": "dokgachon.q29.c1.a",
+      "relation": "supports",
+      "source": [
+        {
+          "kind": "card",
+          "ref": "docs/reference/card_set16.md 발췌 4 분석",
+          "quote": "(도구 15) 고속도로·관광 조건으로 \"각광을 받는 지대로 둔갑\" → 외부 사람들의 관심 유입(29번 정답 ①)."
+        }
+      ]
+    },
+    {
+      "annotation": "dokgachon.a17",
+      "choice": "dokgachon.q29.c2",
+      "segment": "dokgachon.q29.c2.a",
+      "relation": "contradicts",
+      "source": [
+        {
+          "kind": "site",
+          "ref": "EXCERPTS[4][0].highlights[2].body",
+          "quote": "29번 ②는 허명두가 ‘기득권을 부여받고서’ 집을 사들인다고 하나, 본문은 그가 미래의 기득권을 노리고 미리 사두는 중임을 말한다 — 시제가 뒤집힌 오독."
+        },
+        {
+          "kind": "card",
+          "ref": "docs/reference/card_set16.md 문항 3 함정 선지 분석",
+          "quote": "② 함정 유형: 시제·주체 왜곡 — 기득권은 불하 시 부여될 미래 사안, '부여받고서'가 거짓"
+        }
+      ]
+    },
+    {
+      "annotation": "dokgachon.a17",
+      "choice": "dokgachon.q29.c2",
+      "segment": "dokgachon.q29.c2.b",
+      "relation": "supports",
+      "source": [
+        {
+          "kind": "site",
+          "ref": "EXCERPTS[4][0].highlights[2].body",
+          "quote": "29번 ②는 허명두가 ‘기득권을 부여받고서’ 집을 사들인다고 하나, 본문은 그가 미래의 기득권을 노리고 미리 사두는 중임을 말한다 — 시제가 뒤집힌 오독."
+        },
+        {
+          "kind": "card",
+          "ref": "docs/reference/card_set16.md 문항 3 함정 선지 분석",
+          "quote": "② 함정 유형: 시제·주체 왜곡 — 기득권은 불하 시 부여될 미래 사안, '부여받고서'가 거짓"
+        },
+        {
+          "kind": "teacher",
+          "ref": "2026-11-16 교사 위임(추천안): 사이트 a17 본문이 ②를 들어 '미리 사두는 중'이라 적어 ② 뒷절에 supports로 이음(I06)"
+        }
+      ]
+    },
+    {
+      "passage_span": {
+        "span": "이 마을을 지켜야 한다는 것이 틀린 말일 수는 없는 것이었다"
+      },
+      "choice": "dokgachon.q29.c4",
+      "segment": "dokgachon.q29.c4.a",
+      "relation": "contradicts",
+      "source": [
+        {
+          "kind": "card",
+          "ref": "docs/reference/card_set16.md 문항 3 함정 선지 분석",
+          "quote": "④ 함정 유형: 주객 전도 — 온 씨는 기존 생활을 **지키려** 함"
+        },
+        {
+          "kind": "teacher",
+          "ref": "2026-11-16 교사 위임(추천안): 카드의 '지키려 함'을 open_issues I04의 후보 정본 구절에 대응시킴(2026-11-16 교사 승인)"
+        }
+      ]
+    },
+    {
+      "passage_span": {
+        "span": "어느 정도 자립할 수 있는 터전도 굳혀 놓은"
+      },
+      "choice": "dokgachon.q29.c3",
+      "segment": "dokgachon.q29.c3.b",
+      "relation": "contradicts",
+      "source": [
+        {
+          "kind": "card",
+          "ref": "docs/reference/card_set16.md 문항 3 함정 선지 분석",
+          "quote": "③ 함정 유형: 사실 왜곡 — \"어느 정도 자립할 수 있는 터전도 굳혀 놓은\" (어느 정도 자립 가능한 터전 마련)"
+        },
+        {
+          "kind": "site",
+          "ref": "assets/question-evidence.js 87행 (29번 근거 패널, 구간 5 강조 구절)",
+          "quote": "if(number===29 && part===5)phrases.push('농촌 부락으로서는 어느 정도 자립할 수 있는 터전도 굳혀 놓은 게 사실이었다');"
+        }
+      ]
+    },
+    {
+      "annotation": "dokgachon.a14",
+      "choice": "dokgachon.q29.c5",
+      "segment": "dokgachon.q29.c5.a",
+      "relation": "contradicts",
+      "source": [
+        {
+          "kind": "site",
+          "ref": "EXCERPTS[3][0].highlights[4].body",
+          "quote": "반면 29번 ⑤(‘관광 조건을 갖추려고 마을 사람들이 피땀 흘려 노력’)는 인과를 뒤집은 왜곡이다."
+        },
+        {
+          "kind": "card",
+          "ref": "docs/reference/card_set16.md 문항 3 함정 선지 분석",
+          "quote": "⑤ 함정 유형: #1 인과 전도 — 피땀은 농촌 개척용, 관광 조건은 입지적 요인"
+        }
+      ]
+    }
+  ],
+  "open_issues": [
+    {
+      "id": "I01",
+      "target": "question.scope",
+      "issue": "발문이 구간이 아니라 대상('독가촌')을 지정해 범위를 '출제 지문'(구간 1~5)으로 두었다. 29번의 적용 범위를 직접 적은 자료는 없다. 사이트 근거 패널은 parts:[3,4,5]이고 구간 3·4의 position에 \"(28번·29번 대상)\"이라 적었다. 선지 ④(온 씨)의 판단에는 구간 1의 온 씨 발화와 구간 5가 걸린다. 범위를 [3,4,5]로 좁힐지 정해야 한다. [2026-11-16 교사 위임(추천안): '출제 지문'(구간 1~5) 그대로 둔다(데이터를 덜 바꾸는 안). ④ 판정에 걸리는 구간 1·5가 범위 안에 남는다]",
+      "status": "해소"
+    },
+    {
+      "id": "I02",
+      "target": "question.points",
+      "issue": "배점: 사이트 \"2점\", 정본 레이어 \"2점(추정)\", 도구상자 Part 3 \"[3점] 표기 없음\". 27번 I02·28번 I01과 같은 문제다. 확정 값이 없다. [2026-11-16 교사 위임(추천안): 사이트 값 2점으로 둔다. 27번 결정(배점 2점, 사이트 값으로 확정) 준용. question.source에 teacher 항목으로 적었다]",
+      "status": "해소"
+    },
+    {
+      "id": "I03",
+      "target": "dokgachon.q29.c3",
+      "issue": "선지 ③에는 근거 주석이 없다. 카드의 반박 구절 \"어느 정도 자립할 수 있는 터전도 굳혀 놓은\"(정본 구간 5)은 어느 주석의 구절·해설에도 없다. 사이트 근거 패널은 이 문장을 주석이 아닌 강조 구절로 따로 보인다(assets/question-evidence.js 87행). 근거 없음으로 둘지 교사가 주석을 추가할지 정해야 한다. c3.a(\"농사를 지어 왔지만\")의 참거짓을 적은 자료도 없어 truth를 ‘미정’으로 두었다(후보: 참. 정본 \"농촌 부락\", \"귀농 개척자들\"). [2026-11-16 해소: A3에 따라 연결표가 지문 구절 \"어느 정도 자립할 수 있는 터전도 굳혀 놓은\"을 직접 가리킨다(c3.b, contradicts, 출처 카드 문항 3 함정 선지 분석·사이트 근거 패널). c3.a의 참거짓 ‘미정’은 I16으로 옮겼다]",
+      "status": "해소"
+    },
+    {
+      "id": "I04",
+      "target": "dokgachon.q29.c4",
+      "issue": "선지 ④를 다룬 주석 문장이 없다. 카드는 \"④ 함정 유형: 주객 전도 — 온 씨는 기존 생활을 **지키려** 함\"이라고만 적었다. 후보: a20(link 값 \"온 씨가 우려하는 ‘안정의 위협’\", 카드 발췌 3 \"온 씨가 우려하는 바(정착민의 안정 위협)\"), 근거 주석 밖의 a01(온 씨의 발화, 공동체 주체라는 가치)과 정본 구간 5 \"이 마을을 지켜야 한다는 것이 틀린 말일 수는 없는 것이었다\". evidence를 tbd로 두었다. [2026-11-16 교사 위임(추천안): 카드 문항 3 함정 선지 분석이 ④를 가리키므로(\"온 씨는 기존 생활을 지키려 함\") 연결표가 위 후보 정본 구절을 직접 가리키게 했다(passage_span → c4.a, contradicts, A3 방식). evidence는 linked. 구절 선택은 승인 대기(I21)]",
+      "status": "해소"
+    },
+    {
+      "id": "I05",
+      "target": "dokgachon.a16, dokgachon.a18, dokgachon.a20",
+      "issue": "세 주석은 근거 패널로만 뽑혔고 29번 어느 선지와도 연결이 적혀 있지 않다. 후보: a16→c2.a(\"지목 변경은 해 두었지만 … 무허가 주택\"), a18→c2.b(\"집들을 사들여 옴\"), a20→c4(I04) 또는 c3(근거 패널이 구간 5에서 a20과 자립 문장을 함께 보임). 근거 주석에서 뺄지, 연결을 정할지 정해야 한다. [2026-11-16 교사 위임(추천안): 세 주석 모두 근거 주석으로 둔다(근거 패널로 뽑혀 27번 선정 규칙상 뺄 수 없다). 기존 자료가 이들을 29번 선지 구간에 잇지 않으므로 연결을 새로 만들지 않았다. a18은 27번 승인 본체를 바꿀 수 없어 필수 칸 fact·attitude에 오판을 둘 수 없으므로 덧붙임 given: true(주어진 주석)로 두었다(27번 a18 처리와 같은 모양, 승인 대기 I21). a16은 필수 칸 enables에 사실형 오판 초안을 더했다. a20은 필수 칸 judge에 오판이 있어 그대로다]",
+      "status": "해소"
+    },
+    {
+      "id": "I06",
+      "target": "dokgachon.q29.c2.b",
+      "issue": "② 뒷절(\"집들을 사들이고 있는 곳이다.\")을 참으로 둔 근거는 카드가 거짓 부분을 \"'부여받고서'\"로만 지목한 것과 사이트 a17 본문 \"미리 사두는 중\"이다. 구간 단위로 적은 자료는 없다. 근거 주석 후보는 a17(본문 \"미래의 기득권을 노리고 미리 사두는 중\")과 a18(fact \"관청을 드나들며 독가촌의 집들을 사들여 옴\")이어서 evidence를 tbd로 두었다. [2026-11-16 교사 위임(추천안): 사이트 a17 본문이 ②를 들어 \"본문은 그가 미래의 기득권을 노리고 미리 사두는 중임을 말한다\"고 적었으므로 a17 → c2.b(supports)로 잇고 evidence를 linked로 바꿨다. 이 구간 판정에 쓰이는 a17 enables(\"허명두가 미래의 기득권을 노리고 집들을 미리 사 둠\")를 a17 requires에 더했다(B5 기준, 초안). a18은 연결 출처가 없어 잇지 않았다]",
+      "status": "해소"
+    },
+    {
+      "id": "I07",
+      "target": "dokgachon.a20 (30번과 공유)",
+      "issue": "a20은 30번 파일의 값을 글자 그대로 옮겼다(SAME). 보조 도구 11과 그 조건(〈보기〉의 '헤아림', 적용 범위 '지정 구간', 오판 3개)은 30번 〈보기〉에만 해당한다. 29번에는 〈보기〉가 없고 발문 범위도 ㉠~㉤이 아니다. 분석 범위 '지정 구간'도 29번의 '출제 지문'과 다르다. 30번 I06과 같은 문제다. 29번에서는 a20의 어떤 조건이 필요한지 자료가 정하지 않는다. [2026-11-16 해소: A1에 따라 30번 파일에서 도구 11과 그 조건·오판을 30번의 덧붙임(overlays)으로 옮겼다. 29번의 a20은 공유 본체(도구 02와 그 조건 3개, 핵심 주석 첫 문장)만 가지며 덧붙임이 없다. 분석 범위 문제는 I17로 옮겼다]",
+      "status": "해소"
+    },
+    {
+      "id": "I08",
+      "target": "dokgachon.a14 tools, conditions",
+      "issue": "사이트 태그 15(주제 의식)를 따랐다(카드 문항 3 적용 도구 09·15와도 맞다). 15의 조건 틀(중심 사건·인물의 선택·한계·갈등의 조건·결말의 상태·문제의식)은 작품 전체의 주제를 한 문장으로 묶는 틀이어서 a14 자료로는 event·conflict_condition 두 칸만 채웠다. 두 값은 내용이 겹친다(외부 조건→각광→관심 유입). '외부 조건으로 가치가 높아진 독가촌'을 갈등의 조건에 둔 것은 카드 3-1 도구 15 \"개발로 가치가 높아진 독가촌에서 … 충돌\"에 기댄 구조화 판단이다. choice_limit·ending·concern의 후보는 작품 수준 진술(카드 2절 주제적 초점, 도구상자 Part 3 7단계)뿐이라 ‘미정’으로 두었다(30번 I07과 같은 성격). [2026-11-16 교사 위임(추천안): 도구·두 칸 배정은 지금대로 둔다. choice_limit·ending·concern 세 칸은 필수 칸이 아니고 값이 ‘미정’이라 데이터에서 뺐다(27번 G2 선례: 빈 선택 칸 제거). 필수 칸 event에는 사실형 오판 초안을 더했다]",
+      "status": "해소"
+    },
+    {
+      "id": "I09",
+      "target": "dokgachon.a13, a16, a17 experience",
+      "issue": "도구 09의 '인물에게 만드는 경험'을 적은 자료가 없다. 후보: a16·a17은 정본 \"허명두 씨가 관청을 들락거리고 야금야금 집들을 사두게 된 것이 이 때문이었다.\", a13은 카드 3-1 도구 09 \"(추론: 공동체 존속·주민 선택을 위협하는 요인)\". 어느 것도 해당 주석의 자료가 아니어서 쓰지 않았다. [2026-11-16 교사 위임(추천안): 세 주석의 experience 칸은 필수 칸이 아니고 값이 ‘미정’이라 데이터에서 뺐다(27번 G2 선례)]",
+      "status": "해소"
+    },
+    {
+      "id": "I10",
+      "target": "dokgachon.a17 enables",
+      "issue": "\"허명두가 미래의 기득권을 노리고 집들을 미리 사 둠\"을 '사건과 갈등을 어떻게 가능하게 하는가'에 두었다. 정본 \"…사두게 된 것이 이 때문이었다\"의 '이'는 지목 변경·권리금·기득권 부여를 함께 가리켜 a16과 a17에 걸친다. a16의 enables에는 사이트 a16 본문(\"제도·자본·행정이 함께 작동\")을 썼다. 매입 행위를 a16에도 둘지, 이 값이 '경험'인지 '사건을 가능하게 함'인지 정해야 한다. [2026-11-16 교사 위임(추천안): 지금대로 a17 enables에 둔다. experience 칸은 뺐으므로(I09) '경험'으로 옮길 칸도 없다]",
+      "status": "해소"
+    },
+    {
+      "id": "I11",
+      "target": "함정 번호(a17.condition.m1, choices traps)",
+      "issue": "카드는 ②를 \"시제·주체 왜곡\", ③을 \"사실 왜곡\", ④를 \"주객 전도\"라고 적었고 부속자료 C의 1~10 번호를 붙이지 않았다. 대응을 적은 자료가 없어 a17.condition.m1의 trap은 ‘미정’, 선지 ②③④의 traps는 빈 배열이다. ⑤만 \"#1 인과 전도\"다. ②의 '주체' 왜곡이 무엇을 가리키는지(기득권은 \"이미 지어진 집 임자\"에게 부여됨)도 자료에 풀이가 없다. [2026-11-16 해소: 함정 대응표(docs/TRAP_MAP.md) 교사 승인으로 a17.condition.m1 → 1, 선지 traps ② [1], ③ [11], ④ [2]가 채워졌다]",
+      "status": "해소"
+    },
+    {
+      "id": "I12",
+      "target": "사전 등록 오판",
+      "issue": "오판은 29번 오답 선지와 카드의 함정 유형에서 가져와 a14.conflict_condition(⑤)과 a17.condition(②)에만 등록했다. 두 label은 출처 어구를 줄여 새로 썼다(초안). ③④는 승인 값을 가진 조건이 없어 등록하지 않았다. 후보(등록하지 않음): a16.condition \"지목 변경으로 기득권이 생김\"(반박 구절 후보 \"서류상으로는 그 모든 가옥들이 무허가 주택이나 다름없었으며\") — a16과 ②를 잇는 자료가 없다. ⑤ 오판의 반박 구절 \"피땀 흘려 오늘의 독가촌으로 개척해 온\"은 카드 \"피땀은 농촌 개척용\"을 정본 문장에 대응시킨 것이고 구간 5에 있어 a14의 구간(3) 밖이다. [2026-11-16 메모: B1(해설이 부정한 판단 허용)·B3에 따라 오판 초안 5개를 더했다: a13.condition.m1, a13.enables.m1, a16.condition.m1, a17.enables.m1, a20.judge.m1(30번과 공유). ③④를 다룬 승인 값이 없는 문제와 a16.condition '지목 변경으로 기득권이 생김' 후보는 그대로다. 초안 승인은 I20] [2026-11-16 해소(승인 대기 목록으로 옮김): 오판 초안의 승인은 I21에 모았다. ③은 지문 구절 연결(c3.b), ④는 지문 구절 연결(c4.a, I04)로 다룬다. a16.condition 후보는 쓰지 않았다(a16과 ②를 잇는 자료 없음)]",
+      "status": "해소"
+    },
+    {
+      "id": "I13",
+      "target": "links: a13 → c1",
+      "issue": "카드 발췌 4의 (도구 15) 문장이 a13의 구절 \"각광을 받는 지대로 둔갑\"을 인용해 ①과 잇는다. 사이트 a13 제목·본문에는 29번 언급이 없다. 또 a13의 도구 09 조건(공간의 변모·사단의 원인)은 '외부 사람들의 관심'을 확인하지 않는다(27번 I12와 같은 성격). 이 연결을 둘지 정해야 한다. [2026-11-16 교사 위임(추천안): 연결을 지금대로 둔다(카드 발췌 4가 a13의 구절을 인용해 ①과 잇는다). '외부 사람들의 관심'은 같은 구간에 이어진 a14 event로 확인된다]",
+      "status": "해소"
+    },
+    {
+      "id": "I14",
+      "target": "choices segmentation",
+      "issue": "②는 \"-고서\", ③은 \"-지만\"에서 앞절·뒷절로 나눈 제안이다(카드가 거짓인 어구를 ② \"'부여받고서'\", ③ \"자립\"으로 지목). ①④⑤는 나누지 않았다. ⑤는 카드가 \"인과 전도\"(관광 조건과 피땀을 잇는 관계가 틀림)로 적어 한 구간으로 두었다. 나누는 지점은 교사 확인이 필요하다. [2026-11-16 교사 위임(추천안): 지금 제안대로 둔다. 나눔 제안의 승인은 I21]",
+      "status": "해소"
+    },
+    {
+      "id": "I15",
+      "target": "annotations[].scope",
+      "issue": "분석 범위는 27번의 기준(조건 값의 근거 구절이 어디까지 걸쳐 있는가)을 따라 a13·a14·a16·a17을 출제 지문으로 두었다(a13·a16 enables는 앞 구간의 충돌·인물 갈등, a14 event의 '외부 사람들의 관심'은 구간 4의 외부 기업, a17 enables는 다음 문장). 이 기준 자체는 자료에 없다. [2026-11-16 교사 위임(추천안): 27번 기준 그대로 둔다(27번은 이 기준으로 승인되었다)]",
+      "status": "해소"
+    },
+    {
+      "id": "I16",
+      "target": "dokgachon.q29.c3.a truth",
+      "issue": "I03에서 옮김. c3.a(\"마을 사람들이 농사를 지어 왔지만\")의 참거짓을 적은 자료가 없어 truth를 ‘미정’, evidence를 none으로 두었다(후보: 참. 정본 \"농촌 부락\", \"귀농 개척자들\"). 카드와 근거 패널의 자립 구절은 c3.b만 반박한다. [2026-11-16 교사 위임(추천안): truth를 참(true)으로 채웠다. 카드 문항 3 함정 선지 분석 \"⑤ … 피땀은 농촌 개척용\", 카드 발췌 4 분석 \"독가촌은 귀농 개척자들이 어느 정도 자립할 수 있는 터전을 굳혀 놓은 공동체\", 카드 3-1 도구 09 \"주민들이 피땀 흘려 어느 정도 자립 가능한 터전을 굳힌 생활 공동체(사실)\"가 마을 사람들의 농촌 개척을 사실로 적는다. 또 카드는 ③의 거짓 지점을 '자립' 쪽으로만 지목했다. evidence는 none 그대로]",
+      "status": "해소"
+    },
+    {
+      "id": "I17",
+      "target": "dokgachon.a20 scope, core_note (30번과 공유)",
+      "issue": "a20 본체의 분석 범위는 '지정 구간'(30번 ㉢ 기준)이고 29번 발문 범위는 '출제 지문'이다. A1의 덧붙임 scope로 29번 분석 범위를 따로 둘 수 있지만, 이번 지시(29번 a20은 덧붙임 없음)에 따라 두지 않았다. 또 a20 핵심 주석(본체)은 30번 조건 11 link·evidence의 내용(온 씨의 우려 재구성, 원인을 '외부의 자본'으로 지목)을 담는데 본체 requires는 judge 하나다(30번 I16). 29번에서 a20을 어느 선지와도 잇지 않은 문제(I05)와 함께 정해야 한다. [2026-11-16 일부 해소: A11에 따라 30번 파일에서 a20 본체 핵심 주석을 도구 02 조건 값만으로 다시 쓰고(\"이야기 외부 서술자가 허명두에게 초점화하여 서술하며, 이 대목에 담긴 판단은 허명두의 것이다.\", requires speaker·focalizer·judge), 이 파일의 a20 본체도 글자까지 같게 바꿨다. 온 씨의 우려 재구성·원인 '외부의 자본' 지목은 30번 덧붙임 note로만 간다. 분석 범위 문제와 I05는 미결로 남는다] [2026-11-16 교사 위임(추천안): a20의 29번 덧붙임 scope를 두지 않고 본체 '지정 구간' 그대로 둔다(30번과 공유 본체를 바꾸지 않는 안). I05는 위임으로 해소했다]",
+      "status": "해소"
+    },
+    {
+      "id": "I18",
+      "target": "links: passage_span → c3.b",
+      "issue": "카드는 ③ 전체에 대해 \"사실 왜곡 — '어느 정도 자립할 수 있는 터전도 굳혀 놓은' (어느 정도 자립 가능한 터전 마련)\"이라고(카드의 큰따옴표를 작은따옴표로 바꿔 옮김) 적었고 구간을 지정하지 않았다. '자립'이 뒷절(c3.b)에만 있어 c3.b에 contradicts로 이었다(I14의 나눔과 같은 읽기). 지문 구절은 카드의 인용 범위를 썼다. 사이트 근거 패널은 같은 문장을 더 길게(\"농촌 부락으로서는 어느 정도 자립할 수 있는 터전도 굳혀 놓은 게 사실이었다\") 강조한다. 구간 배정과 인용 범위를 교사가 확인해야 한다. [2026-11-16 교사 위임(추천안): 카드의 인용 범위로 c3.b에 두는 지금 안을 유지한다]",
+      "status": "해소"
+    },
+    {
+      "id": "I19",
+      "target": "dokgachon.a20 core_note·hints (30번과 공유, 2026-11-16 A11 반영 뒤)",
+      "issue": "(1) A11로 a20 본체 핵심 주석이 도구 02 값(서술자·초점 인물·판단 주체)만 말하게 되어, I04에서 ④의 근거 후보로 든 내용(온 씨가 우려하는 '안정의 위협')이 29번 화면에는 나오지 않는다. 그 내용은 30번 덧붙임에만 있다. (2) 본체 speaker·focalizer 값의 출처가 30번 〈보기〉와 카드 2절이다(30번 I07). 29번에는 〈보기〉가 없다. (3) 본체 1단계 힌트 뒷부분(\"변화가 무엇 때문에 일어난다고 보는가?\")과 2단계 구절(\"외부의 자본에 의해\")은 이제 본체 핵심 주석이 아니라 30번 덧붙임 조건의 내용을 묻는다(30번 I20). 29번에서 a20을 근거 주석으로 둘지(I05)와 함께 정해야 한다. [2026-11-16 메모: B5에 따라 a20 본체 requires를 judge 하나로 줄이고(30번 ③ 판정에 쓰이는 칸), 핵심 주석을 '이 대목에 담긴 판단은 허명두의 것이다.'로 줄였다(30번 파일과 같음). (2)의 speaker·focalizer는 requires 밖('더 해 보기')이 되었다. (3) 힌트는 그대로다] [2026-11-16 교사 위임(추천안): 공유 본체(핵심 주석·힌트)를 지금대로 둔다. 바꾸려면 30번 파일과 함께 바꿔야 하고, 30번 I20과 같은 문제로 남긴다]",
+      "status": "해소"
+    },
+    {
+      "id": "I20",
+      "target": "B1·B5·B7·B8 반영 초안(2026-11-16)",
+      "issue": "교사 결정 B에 따라 바꾼 것은 모두 초안이며 교사 승인이 필요하다. (1) B5 requires: a13 condition(①의 '관심을 받게 된'과 '각광을 받는 지대'), a14 event·conflict_condition(그대로, ①·⑤), a17 condition(② 앞절), a20 judge(공유 본체, 30번 ③ 기준). a16·a18은 연결이 없어 바꾸지 않았다(I05). (2) requires 밖 내용을 핵심 주석에서 지웠다: a13 '공간의 변모가 이러한 사단 … 근본 원인이다', a17 '허명두는 이 미래의 기득권을 노리고 집들을 미리 사 둔다', a20 '이야기 외부 서술자가 허명두에게 초점화하여 서술하며'. a17 새 문장은 사이트 a17 본문 문장 그대로다. (3) B7: a14·a17 핵심 주석에는 선지 판정을 대신 말해 주는 문장(선지 문면을 들어 부정하는 문장)이 없다. a17의 '미래 시점의 사안'은 ② 앞절과 맞서는 사실이지만 이 주석의 결론(조건 값 그 자체)이라 두었다. 1단계 힌트는 둘 다 결론을 말하지 않아 그대로 두었다. (4) B8: a16.condition '지목 변경'·'무허가'·'권리금', a17.condition '불하를 낼 때', a17.enables '집들을 사둠'을 accept에서 뺐다. (5) B1 오판 초안 5개(I12 메모). trap은 모두 ‘미정’. 검토표 11절. [2026-11-16 교사 결정] 핵심 주석 문장은 줄이기 전의 원문으로 되돌렸다. requires 초안은 그대로다. 그래서 핵심 주석이 필수 칸으로 확인하지 않는 내용도 말한다. [2026-11-16 해소(승인 대기 목록으로 옮김): 승인할 초안은 I21에 모았다]",
+      "status": "해소"
+    },
+    {
+      "id": "I21",
+      "target": "2026-11-16 2026-11-16 교사 승인 초안 목록",
+      "issue": "G2 준비(검토표 13절)에서 승인 검사 거부를 정리하고 남은, 교사 승인이 필요한 초안을 한곳에 모았다. 27번처럼 승인하면 이 항목을 해소로 바꾼다. (1) 핵심 주석 초안(a13·a14·a16·a17, 2026-11-16 원문 복원)과 1단계 힌트 초안(a13·a14·a16·a17). (2) requires 초안: a13 condition, a14 event·conflict_condition, a16 condition·enables, a17 condition·enables(enables는 G2 준비에서 더함, c2.b 연결 때문). (3) 오판 label 초안: a13.condition.m1, a13.enables.m1, a14.conflict_condition.m1, a16.condition.m1, a17.condition.m1, a17.enables.m1(I20에서 옮김). (4) 새 사실형 오판 초안 2개: a14.event.m1 '여전히 아무도 거들떠보지 않는 곳으로 남음', a16.enables.m1 '집들의 매매가 막힘'(trap 11). (5) 함정 번호 추천안: a13.enables.m1 → 8, a16.condition.m1 → 11. (6) 연결 추천안: a17 → c2.b(supports), 지문 구절 \"이 마을을 지켜야 한다는 것이 틀린 말일 수는 없는 것이었다\" → c4.a(contradicts). (7) c3.a truth 참. (8) a18 덧붙임 given: true(29번에서 주어진 주석. B6은 범위 밖 주석에 대한 결정이었고 a18은 29번 범위 안이다. 27번 승인 본체를 바꿀 수 없어 고른 안이다). (9) 삭제 추천안: 값 ‘미정’인 선택 칸 6개(a13·a16·a17 experience, a14 choice_limit·ending·concern). (10) 선지 나눔 제안(②③). (11) 배점 2점·범위 출제 지문(27번 결정 준용, 위임). [2026-11-16 교사가 이 문항의 초안 전부를 승인했다(\"Approve all drafts\").]",
+      "status": "해소"
+    },
+    {
+      "id": "I22",
+      "target": "dokgachon.a18",
+      "issue": "2026-11-18 G4 직전 교육 검토 상-1: a18은 29번 범위(구간 1~5) 안인데 주어진 주석으로 두어 발굴 훈련을 건너뛰게 했다(승인된 27번과 공유 본체라 오판을 더할 수 없어서). [2026-11-20 교사 결정(\"Drop a18 from 29\"): 29번 근거 주석에서 a18을 뺐다. 선지 연결이 없어 선지 판정 근거는 줄지 않는다. 27번 선정 규칙(제목·본문 ∪ 근거 패널)과는 어긋나는 예외다.]",
+      "status": "해소"
+    },
+    {
+      "id": "I23",
+      "target": "dokgachon.a16.enables",
+      "issue": "[2026-11-20 교사 결정(\"Remove all three\"): a16.enables 허용 표현 \"인물 갈등의 뒤에서\"를 뺐다. 입력 매칭 확장 시험 세트(tests/ai-boundary/keyword-cases-27-30.md)에서 승인 문장이 주장하는 내용을 확인하지 않고 승인되는 표현으로 지적됨]",
+      "status": "해소"
+    }
+  ]
+}
