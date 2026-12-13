@@ -80,7 +80,7 @@ export function showLibrary(works, h, storageKey) {
     const recent = items.filter(i => i.status === 'doing').sort((a,b) => b.time - a.time)[0];
     const next = recent ?? items.find(i => i.status === 'new') ?? items.find(i => i.status === 'wrong') ?? items[0];
     const action = recent ? '이어 풀기' : n === items.length ? '복습하기' : n ? '다음 문항' : '시작하기';
-    $('resume').textContent = `${action}  ·  ${next.title} ${next.q}번  →`;
+    $('resume').textContent = `${n || recent ? action : '기출 풀기'}  ·  ${next.title} ${next.q}번  →`;
     $('resume').href = next.href;
     draw();
   }
@@ -90,4 +90,5 @@ export function showLibrary(works, h, storageKey) {
   refresh();
   document.title = '현대소설 기출 학습 — 센토어의 국어 영역';
   $('library').hidden = false;
+  if (location.hash === '#works') $('works').scrollIntoView();
 }

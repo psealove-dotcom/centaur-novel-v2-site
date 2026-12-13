@@ -10,6 +10,8 @@
 
 import * as E from './engine/engine.mjs';
 import { questionHref, showLibrary } from './library.js';
+import { showPractice, showTools } from './practice.js';
+import { makeLocator, searchHints } from './finder.js';
 
 const params = new URLSearchParams(location.search);
 const ID_RE = /^[a-z][a-z0-9-]*$/;
@@ -40,8 +42,8 @@ const BUNDLE_ID = BUNDLE_MODE && ID_RE.test(params.get('bundle') ?? '') ? params
  * 저장 열쇠. 단독 문항은 예전 그대로 `centaur-v2-<작품>-q<번호>`, 묶음은 `centaur-v2-bundle-<묶음>-<작품>-q<번호>`.
  * 미리보기 상태가 학생 저장본과 섞이지 않게 미리보기에서는 키를 나눈다.
  */
-function storageKeyOf(work, q) {
-  const base = BUNDLE_MODE ? `centaur-v2-bundle-${BUNDLE_ID}-${work}-q${q}` : `centaur-v2-${work}-q${q}`;
+function storageKeyOf(work, q, bundleId = BUNDLE_MODE ? BUNDLE_ID : null) {
+  const base = bundleId ? `centaur-v2-bundle-${bundleId}-${work}-q${q}` : `centaur-v2-${work}-q${q}`;
   return MODE === 'approved' ? base : `${base}:preview-${MODE}`;
 }
 let STORAGE_KEY = storageKeyOf(WORK, QNO);
@@ -62,7 +64,7 @@ let currentWork = null;
 
 let bundle, index, tools, title, state;
 let passageText = '';
-let compact = { str: '', map: [] };
+let locate, hints = [];
 let sentences = [];
 let brackets = []; // 시험지 괄선 [{label, start, end}] — content/brackets.json 에서 온다
 
@@ -71,7 +73,9 @@ const ui = {
   selected: null, // 마지막으로 누른 문장 {start, end}
   findMsg: '',
   toolWrong: {}, // 주석 id → 틀린 도구 번호
-  hintLocked: {}, // 주석 id → 3단계 요청이 잠겨 있었는지
+  guide: null, // 학생이 요청한 미발견 근거 하나만 표시한다.
+  narrow: false,
+  showClue: false,
   armed: null, // 선지 연결을 위해 고른 주석 id 또는 종합 id
   linkMsg: '',
   pending: {}, // 선지 번호 → {verdict?, confidence?} (둘 다 고르기 전)
@@ -162,15 +166,6 @@ function buildCompact(text) {
   return { str: chars.join(''), map };
 }
 
-/** 구절이 지문의 어디에 있는지. 없으면 null */
-function locate(span) {
-  const n = E.normalizeSpan(span);
-  if (!n) return null;
-  const k = compact.str.indexOf(n);
-  if (k < 0) return null;
-  return { start: compact.map[k], end: compact.map[k + n.length - 1] + 1 };
-}
-
 /** 지문에 칠할 구간들. 학생이 찾은 주석, 도움 2단계 구절, 지금 연 주석의 반박 구절만 */
 function passageMarks() {
   const marks = [];
@@ -187,10 +182,11 @@ function passageMarks() {
     const at = locate(t(`${id}#span`));
     if (at) marks.push({ ...at, cls: ['m-given'] });
   }
-  for (const a of bundle.annotations) {
-    if ((annState(a.id)?.help ?? 0) < 2) continue;
-    const at = locate(t(`${a.id}#hint2`));
-    if (at) marks.push({ ...at, cls: ['m-hint'] });
+  for (const hint of hints) {
+    if (hint.id !== (ui.guide ?? ui.open)) continue;
+    if (hint.id === ui.guide && ui.narrow) marks.push({ ...hint, cls: ['m-zone'] });
+    const show = ui.guide ? ui.showClue : (annState(hint.id)?.help ?? 0) >= 2;
+    if (show && hint.clue) marks.push({ ...hint.clue, cls: ['m-hint'] });
   }
   if (ui.open) {
     for (const c of Object.values(annState(ui.open)?.conditions ?? {})) {
@@ -311,15 +307,61 @@ function renderBench() {
   }
 
   if (ui.open && isFound(ui.open)) box.append(renderWorkbench(ui.open));
-  else {
-    const target = helpTarget();
-    if (target) box.append(renderHelp(target, '구절 찾기 도움'));
+  else if (!state.submitted && !ui.guide && hints.some(x => !isFound(x.id))) {
+    box.prepend(h('button', { type: 'button', class: 'v2-small', dataset: { action: 'guide' } }, '지문에서 찾기 도움 열기'));
   }
 }
 
-/** 구절을 찾기 전의 도움 대상: 지문에 있는 주석 가운데 아직 찾지 않은 첫 주석(묶음 순서). 주어진 주석은 뺀다 */
-function helpTarget() {
-  return bundle.annotations.find((a) => !E.isGiven(bundle, a.id) && !isFound(a.id) && locate(t(`${a.id}#span`)))?.id ?? null;
+function renderFinder() {
+  const box = $('finder');
+  const remaining = hints.filter(x => !isFound(x.id));
+  const target = remaining.find(x => x.id === ui.guide);
+  box.hidden = Boolean(state.submitted) || !hints.length;
+  if (box.hidden) return;
+  const button = (action, label) => h('button', { type: 'button', class: 'v2-small', dataset: { action } }, label);
+  const row = h('div', { class: 'finder-row' },
+    h('strong', {}, `찾은 근거 ${hints.length - remaining.length} / ${hints.length}`));
+  box.replaceChildren(row);
+  if (!remaining.length) {
+    row.append(h('span', {}, '모두 찾았습니다.'));
+    return;
+  }
+  if (!target) {
+    row.append(button('guide', '찾기 도움'));
+    return;
+  }
+  if (remaining.length > 1) row.append(button('otherHint', '다른 질문'));
+  row.append(button('closeHint', '닫기'));
+  const controls = h('div', { class: 'finder-controls' });
+  box.append(h('p', { role: 'status' }, t(target.id + '#hint1')));
+  if (!ui.narrow) controls.append(button('narrow', '탐색 범위 좁히기'));
+  else {
+    box.append(h('p', {class:'range-note'}, `연두색 ${target.from+1}~${target.to+1}번째 문장에서 근거를 직접 누르세요.`));
+    controls.append(button('showZone', '범위로 이동'));
+    if (!ui.showClue) controls.append(button('clue', '단서 구절 보기'));
+    else {
+      box.append(h('p', {class:'clue-note'}, '참고할 단서　', t(target.id + '#hint2')));
+      controls.append(button('jumpClue', '단서로 이동'));
+    }
+  }
+  box.append(controls);
+}
+
+function moveToHint(action) {
+  const hint = hints.find(x => x.id === ui.guide);
+  const box = $('finder');
+  if (!hint || box.hidden) return;
+  if (!ui.narrow) {
+    box.scrollIntoView({ block: 'nearest' });
+    box.querySelector('[data-action="narrow"]')?.focus({preventScroll:true});
+    return;
+  }
+  const mark = action === 'jumpClue' ? '.m-hint' : '.m-zone';
+  const first = $('passage').querySelector(mark)?.closest('.v2-sent');
+  if (!first) return;
+  first.style.scrollMarginTop = box.offsetHeight + 32 + 'px';
+  first.scrollIntoView({ block: 'start' });
+  first.focus({ preventScroll: true });
 }
 
 /**
@@ -593,9 +635,9 @@ function renderHelp(id, heading) {
     const span = t(`${id}#hint2`);
     box.append(helpLine(2, span ? `지문에 구절을 표시했습니다: ${span}` : null));
   }
-  if (level >= 3) box.append(h('p', { class: 'v2-hint' }, h('strong', {}, '3단계 '), '확장 해설은 아직 승인 자료에 없습니다.'));
-  else if (ui.hintLocked[id] && level === 2) box.append(h('p', { class: 'v2-hint' }, h('strong', {}, '3단계 '), '문항을 풀고 나면 열립니다.'));
-  if (level < 3) {
+  if (state.submitted) {
+    box.append(h('p', { class: 'v2-hint' }, t(id + '#core')));
+  } else if (level < 2) {
     box.append(h('button', { type: 'button', class: 'v2-small', dataset: { action: 'hint', ann: id } }, `도움 ${level + 1}단계 보기`));
   }
   return box;
@@ -882,6 +924,7 @@ function nextStepText() {
 }
 
 function render() {
+  renderFinder();
   renderPassage();
   renderBench();
   renderQuestion();
@@ -906,6 +949,34 @@ function setPanel(name) {
 // ── 동작 ─────────────────────────────────────────────────
 
 const actions = {
+  guide() {
+    const remaining = hints.filter(x => !isFound(x.id));
+    const target = remaining.find(x => x.id === ui.guide) ?? remaining[0];
+    if (!target) return;
+    ui.guide = target.id;
+    if (!annState(ui.guide)?.help) E.nextHint(state, bundle, ui.guide);
+    // 도움 기록은 보존하되 다시 열 때는 언제나 질문부터 보여 준다.
+    ui.narrow = false;
+    ui.showClue = false;
+    if (MOBILE.matches) setPanel('passage');
+  },
+  otherHint() {
+    const remaining = hints.filter(x => !isFound(x.id));
+    const i = remaining.findIndex(x => x.id === ui.guide);
+    ui.guide = remaining[(i + 1) % remaining.length]?.id;
+    actions.guide();
+  },
+  closeHint() { ui.guide = null; ui.narrow = false; ui.showClue = false; },
+  narrow() {
+    ui.narrow = true;
+    E.recordRangeHelp(state, ui.guide);
+  },
+  showZone() {},
+  jumpClue() {},
+  clue() {
+    if (annState(ui.guide)?.help === 1) E.nextHint(state, bundle, ui.guide);
+    ui.showClue = true;
+  },
   panel(el) {
     const name = el.dataset.panel;
     setPanel(document.body.dataset.panel === name && name !== 'passage' ? 'passage' : name);
@@ -914,14 +985,16 @@ const actions = {
     const start = Number(el.dataset.start);
     const end = Number(el.dataset.end);
     ui.selected = { start, end };
-    const r = E.selectSpan(state, bundle, passageText.slice(start, end));
+    const r = E.selectSpan(state, bundle, passageText.slice(start, end), ui.guide);
     ui.hit = r.status === 'found';
     if (ui.hit) {
       ui.open = r.annotation;
+      if (r.annotation === ui.guide) actions.closeHint();
       ui.findMsg = r.already ? '이미 찾은 구절입니다. 작업대에서 이어 가세요.' : '근거 구절을 찾았습니다. 작업대에서 주석을 만드세요.';
       if (MOBILE.matches) setPanel('bench');
     } else {
-      ui.findMsg = '이 문장에서는 이 문항의 주석을 찾지 못했습니다. 다른 문장을 골라 보세요.';
+      ui.findMsg = ui.guide ? '이 문장에 연결된 주석은 없습니다. 질문을 떠올리며 앞뒤 문장도 살펴보세요.'
+        : '이 문장에 연결된 주석은 없습니다. 막히면 지문 위의 ‘찾기 도움’을 눌러 보세요.';
     }
   },
   open(el) {
@@ -956,8 +1029,7 @@ const actions = {
   },
   hint(el) {
     const id = el.dataset.ann;
-    const r = E.nextHint(state, bundle, id);
-    ui.hintLocked[id] = Boolean(r.locked);
+    E.nextHint(state, bundle, id);
   },
   arm(el) {
     const id = el.dataset.src;
@@ -976,6 +1048,7 @@ const actions = {
   answer(el) { ui.answer = Number(el.dataset.n); },
   submit() {
     if (ui.answer == null || state.submitted) return;
+    actions.closeHint();
     ui.result = E.submit(state, bundle, ui.answer);
     ui.armed = null;
     ui.linkMsg = '';
@@ -984,7 +1057,8 @@ const actions = {
     if (!window.confirm('처음부터 다시 할까요? 이 문항의 기록이 지워집니다.')) return;
     try { localStorage.removeItem(STORAGE_KEY); } catch { $('storage-warning').hidden = false; }
     state = E.createSession(bundle, tools, { support: 1, mode: 'exam' });
-    Object.assign(ui, { open: null, selected: null, findMsg: '', toolWrong: {}, hintLocked: {}, armed: null, linkMsg: '', pending: {}, order: {}, more: {}, answer: null, result: null });
+    actions.closeHint();
+    Object.assign(ui, { open: null, selected: null, findMsg: '', toolWrong: {}, armed: null, linkMsg: '', pending: {}, order: {}, more: {}, answer: null, result: null });
     setPanel('passage');
     document.querySelectorAll('.v2-pane, .v2-side').forEach(pane => { pane.scrollTop = 0; });
     window.scrollTo(0, 0);
@@ -1043,6 +1117,7 @@ function handle(el) {
   render();
   if (sel) document.querySelector(sel)?.focus({ preventScroll: true });
   if (el.dataset.action === 'submit') focusResult();
+  if (['guide','otherHint','narrow','showZone','clue','jumpClue'].includes(el.dataset.action)) moveToHint(el.dataset.action);
   const feedback = $('selection-feedback');
   feedback.hidden = true;
   if (el.dataset.action === 'sentence') {
@@ -1104,7 +1179,13 @@ async function main() {
   if (MODE === 'approved') {
     const library = await getJSON('../content/catalog.json');
     if (!params.has('work') && !params.has('q')) {
-      showLibrary(library, h, storageKeyOf);
+      if (params.get('view') === 'practice') {
+        const { bundles } = await getJSON('../content/bundles.json');
+        showPractice(library, bundles, h, storageKeyOf);
+      } else if (params.get('view') === 'tools') {
+        const data = await getJSON('../content/tools/tool-conditions.json');
+        showTools(data.tools, h, params.get('tool'));
+      } else showLibrary(library, h, storageKeyOf);
       header.hidden = true;
       return;
     }
@@ -1145,6 +1226,9 @@ async function startBundle() {
     return bundleError('묶음을 찾을 수 없습니다');
   }
   typeBundle = found;
+  const back = document.querySelector('.home-link');
+  back.href = '?view=practice#' + BUNDLE_ID;
+  back.textContent = '← 묶음 목록';
   document.body.classList.add('v2-bundle-mode');
 
   if (params.get('view') === 'summary') return startSummary();
@@ -1233,7 +1317,7 @@ function renderSummary(parts) {
   $('work-title').textContent = '유형 묶음 결과';
   $('work-sub').textContent = typeLabel;
   document.title = `유형 묶음 결과 — 센토어의 국어 영역 2.0`;
-  $('next-step').textContent = '문항마다 실패 지점을 도구별로 모았습니다. 점수는 내지 않습니다.';
+  $('next-step').textContent = '선지 판정과 도구별 기록을 확인하세요. 도구 이름을 누르면 개념을 복습할 수 있습니다.';
   document.querySelector('.v2-top .actions').hidden = true;
 
   const sum = E.bundleSummary(parts);
@@ -1261,7 +1345,8 @@ function renderSummary(parts) {
     const head = h('tr', {}, h('th', { scope: 'col' }, '도구'), h('th', { scope: 'col' }, '판정'), h('th', { scope: 'col' }, '나온 문항'),
       ...['find', 'tool', 'complete', 'apply'].map((p) => h('th', { scope: 'col', class: 'v2-num-col' }, POINT_LABEL[p])));
     const rows = sum.tools.map((r) => h('tr', { class: `is-${r.grade}` },
-      h('th', { scope: 'row' }, toolLabel(r.tool)),
+      h('th', { scope: 'row' }, r.tool === 'unknown' ? toolLabel(r.tool) :
+        h('a', { href: '?view=tools&tool=' + r.tool, target: '_blank', rel: 'noopener' }, toolLabel(r.tool))),
       h('td', {},
         h('span', { class: `v2-grade is-${r.grade}` }, GRADE_LABEL[r.grade] ?? r.grade),
         r.grade === 'caution' && r.repeated.length
@@ -1272,9 +1357,9 @@ function renderSummary(parts) {
       h('table', { class: 'v2-table v2-sum-table' }, h('thead', {}, head), h('tbody', {}, rows))));
   }
   toolBlock.append(h('ul', { class: 'v2-sum-rule' },
-    h('li', {}, h('strong', {}, '자료 부족'), ' 두 문항 모두에서 쓰이지는 않은 도구입니다. 판단할 자료가 모자랍니다.'),
-    h('li', {}, h('strong', {}, '주의'), ' 같은 지점에서 두 문항 모두 실패했습니다.'),
-    h('li', {}, h('strong', {}, '안정'), ' 그 밖의 경우입니다.'),
+    h('li', {}, h('strong', {}, '자료 부족'), ' 이 도구를 사용한 제출 문항이 2개 미만입니다.'),
+    h('li', {}, h('strong', {}, '주의'), ' 2개 이상의 문항에서 같은 단계에 어려움이 있었습니다.'),
+    h('li', {}, h('strong', {}, '안정'), ' 2개 이상의 문항에서 같은 단계의 어려움이 반복되지 않았습니다.'),
     h('li', {}, '제출한 문항만 셉니다.'),
     h('li', {}, '완성은 꼭 채워야 하는 칸에서 다시 판단이 나온 횟수만 셉니다. 검토 필요로 저장된 입력은 세지 않습니다.'),
     h('li', {}, '연결·적용은 근거를 하나도 잇지 않은 선지 구간, 틀린 판정을 셉니다. 한 구간에 근거가 여럿이면 하나만 이어도 됩니다.')));
@@ -1293,6 +1378,7 @@ function renderSummary(parts) {
 
   // 동작
   box.append(h('div', { class: 'v2-sum-actions' },
+    h('a', { href: '?view=practice#' + BUNDLE_ID, class: 'editorial-primary' }, '다른 묶음 고르기'),
     h('button', { type: 'button', class: 'editorial-primary', dataset: { sumAction: 'exportBundle' } }, '묶음 기록 내보내기'),
     h('button', { type: 'button', class: 'v2-small', dataset: { sumAction: 'resetBundle' } }, '묶음 처음부터 다시 하기')));
 
@@ -1363,8 +1449,9 @@ async function startQuestion() {
     .filter((x) => typeof x === 'string')
     .join('\n')
     .normalize('NFC');
-  compact = buildCompact(passageText);
+  locate = makeLocator(passageText);
   sentences = splitSentences(passageText);
+  hints = searchHints(bundle, index, sentences, locate);
   // 괄선: 작품 지문 전체(모든 구간)에서 첫 구절과 끝 구절을 찾고, 이 문항에 보이는 구간 부분만 남긴다.
   // 괄선이 두 구간에 걸치고 문항이 한 구간만 보이면 보이는 쪽만 그린다
   const list = bracketCatalog?.works && Object.hasOwn(bracketCatalog.works, bundle.work) ? bracketCatalog.works[bundle.work] : [];

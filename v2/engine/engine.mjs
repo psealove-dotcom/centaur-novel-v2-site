@@ -241,7 +241,7 @@ const reached = (s, phase) => Boolean(s && s.phase && PHASES.indexOf(s.phase) >=
  * 한 선택에 주석이 여럿이면 아직 찾지 않은 주석을 먼저 돌려주고, matches 에 모두 담는다.
  * @returns {{status: 'found', annotation: string, already: boolean, matches: string[]} | {status: 'not_found'}}
  */
-export function selectSpan(state, bundle, selection) {
+export function selectSpan(state, bundle, selection, preferred = null) {
   // 따옴표는 비교에서 뺀다. 화면 문장은 물음표 등에서 잘려 여는·닫는 따옴표가 한쪽에만 붙는다
   // (W6-1 결함 D1: 27번 a26 "왜? 나를 본 적이라도?"를 어느 문장으로도 찾을 수 없었다)
   // 정본의 각주 표시(*)도 뺀다. 주석 구절은 정본대로 "엠피*헌테"인데 화면 지문에는 *가 없다(2026-12-12 C-4)
@@ -259,7 +259,9 @@ export function selectSpan(state, bundle, selection) {
     return (first.length >= 4 && sel.endsWith(first)) ||
       (last.length >= 4 && sel.replace(/[.?!]+$/, '') === last);
   });
-  const hit = matches.find((a) => !reached(state.annotations[a.id], 'found')) ?? matches[0];
+  // 한 문장에 근거가 여러 개면 요청한 질문과 일치하는 미발견 주석을 먼저 연다.
+  const fresh = matches.filter((a) => !reached(state.annotations[a.id], 'found'));
+  const hit = fresh.find(a => a.id === preferred) ?? fresh[0] ?? matches[0];
   if (!hit) {
     log(state, 'find', { ok: false, selection: String(selection) });
     return { status: 'not_found' };
@@ -506,6 +508,11 @@ export function nextHint(state, bundle, annotationId) {
   if (level === 1) return { level, id: `${annotationId}#hint1` };
   if (level === 2) return { level, id: `${annotationId}#hint2` };
   return { level, ref: 'extended_note' };
+}
+
+// 구절 자체를 보여 주는 2단계와 구분해 주변 문장 표시 요청만 기록한다.
+export function recordRangeHelp(state, annotation) {
+  if (!state.submitted && state.annotations[annotation]?.help >= 1) log(state, 'range_help', { annotation });
 }
 
 // ── 4 적용 ───────────────────────────────────────────────

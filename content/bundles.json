@@ -1,13 +1,176 @@
 {
   "format": "bundles/0",
-  "note": "유형 단위 묶음(W5-2, 2026-11-20 교사 승인). 같은 유형의 문항을 여러 작품에서 이어 푼다. 식별자만 담고 학습 문장은 담지 않는다. 유형 이름은 LEARNING_MODEL 3-2절 '유형 단위의 세 묶음' 표의 값이다. 문항은 content/approved 에 승인 파일이 있어야 한다(검증기 BUNDLE 규칙).",
+  "note": "승인 문항을 주된 훈련 기준으로 한 번씩 배치한다. 보기·학습 활동이 있으면 C, 기호·장면을 지정하면 A, 나머지는 B. 기존 type-a-span의 주소와 순서를 유지한다.",
   "bundles": {
     "type-a-span": {
       "type": "A",
-      "type_label": "A 위치 지정형",
+      "type_label": "A 위치 지정형 · 구간 속 대화와 인물",
       "items": [
         { "work": "dokgachon", "q": 27 },
         { "work": "golmokan", "q": 29 }
+      ]
+    },
+    "a-style": {
+      "type": "A",
+      "type_label": "A 위치 지정형 · 구간의 서술 방식",
+      "items": [
+        { "work": "gohyang", "q": 16 },
+        { "work": "gaetmaeul", "q": 22 },
+        { "work": "musaaksa", "q": 18 },
+        { "work": "usan", "q": 24 }
+      ]
+    },
+    "a-compare": {
+      "type": "A",
+      "type_label": "A 위치 지정형 · 두 구간 비교",
+      "items": [
+        { "work": "samak", "q": 22 },
+        { "work": "hwangmangeun", "q": 36 },
+        { "work": "museonggyeokja", "q": 29 }
+      ]
+    },
+    "a-narrative": {
+      "type": "A",
+      "type_label": "A 위치 지정형 · 표현과 서술 효과",
+      "items": [
+        { "work": "hwangmangeun", "q": 34 },
+        { "work": "abeojiddang", "q": 27 },
+        { "work": "misterbang", "q": 29 }
+      ]
+    },
+    "a-scene": {
+      "type": "A",
+      "type_label": "A 위치 지정형 · 장면과 사건의 흐름",
+      "items": [
+        { "work": "gohyang", "q": 17 },
+        { "work": "gaetmaeul", "q": 26 },
+        { "work": "musaaksa", "q": 19 }
+      ]
+    },
+    "a-speech": {
+      "type": "A",
+      "type_label": "A 위치 지정형 · 말과 행동의 의미",
+      "items": [
+        { "work": "wonmidong", "q": 29 },
+        { "work": "misterbang", "q": 30 },
+        { "work": "museonggyeokja", "q": 28 }
+      ]
+    },
+    "a-function": {
+      "type": "A",
+      "type_label": "A 위치 지정형 · 두 대상의 서사적 기능",
+      "items": [
+        { "work": "abeojiddang", "q": 28 },
+        { "work": "dokgachon", "q": 28 },
+        { "work": "samak", "q": 24 }
+      ]
+    },
+    "a-detail": {
+      "type": "A",
+      "type_label": "A 위치 지정형 · 지정된 대목의 의미",
+      "items": [
+        { "work": "gaetmaeul", "q": 23 },
+        { "work": "christmascarol", "q": 30 },
+        { "work": "usan", "q": 26 }
+      ]
+    },
+    "a-context": {
+      "type": "A",
+      "type_label": "A 위치 지정형 · 맥락을 고려한 이해",
+      "items": [
+        { "work": "abeojiddang", "q": 29 },
+        { "work": "musaaksa", "q": 20 },
+        { "work": "hwangmangeun", "q": 35 }
+      ]
+    },
+    "b-method": {
+      "type": "B",
+      "type_label": "B 위치 탐색형 · 글 전체의 서술 방식",
+      "items": [
+        { "work": "golmokan", "q": 28 },
+        { "work": "christmascarol", "q": 28 },
+        { "work": "museonggyeokja", "q": 27 }
+      ]
+    },
+    "b-event": {
+      "type": "B",
+      "type_label": "B 위치 탐색형 · 사건의 흐름과 관계",
+      "items": [
+        { "work": "wonmidong", "q": 28 },
+        { "work": "samak", "q": 23 },
+        { "work": "sseureojineunbit", "q": 27 }
+      ]
+    },
+    "b-fact": {
+      "type": "B",
+      "type_label": "B 위치 탐색형 · 세부 내용과 사실 확인",
+      "items": [
+        { "work": "gohyang", "q": 18 },
+        { "work": "christmascarol", "q": 29 },
+        { "work": "usan", "q": 25 }
+      ]
+    },
+    "b-character": {
+      "type": "B",
+      "type_label": "B 위치 탐색형 · 인물의 말과 행동",
+      "items": [
+        { "work": "misterbang", "q": 28 },
+        { "work": "gaetmaeul", "q": 25 },
+        { "work": "golmokan", "q": 30 }
+      ]
+    },
+    "b-object": {
+      "type": "B",
+      "type_label": "B 위치 탐색형 · 공간과 소재를 중심으로",
+      "items": [
+        { "work": "wonmidong", "q": 30 },
+        { "work": "dokgachon", "q": 29 },
+        { "work": "sseureojineunbit", "q": 29 }
+      ]
+    },
+    "c-marker": {
+      "type": "C",
+      "type_label": "C 〈보기〉 감상 · 보기와 기호 연결",
+      "items": [
+        { "work": "dokgachon", "q": 30 },
+        { "work": "golmokan", "q": 31 },
+        { "work": "wonmidong", "q": 31 }
+      ]
+    },
+    "c-scene": {
+      "type": "C",
+      "type_label": "C 〈보기〉 감상 · 보기와 장면 비교",
+      "items": [
+        { "work": "gaetmaeul", "q": 24 },
+        { "work": "misterbang", "q": 31 },
+        { "work": "samak", "q": 25 }
+      ]
+    },
+    "c-read": {
+      "type": "C",
+      "type_label": "C 〈보기〉 감상 · 관점을 적용해 읽기",
+      "items": [
+        { "work": "musaaksa", "q": 21 },
+        { "work": "hwangmangeun", "q": 37 },
+        { "work": "usan", "q": 27 }
+      ]
+    },
+    "c-fact": {
+      "type": "C",
+      "type_label": "C 〈보기〉 감상 · 보기와 본문 대조",
+      "items": [
+        { "work": "christmascarol", "q": 31 },
+        { "work": "gohyang", "q": 19 },
+        { "work": "sseureojineunbit", "q": 30 }
+      ]
+    },
+    "c-apply": {
+      "type": "C",
+      "type_label": "C 〈보기〉 감상 · 여러 근거 종합",
+      "items": [
+        { "work": "abeojiddang", "q": 30 },
+        { "work": "museonggyeokja", "q": 30 },
+        { "work": "gaetmaeul", "q": 27 }
       ]
     }
   }

@@ -11,6 +11,7 @@
   <link rel="stylesheet" href="../assets/readability.css">
   <link rel="stylesheet" href="./app.css">
   <link rel="stylesheet" href="./library.css">
+  <link rel="stylesheet" href="./practice.css">
   <script type="module" src="./app.js"></script>
 </head>
 <body class="editorial-work v2-app" data-panel="passage">
@@ -19,14 +20,17 @@
   <main id="library" hidden>
     <header class="library-top">
       <strong><span class="book-mark" aria-hidden="true"></span>센토어의 국어 영역</strong>
-      <a href="?bundle=type-a-span">유형 묶음 연습 <span aria-hidden="true">↗</span></a>
+      <nav aria-label="학습 메뉴"><a href="?view=tools">도구 상자</a><a href="?view=practice">유형 묶음 연습</a></nav>
     </header>
     <section class="library-intro">
       <div>
         <p id="edition"></p>
         <h1>현대소설 기출 학습</h1>
         <p class="lead">지문에서 근거를 찾고, 주석을 달아 선지를 판단해 보세요.</p>
-        <a class="editorial-primary" id="resume"></a>
+        <div class="start-actions">
+          <a class="editorial-primary" href="?view=tools">개념 먼저 익히기</a>
+          <a class="editorial-primary" id="resume"></a>
+        </div>
       </div>
       <img src="./reading.svg" width="360" height="205" alt="">
     </section>
@@ -34,13 +38,14 @@
       <summary>처음이라면 · 학습 방법</summary>
       <ol>
         <li><b>문항 읽기</b>　발문과 보기를 읽고 어떤 근거가 필요한지 생각하세요. 휴대폰에서는 아래의 ‘문항’을 누르세요.</li>
-        <li><b>근거 찾기</b>　지문의 문장을 누르세요. 근거를 찾았다면 작업대에서 독해 도구를 고르고 질문에 답해 주석을 완성하세요.</li>
+        <li><b>근거 찾기</b>　지문을 읽다가 막히면 ‘찾기 도움’을 누르세요. 질문을 읽고 필요하면 탐색 범위를 좁혀 보세요. 근거 문장은 직접 누릅니다.</li>
+        <li><b>주석 만들기</b>　작업대에서 독해 도구를 고르고 질문에 답해 주석을 완성하세요.</li>
         <li><b>선지 판단하기</b>　완성한 주석과 관련된 선지 구간을 차례로 누르세요. 선지마다 적절 여부와 확신도(1 낮음~3 높음)를 고르세요.</li>
         <li><b>복습하기</b>　답을 제출하고 선지별 근거와 내 독해 지도를 비교하세요. 틀린 문제는 아래 ‘오답’에서 다시 볼 수 있습니다.</li>
       </ol>
       <p>유형 묶음에서는 서로 다른 작품을 이어 풉니다. 묶음 기록은 작품별 기록과 따로 저장됩니다.</p>
     </details>
-    <section aria-labelledby="list-heading">
+    <section aria-labelledby="list-heading" id="works">
       <div class="library-heading">
         <h2 id="list-heading">작품별 문항</h2>
         <span id="progress"></span>
@@ -84,6 +89,7 @@
         <h2 id="h-passage">지문</h2>
         <p class="v2-pane-guide">근거가 되는 문장을 누르세요.</p>
       </div>
+      <div id="finder" hidden></div>
       <div id="passage" class="v2-passage excerpt-prose"></div>
       <p id="find-message" class="v2-find-message" aria-live="polite"></p>
     </section>
