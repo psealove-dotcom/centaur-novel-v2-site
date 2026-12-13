@@ -242,7 +242,8 @@ const reached = (s, phase) => Boolean(s && s.phase && PHASES.indexOf(s.phase) >=
 export function selectSpan(state, bundle, selection) {
   // 따옴표는 비교에서 뺀다. 화면 문장은 물음표 등에서 잘려 여는·닫는 따옴표가 한쪽에만 붙는다
   // (W6-1 결함 D1: 27번 a26 "왜? 나를 본 적이라도?"를 어느 문장으로도 찾을 수 없었다)
-  const bare = (s) => normalizeSpan(s).replace(/[“”‘’"']/g, '');
+  // 정본의 각주 표시(*)도 뺀다. 주석 구절은 정본대로 "엠피*헌테"인데 화면 지문에는 *가 없다(2026-12-12 C-4)
+  const bare = (s) => normalizeSpan(s).replace(/[“”‘’"'*]/g, '');
   const sel = bare(selection);
   // 주어진 주석은 찾는 대상이 아니다(B6)
   const matches = bundle.annotations.filter((a) => !isGiven(bundle, a.id)).filter((a) => {

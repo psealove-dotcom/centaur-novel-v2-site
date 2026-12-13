@@ -62,6 +62,7 @@ let bundle, index, tools, title, state;
 let passageText = '';
 let compact = { str: '', map: [] };
 let sentences = [];
+let brackets = []; // 시험지 괄선 [{label, start, end}] — content/brackets.json 에서 온다
 
 const ui = {
   open: null, // 작업대에 연 주석 id
@@ -231,9 +232,19 @@ function renderPassage() {
   const marks = passageMarks();
   box.replaceChildren();
   let lineStart = 0;
+  let group = null; // 지금 줄이 들어갈 괄선 묶음 {bracket, el}
   for (const line of passageText.split('\n')) {
     const lineEnd = lineStart + line.length;
     const p = h('p');
+    // 괄선 범위와 겹치는 줄은 한 묶음으로 넣고, 오른쪽에 괄선과 기호를 그린다
+    const br = brackets.find((b) => lineStart < b.end && lineEnd > b.start) ?? null;
+    if (br !== group?.bracket) {
+      group = br ? { bracket: br, el: h('div', { class: 'v2-bracket', role: 'group', 'aria-label': `${br.label} 구간` }) } : null;
+      if (group) {
+        group.el.append(h('span', { class: 'v2-bracket-label', 'aria-hidden': 'true' }, br.label));
+        box.append(group.el);
+      }
+    }
     let cursor = lineStart;
     for (const s of sentences.filter((x) => x.start >= lineStart && x.end <= lineEnd)) {
       if (s.start > cursor) p.append(passageText.slice(cursor, s.start));
@@ -246,7 +257,7 @@ function renderPassage() {
       cursor = s.end;
     }
     if (lineEnd > cursor) p.append(passageText.slice(cursor, lineEnd));
-    box.append(p);
+    (group ? group.el : box).append(p);
     lineStart = lineEnd + 1;
   }
   $('find-message').textContent = ui.findMsg;
@@ -598,12 +609,19 @@ function stemText() {
   return E.text(bundle, E.stemId(bundle));
 }
 
+// 정본 발문의 밑줄 표시(<u>…</u>)를 글자로 보이지 않게 밑줄 요소로 바꾼다. 다른 태그는 글자 그대로 둔다.
+function stemNodes(stem) {
+  if (!stem) return [''];
+  return String(stem).split(/(<u>.*?<\/u>)/).filter(Boolean)
+    .map((part) => { const m = /^<u>(.*)<\/u>$/.exec(part); return m ? h('u', {}, m[1]) : part; });
+}
+
 function renderQuestion() {
   const box = $('question');
   box.replaceChildren();
   const locked = Boolean(state.submitted);
   const stem = stemText();
-  box.append(h('p', { class: 'v2-stem qbox-stem' }, h('strong', {}, `${bundle.question.number}. `), stem ?? ''));
+  box.append(h('p', { class: 'v2-stem qbox-stem' }, h('strong', {}, `${bundle.question.number}. `), ...stemNodes(stem)));
   const bogi = E.text(bundle, E.bogiId(bundle));
   if (bogi) box.append(h('div', { class: 'v2-bogi', role: 'note' }, h('p', { class: 'v2-bogi-head' }, '보기'), h('p', {}, bogi)));
 
@@ -1238,12 +1256,13 @@ async function startQuestion() {
     return;
   }
 
-  let extracted;
+  let extracted, bracketCatalog;
   try {
-    [tools, works, extracted] = await Promise.all([
+    [tools, works, extracted, bracketCatalog] = await Promise.all([
       tools ?? getJSON('../content/tools/tool-conditions.json'),
       works ?? getJSON('../content/works.json'),
       getJSON(`../content/extracted/${encodeURIComponent(bundle.work)}.json`),
+      getJSON('../content/brackets.json').catch(() => null), // 괄선이 없어도 문항은 연다
     ]);
   } catch {
     showLoadMessage(h('h2', {}, '지문이나 도구 자료를 읽지 못했습니다'));
@@ -1265,6 +1284,39 @@ async function startQuestion() {
     .normalize('NFC');
   compact = buildCompact(passageText);
   sentences = splitSentences(passageText);
+  // 괄선: 작품 지문 전체(모든 구간)에서 첫 구절과 끝 구절을 찾고, 이 문항에 보이는 구간 부분만 남긴다.
+  // 괄선이 두 구간에 걸치고 문항이 한 구간만 보이면 보이는 쪽만 그린다
+  const list = bracketCatalog?.works && Object.hasOwn(bracketCatalog.works, bundle.work) ? bracketCatalog.works[bundle.work] : [];
+  const allSegs = [...extracted.segments].filter((sg) => typeof sg.prose === 'string').sort((x, y) => x.order - y.order);
+  const full = allSegs.map((sg) => sg.prose).join('\n').normalize('NFC');
+  const fullCompact = buildCompact(full);
+  const findIn = (text) => {
+    const n = E.normalizeSpan(text);
+    const k = n ? fullCompact.str.indexOf(n) : -1;
+    return k < 0 ? null : { start: fullCompact.map[k], end: fullCompact.map[k + n.length - 1] + 1 };
+  };
+  // 보이는 구간마다 전체 지문에서의 시작 위치와 화면 지문에서의 시작 위치
+  const shown = [];
+  { let fullAt = 0; const fullStart = new Map();
+    for (const sg of allSegs) { fullStart.set(sg.order, fullAt); fullAt += sg.prose.normalize('NFC').length + 1; }
+    let at = 0;
+    for (const o of order) {
+      const sg = allSegs.find((x) => x.order === o);
+      if (!sg) continue;
+      const len = sg.prose.normalize('NFC').length;
+      shown.push({ from: fullStart.get(o), to: fullStart.get(o) + len, at });
+      at += len + 1;
+    } }
+  brackets = (Array.isArray(list) ? list : []).flatMap((b) => {
+    if (!/^\[[A-Z]\]$/.test(b?.label ?? '')) return [];
+    const p = findIn(b.first);
+    const q = findIn(b.last);
+    if (!p || !q || p.start >= q.end) return [];
+    const parts = shown.filter((x) => x.from < q.end && x.to > p.start)
+      .map((x) => ({ label: b.label, start: x.at + Math.max(p.start, x.from) - x.from, end: x.at + Math.min(q.end, x.to) - x.from }));
+    // 이어지는 구간 조각은 하나로 합친다(화면에서 줄바꿈 한 글자만 사이에 있다)
+    return parts.reduce((acc, x) => { const l = acc.at(-1); if (l && x.start <= l.end + 1) l.end = x.end; else acc.push(x); return acc; }, []);
+  });
 
   // 엔진 판·작품·문항이 다른 저장본(예: engine/0)은 restore 가 null 을 준다. 그때는 알리지 않고 새로 시작한다.
   // 예전 저장본은 첫 저장 때 덮어쓴다.

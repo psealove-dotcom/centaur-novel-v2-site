@@ -1,0 +1,567 @@
+{
+  "format": "question-bundle/0",
+  "work": "gohyang",
+  "status": "approved",
+  "question": {
+    "number": 16,
+    "stem": "[A]의 서술상 특징에 대한 설명으로 가장 적절한 것은?",
+    "polarity": "positive",
+    "answer": 5,
+    "paper": "홀수형",
+    "points": "2점",
+    "bogi": null,
+    "scope": {
+      "kind": "지정 구간",
+      "label": "[A]",
+      "passage_segments": [
+        1
+      ],
+      "basis": "사이트 구간 1의 label ‘[A] ― 이십 년, 한 문단에’. 정본 레이어의 [A]·[B] 표지는 조판 추출 때 희준 발화 뒤로 밀려 행 경계가 없다(카드 4절 [검증:구간표지]). 위임(27번 결정 준용, 2026-12-11 교사 지시 추천안): 사이트 값(구간 1)으로 둔다. 시험지 괄선 실제 행(승인결정안 v4 1-1절, 시험지 지면 판독): [A] set01 21~35행(안승학은 원래 ↔ …터이므로.), [B] 44~63행(그의 자만(自慢)은 ↔ 일시에 소리를 질렀다.). 화면 [A]·[B] 표지는 골목 안 D3과 함께 처리(교사 결정 2026-12-13, v4 D-9 최소안)"
+    },
+    "source": [
+      {
+        "kind": "answer_key",
+        "ref": "content/sources/set01.md 문항 16",
+        "quote": "**정답**: ⑤  (출처: 평가원 정답표 · 검토자 업로드)"
+      },
+      {
+        "kind": "site",
+        "ref": "QUESTIONS[16]",
+        "quote": "2점"
+      },
+      {
+        "kind": "card",
+        "ref": "docs/reference/card_set01.md 4절 [검증:구간표지]",
+        "quote": "16번(요약적 서술)·17번(문물 반응) 발문 구조 및 도구상자 카드 04 예시(\"안승학의 사회적 지위 상승 과정이 한 문단으로 압축\")로 볼 때 [A]=도입 지위 상승 요약 문단, [B]=근대 문물 도입 반응 삽화가 확실시되나, 정확한 행 경계는 이미지 대조로 확정 필요(§11 부채)."
+      },
+      {
+        "kind": "teacher",
+        "ref": "위임(27번 결정 준용): 배점 2점(사이트 값), 발문 범위는 사이트 구간 값. 27번 결정은 2026-11-16 교사 결정. 2026-12-11 교사 지시(미결 항목은 추천안으로 진행)"
+      }
+    ]
+  },
+  "annotations": [
+    {
+      "id": "gohyang.a01",
+      "source_ref": "EXCERPTS[1][0].highlights[0]",
+      "span": "지금부터 이십 년 전만 해도 그는 다 찌그러진 오막살이에서 콩나물죽으로 연명하던 처지였다. 그러던 사람이 오늘은 수백 석 추수를 하고 서울 사는 민판서 집 사음*까지 얻어서",
+      "passage_segment": 1,
+      "tools": {
+        "primary": "04",
+        "secondary": []
+      },
+      "conditions": [
+        {
+          "tool": "04",
+          "key": "content",
+          "approved": [
+            {
+              "id": "gohyang.a01.content.v1",
+              "label": "이십 년 사이 오막살이·콩나물죽에서 수백 석 추수·사음에 이른 안승학의 사회적 지위 상승",
+              "accept": [
+                "사회적 지위 상승",
+                "지위 상승",
+                "20년의 사회적 지위 상승"
+              ],
+              "source": [
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[1][0].highlights[0].body",
+                  "quote": "‘이십 년 전’ 오막살이·콩나물죽 → ‘오늘은 수백 석 추수’·사음(마름)에 이르는 20년의 사회적 지위 상승이 한 문단에 압축된다."
+                },
+                {
+                  "kind": "sol",
+                  "ref": "QUESTIONS[16].sol",
+                  "quote": "[A]는 ‘이십 년 전’ 오막살이에서 ‘오늘은 수백 석 추수’에 이른 안승학의 사회적 지위 상승을 한 문단에 압축한 요약적 서술이다."
+                }
+              ]
+            }
+          ],
+          "misjudgments": [
+            {
+              "id": "gohyang.a01.content.m1",
+              "label": "대대로 넉넉하던 처지를 그대로 이어 감",
+              "accept": [
+                "넉넉하던 처지를 이어 감",
+                "처지가 그대로임"
+              ],
+              "trap": 11,
+              "rebuttal_span": "콩나물죽으로 연명하던 처지였다",
+              "source": [
+                {
+                  "kind": "canonical",
+                  "ref": "content/sources/set01.md 지문",
+                  "quote": "지금부터 이십 년\n전만 해도 그는 다 찌그러진 오막살이에서 콩나물죽으로\n연명하던 처지였다."
+                },
+                {
+                  "kind": "teacher",
+                  "ref": "2026-12-11 교사 지시(추천안): 필수 칸 사실형 오판 Claude 초안(27번·골목 안 29번 선례). 교사 승인 대기"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tool": "04",
+          "key": "form",
+          "approved": [
+            {
+              "id": "gohyang.a01.form.v1",
+              "label": "요약적 서술",
+              "accept": [
+                "요약적 서술",
+                "요약",
+                "요약 서술"
+              ],
+              "source": [
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[1][0].highlights[0].title",
+                  "quote": "[A] 요약적 서술 — 이십 년의 압축 (16번 ⑤ 정답)"
+                },
+                {
+                  "kind": "sol",
+                  "ref": "QUESTIONS[16].sol",
+                  "quote": "한 문단에 압축한 요약적 서술이다."
+                },
+                {
+                  "kind": "card",
+                  "ref": "docs/reference/card_set01.md 3-1 도구 04",
+                  "quote": "[A] '이십 년 전' 오막살이 → '오늘은 수백 석 추수'의 사회적 지위 상승이 한 문단에 압축 — 시간 압축형 요약적 서술(도구상자 카드 04 예시)."
+                }
+              ]
+            }
+          ],
+          "misjudgments": [
+            {
+              "id": "gohyang.a01.form.m1",
+              "label": "묘사적 서술",
+              "accept": [
+                "묘사적 서술",
+                "묘사"
+              ],
+              "trap": 7,
+              "rebuttal_span": "그러던 사람이 오늘은 수백 석 추수를",
+              "source": [
+                {
+                  "kind": "card",
+                  "ref": "docs/reference/card_set01.md 5-1 문항 1 함정 선지 분석",
+                  "quote": "④ 함정 유형: '묘사적 서술·단계적 제시' — 요약(개괄)과 묘사(구체)를 혼동시키는 반대 개념 대입"
+                }
+              ]
+            },
+            {
+              "id": "gohyang.a01.form.m2",
+              "label": "회고적 서술",
+              "accept": [
+                "회고적 서술",
+                "회고"
+              ],
+              "trap": 7,
+              "rebuttal_span": "그러던 사람이 오늘은 수백 석 추수를",
+              "source": [
+                {
+                  "kind": "card",
+                  "ref": "docs/reference/card_set01.md 5-1 문항 1 함정 선지 분석",
+                  "quote": "② 함정 유형: 서술 방식 오명명 — '회고적 서술·성찰적 태도'는 근거 없음(서술자의 성찰 아님)"
+                },
+                {
+                  "kind": "toolbox",
+                  "ref": "docs/reference/현대소설_서사_개념도구상자_v4_2.md 개념 04 헷갈리기 쉬운 점 2",
+                  "quote": "과거형 문장이 모두 회상은 아니다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tool": "04",
+          "key": "effect",
+          "approved": [
+            {
+              "id": "gohyang.a01.effect.v1",
+              "label": "이십 년의 시간을 한 문단에 압축해 정보를 개괄적으로 전함",
+              "accept": [
+                "개괄적 제시",
+                "개괄",
+                "시간 압축",
+                "한 문단에 압축"
+              ],
+              "source": [
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[1][0].highlights[0].body",
+                  "quote": "사건을 장면으로 보여 주는 대신 요약적 서술로 개괄하는 전형 — 16번 정답 ⑤."
+                },
+                {
+                  "kind": "sol",
+                  "ref": "QUESTIONS[16].sol",
+                  "quote": "정보가 ‘개괄적으로’ 제시된다."
+                },
+                {
+                  "kind": "toolbox",
+                  "ref": "docs/reference/현대소설_서사_개념도구상자_v4_2.md 개념 04 「고향」",
+                  "quote": "'요약적 서술'과 '개괄적 정보 제시'가 짝을 이루는 전형이다."
+                }
+              ]
+            }
+          ],
+          "misjudgments": [
+            {
+              "id": "gohyang.a01.effect.m1",
+              "label": "정보를 단계적으로 제시함",
+              "accept": [
+                "단계적 제시",
+                "단계적으로"
+              ],
+              "trap": 7,
+              "rebuttal_span": "그러던 사람이 오늘은 수백 석 추수를",
+              "source": [
+                {
+                  "kind": "card",
+                  "ref": "docs/reference/card_set01.md 5-1 문항 1 함정 선지 분석",
+                  "quote": "④ 함정 유형: '묘사적 서술·단계적 제시' — 요약(개괄)과 묘사(구체)를 혼동시키는 반대 개념 대입"
+                },
+                {
+                  "kind": "site",
+                  "ref": "EXCERPTS[1][0].highlights[0].body",
+                  "quote": "20년의 사회적 지위 상승이 한 문단에 압축된다."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "core_note": {
+        "text": "이십 년 전 오막살이에서 콩나물죽으로 연명하던 안승학이 오늘은 수백 석 추수를 하고 사음까지 얻은 사회적 지위 상승을 한 문단에 압축한 요약적 서술이다. 정보가 개괄적으로 제시된다.",
+        "layers": [
+          "FACT",
+          "INFERENCE"
+        ],
+        "requires": [
+          "content",
+          "form",
+          "effect"
+        ]
+      },
+      "extended_note": {
+        "source": {
+          "kind": "site",
+          "ref": "EXCERPTS[1][0].highlights[0].body"
+        },
+        "reveal": "after_question"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "question",
+          "text": "안승학의 처지는 언제에서 언제로 어떻게 바뀌었는가? 그 긴 시간이 몇 문장에 어떤 형식으로 담겨 있으며, 그 형식으로 정보는 어떻게 전해지는가?"
+        },
+        {
+          "level": 2,
+          "type": "mark_span",
+          "span": "그러던 사람이 오늘은"
+        },
+        {
+          "level": 3,
+          "type": "reveal",
+          "ref": "extended_note"
+        }
+      ],
+      "scope": "지정 구간",
+      "selected_by": [
+        "title_or_body"
+      ],
+      "status": "approved"
+    }
+  ],
+  "choices": [
+    {
+      "id": "gohyang.q16.c1",
+      "number": 1,
+      "text": "서술 대상에 대한 독백적 서술을 통해 서술 대상에 대한 정서적 반응이 제시되고 있다.",
+      "verdict": "inappropriate",
+      "segments": [
+        {
+          "id": "gohyang.q16.c1.a",
+          "text": "서술 대상에 대한 독백적 서술을 통해 서술 대상에 대한 정서적 반응이 제시되고 있다.",
+          "truth": false,
+          "evidence": "none"
+        }
+      ],
+      "segmentation": {
+        "basis": "proposed"
+      },
+      "traps": [
+        11
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "gohyang.q16.c2",
+      "number": 2,
+      "text": "서술 대상에 대한 회고적 서술을 통해 서술 대상에 대한 성찰적 태도가 드러나고 있다.",
+      "verdict": "inappropriate",
+      "segments": [
+        {
+          "id": "gohyang.q16.c2.a",
+          "role": "front",
+          "text": "서술 대상에 대한 회고적 서술을 통해",
+          "truth": false,
+          "evidence": "linked"
+        },
+        {
+          "id": "gohyang.q16.c2.b",
+          "role": "back",
+          "text": "서술 대상에 대한 성찰적 태도가 드러나고 있다.",
+          "truth": false,
+          "evidence": "none"
+        }
+      ],
+      "segmentation": {
+        "basis": "source",
+        "source": {
+          "kind": "card",
+          "ref": "docs/reference/card_set01.md 5-1 문항 1 함정 선지 분석",
+          "quote": "② 함정 유형: 서술 방식 오명명 — '회고적 서술·성찰적 태도'는 근거 없음(서술자의 성찰 아님)"
+        }
+      },
+      "traps": [
+        7
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "gohyang.q16.c3",
+      "number": 3,
+      "text": "서술 대상에 대한 병렬적 서술을 통해 서술 대상에 관한 정보가 반복적으로 제시되고 있다.",
+      "verdict": "inappropriate",
+      "segments": [
+        {
+          "id": "gohyang.q16.c3.a",
+          "text": "서술 대상에 대한 병렬적 서술을 통해 서술 대상에 관한 정보가 반복적으로 제시되고 있다.",
+          "truth": false,
+          "evidence": "none"
+        }
+      ],
+      "segmentation": {
+        "basis": "proposed"
+      },
+      "traps": [
+        11
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "gohyang.q16.c4",
+      "number": 4,
+      "text": "서술 대상에 대한 묘사적 서술을 통해 서술 대상에 관한 정보가 단계적으로 제시되고 있다.",
+      "verdict": "inappropriate",
+      "segments": [
+        {
+          "id": "gohyang.q16.c4.a",
+          "role": "front",
+          "text": "서술 대상에 대한 묘사적 서술을 통해",
+          "truth": false,
+          "evidence": "linked"
+        },
+        {
+          "id": "gohyang.q16.c4.b",
+          "role": "back",
+          "text": "서술 대상에 관한 정보가 단계적으로 제시되고 있다.",
+          "truth": false,
+          "evidence": "linked"
+        }
+      ],
+      "segmentation": {
+        "basis": "source",
+        "source": {
+          "kind": "card",
+          "ref": "docs/reference/card_set01.md 5-1 문항 1 함정 선지 분석",
+          "quote": "④ 함정 유형: '묘사적 서술·단계적 제시' — 요약(개괄)과 묘사(구체)를 혼동시키는 반대 개념 대입"
+        }
+      },
+      "traps": [
+        7
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "gohyang.q16.c5",
+      "number": 5,
+      "text": "서술 대상에 대한 요약적 서술을 통해 서술 대상에 관한 정보가 개괄적으로 제시되고 있다.",
+      "verdict": "appropriate",
+      "segments": [
+        {
+          "id": "gohyang.q16.c5.a",
+          "role": "front",
+          "text": "서술 대상에 대한 요약적 서술을 통해",
+          "truth": true,
+          "evidence": "linked"
+        },
+        {
+          "id": "gohyang.q16.c5.b",
+          "role": "back",
+          "text": "서술 대상에 관한 정보가 개괄적으로 제시되고 있다.",
+          "truth": true,
+          "evidence": "linked"
+        }
+      ],
+      "segmentation": {
+        "basis": "source",
+        "source": {
+          "kind": "toolbox",
+          "ref": "docs/reference/현대소설_서사_개념도구상자_v4_2.md 개념 04 「고향」",
+          "quote": "'요약적 서술'과 '개괄적 정보 제시'가 짝을 이루는 전형이다."
+        }
+      },
+      "traps": [],
+      "status": "approved"
+    }
+  ],
+  "links": [
+    {
+      "annotation": "gohyang.a01",
+      "choice": "gohyang.q16.c5",
+      "segment": "gohyang.q16.c5.a",
+      "relation": "supports",
+      "source": [
+        {
+          "kind": "site",
+          "ref": "EXCERPTS[1][0].highlights[0].title",
+          "quote": "[A] 요약적 서술 — 이십 년의 압축 (16번 ⑤ 정답)"
+        },
+        {
+          "kind": "sol",
+          "ref": "QUESTIONS[16].sol",
+          "quote": "[A]는 ‘이십 년 전’ 오막살이에서 ‘오늘은 수백 석 추수’에 이른 안승학의 사회적 지위 상승을 한 문단에 압축한 요약적 서술이다."
+        }
+      ]
+    },
+    {
+      "annotation": "gohyang.a01",
+      "choice": "gohyang.q16.c5",
+      "segment": "gohyang.q16.c5.b",
+      "relation": "supports",
+      "source": [
+        {
+          "kind": "sol",
+          "ref": "QUESTIONS[16].sol",
+          "quote": "정보가 ‘개괄적으로’ 제시된다."
+        },
+        {
+          "kind": "card",
+          "ref": "docs/reference/card_set01.md 발췌 1 분석",
+          "quote": "'서술 대상에 관한 정보가 개괄적으로 제시'되는 전형(16번 ⑤)."
+        }
+      ]
+    },
+    {
+      "annotation": "gohyang.a01",
+      "choice": "gohyang.q16.c4",
+      "segment": "gohyang.q16.c4.a",
+      "relation": "contradicts",
+      "source": [
+        {
+          "kind": "card",
+          "ref": "docs/reference/card_set01.md 5-1 문항 1 함정 선지 분석",
+          "quote": "④ 함정 유형: '묘사적 서술·단계적 제시' — 요약(개괄)과 묘사(구체)를 혼동시키는 반대 개념 대입"
+        },
+        {
+          "kind": "teacher",
+          "ref": "2026-12-11 교사 지시(추천안): Claude 제안. 카드가 ④를 요약과 반대 개념의 대입으로 적어 a01(요약적 서술)과 어긋남으로 잇는다(I05). 승인 때 교사 확인"
+        }
+      ]
+    },
+    {
+      "annotation": "gohyang.a01",
+      "choice": "gohyang.q16.c4",
+      "segment": "gohyang.q16.c4.b",
+      "relation": "contradicts",
+      "source": [
+        {
+          "kind": "card",
+          "ref": "docs/reference/card_set01.md 5-1 문항 1 함정 선지 분석",
+          "quote": "④ 함정 유형: '묘사적 서술·단계적 제시' — 요약(개괄)과 묘사(구체)를 혼동시키는 반대 개념 대입"
+        },
+        {
+          "kind": "teacher",
+          "ref": "2026-12-11 교사 지시(추천안): Claude 제안(I05). 승인 때 교사 확인"
+        }
+      ]
+    },
+    {
+      "annotation": "gohyang.a01",
+      "choice": "gohyang.q16.c2",
+      "segment": "gohyang.q16.c2.a",
+      "relation": "contradicts",
+      "source": [
+        {
+          "kind": "card",
+          "ref": "docs/reference/card_set01.md 5-1 문항 1 함정 선지 분석",
+          "quote": "② 함정 유형: 서술 방식 오명명 — '회고적 서술·성찰적 태도'는 근거 없음(서술자의 성찰 아님)"
+        },
+        {
+          "kind": "teacher",
+          "ref": "2026-12-11 교사 지시(추천안): Claude 제안. 카드가 ②를 '서술 방식 오명명'으로 적어 a01의 서술 방식(요약적 서술)과 어긋남으로 잇는다(I05). 승인 때 교사 확인"
+        }
+      ]
+    }
+  ],
+  "open_issues": [
+    {
+      "id": "I01",
+      "target": "question.points",
+      "issue": "배점: 사이트 \"2점\", 정본 레이어 \"2점(추정) — 배점 표기 없음, 평가원 문학 관행상 2점(추론)\". 위임(27번 결정 준용): 사이트 값 2점. [추천안 적용(2026-12-11 교사 지시)]",
+      "status": "해소"
+    },
+    {
+      "id": "I02",
+      "target": "question.scope",
+      "issue": "[A]의 행 경계가 정본 레이어에 없다(표지가 희준 발화 뒤로 밀림, 카드 4절·11절 [검증:구간표지]). 사이트 구간 1(label ‘[A] ― 이십 년, 한 문단에’)을 발문 범위로 둔다. 사이트 구간 1은 ‘제일 똑똑한 체를 하였다’까지라 실제 괄선보다 넓을 수 있다. 정본 이미지 대조는 남아 있다. [추천안 적용(2026-12-11 교사 지시), 골목 안 29번 I02 선례]",
+      "status": "해소"
+    },
+    {
+      "id": "I03",
+      "target": "gohyang.a01.span",
+      "issue": "사이트 강조 구절은 \"…민판서 집 사음까지 얻어서\"인데 정본에는 각주 표지가 붙어 \"사음*까지\"다. 인용 실재 규칙(정본과 글자 단위 일치)에 따라 span에 \"*\"를 넣었다. 학생 화면의 지문(사이트 값)과 한 글자 다르지만 발굴은 앞 문장(\"지금부터 이십 년 전만 해도 … 처지였다.\")으로 된다(엔진 selectSpan: 주석 구절 안에 선택이 들어 있으면 찾음). a01은 19번과 공유하므로 19번 파일도 같다. [추천안 적용(2026-12-11 교사 지시)]",
+      "status": "해소"
+    },
+    {
+      "id": "I04",
+      "target": "gohyang.q16.c1.a, gohyang.q16.c3.a, gohyang.q16.c2.b",
+      "issue": "근거 주석이 없는 구간. 16번을 적은 사이트 주석은 a01 하나뿐이고, 카드는 ①③을 \"독백적·병렬적 서술의 무근거\", ②를 \"'회고적 서술·성찰적 태도'는 근거 없음(서술자의 성찰 아님)\"이라고만 적었다. ①③은 나눌 근거가 없어 한 구간(거짓)으로, ② 뒷절(성찰적 태도)은 거짓·근거 없음으로 두었다. 새 주석은 만들지 않았다(27번 ①처럼 교사가 주석 추가를 지시하면 초안을 쓸 수 있다. 후보 구절: a02 \"그는 지체도 없고 형세도 없이 타관에서 떠들어온 사람이었다\"의 사이트 본문 \"서술자는 이 벼락 상승에 거리를 두고 논평한다\" — 다만 16번을 적지 않았다). [추천안 적용(2026-12-11 교사 지시): 근거 없음(none)]",
+      "status": "해소"
+    },
+    {
+      "id": "I05",
+      "target": "gohyang.q16.c2.traps, gohyang.q16.c4.traps, 오판 a01.form.m1·m2·effect.m1, 연결 a01 → c2.a·c4.a·c4.b",
+      "issue": "카드는 ②를 \"서술 방식 오명명\", ④를 \"요약(개괄)과 묘사(구체)를 혼동시키는 반대 개념 대입\"이라 적고 번호를 주지 않았다. 부록 C 7(서술 방식 혼동: 회상↔순행, 요약↔장면)로 둔다. ①③은 카드가 \"무근거\"라고만 적어 traps를 비웠다(28번 ③ 선례). ②·④를 a01과 어긋남으로 잇는 것은 카드 문장에 기댄 Claude 제안이다. [추천안 적용(2026-12-11 교사 지시)]",
+      "status": "해소"
+    },
+    {
+      "id": "I06",
+      "target": "선지 나눔",
+      "issue": "②④⑤는 카드·도구상자가 두 성분을 짝으로 적어(\"'회고적 서술·성찰적 태도'\", \"'묘사적 서술·단계적 제시'\", \"'요약적 서술'과 '개괄적 정보 제시'\") '~을 통해'에서 앞절·뒷절로 나누고 basis를 source로 두었다. ①③은 나눈 자료가 없어 한 구간이다. ② 앞절·④ 두 절의 참거짓(거짓)은 카드 함정 분석에서 왔다. [추천안 적용(2026-12-11 교사 지시)]",
+      "status": "해소"
+    },
+    {
+      "id": "I07",
+      "target": "교사 승인 대기 초안 목록",
+      "issue": "2026-12-11 Claude 초안: 핵심 주석 1(a01), 1단계 힌트 1, 오판 4(a01.content.m1 사실형, form.m1·m2·effect.m1 label), requires 1, 함정 번호 7. 검토표 6절 목록. 교사 승인 전까지 미결로 둔다(28~30번 선례). 교사 승인(2026-12-13): 교사가 이 목록의 초안 전부를 승인했다(\"해소로 바꿔 주세요\"). 승인결정안 v4 반영분 포함.",
+      "status": "해소"
+    },
+    {
+      "id": "I08",
+      "target": "gohyang.q16.c1·c3 traps",
+      "issue": "교사 결정(2026-12-12) 반영: C-3('근거 없는 진술'은 11 사실 왜곡으로 통일). 카드 5-1 문항 1 \"①③: 독백적·병렬적 서술의 무근거\"에 따라 ①·③의 traps를 [](비움)에서 [11]로 바꿨다. 카드가 다른 이름을 준 ②(서술 방식 오명명)·④(반대 개념 대입)는 7로 둔다(I05). C-4(각주 표시 *를 구절에 넣고 범위 유지)는 a01이 이미 그 방식이라 바꾸지 않았다.",
+      "status": "해소"
+    },
+    {
+      "id": "I09",
+      "target": "question.scope.basis",
+      "issue": "교사 결정(2026-12-13, 승인결정안 v4 D-9) 반영: 최소안. scope.basis 끝에 시험지 괄선 실제 행([A] set01 21~35행, [B] 44~63행, v4 1-1절)을 적었다. 발문 범위 숫자(구간 1)는 바꾸지 않았다. v4 1-2절: 사이트 구간 1은 21~45행이라 괄선 밖 36~45행이 들어 있으나, 정답 ⑤의 근거 a01이 [A] 안에 있어 판정은 바뀌지 않는다(v4 추론). 화면 [A]·[B] 표지는 골목 안 D3과 함께 처리한다.",
+      "status": "해소"
+    }
+  ]
+}

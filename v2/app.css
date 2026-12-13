@@ -58,6 +58,11 @@ body.v2-app {
 /* ── 지문 ── */
 .v2-passage { font-family: var(--serif); font-size: 19px; line-height: 1.95; word-break: keep-all; }
 .v2-passage p { margin: 0 0 .7em; }
+/* 시험지 괄선: 범위의 줄 오른쪽에 ] 모양 선과 기호 */
+.v2-bracket { position: relative; padding-right: 2.6em; margin-bottom: .7em; }
+.v2-bracket > p:last-of-type { margin-bottom: 0; }
+.v2-bracket::after { content: ''; position: absolute; top: .35em; bottom: .35em; right: 1.9em; width: .4em; border: 1.5px solid #4a4a4a; border-left: 0; }
+.v2-bracket-label { position: absolute; right: 0; top: 50%; transform: translateY(-50%); font-family: var(--sans, sans-serif); font-size: 15px; line-height: 1; color: #333; }
 .v2-sent { cursor: pointer; border-radius: 3px; padding: 1px 0; -webkit-tap-highlight-color: transparent; }
 .v2-sent:hover { background: #ece8dc; }
 .v2-sent:focus-visible { outline: 3px solid #b36c25; outline-offset: 2px; }
