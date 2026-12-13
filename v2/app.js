@@ -1,4 +1,4 @@
-// 2.0 학습 화면(W3) — 문항 단위(기본: 독가촌 풍경 27번, ?work=…&q=… 로 바꿈), 수능 실전 모드, 지원 수준 1.
+// 2.0 학습 화면 — 작품 목록, 단독 문항, 유형 묶음. 수능 실전 모드, 지원 수준 1.
 // 엔진 engine/1(A1~A5): 조건 상태 키는 '도구.key', 덧붙임 문장(overlay), 종합(synthesis), 지문 구절 근거(passage).
 //
 // 이 파일은 화면만 다룬다. 상태와 판정은 ./engine/engine.mjs 가 맡는다(고치지 않는다).
@@ -9,10 +9,11 @@
 // - 외부 네트워크 요청을 하지 않는다. 인라인 스크립트와 onclick 속성을 쓰지 않는다(CSP script-src 'self').
 
 import * as E from './engine/engine.mjs';
+import { questionHref, showLibrary } from './library.js';
 
 const params = new URLSearchParams(location.search);
 const ID_RE = /^[a-z][a-z0-9-]*$/;
-// 문항 고르기: ?work=dokgachon&q=28 (기본은 독가촌 풍경 27번). 경로에 들어가므로 형식을 엄격히 본다.
+// 문항 고르기: ?work=dokgachon&q=28. 미리보기의 기본값은 독가촌 풍경 27번.
 // 유형 묶음(W5-2): ?bundle=type-a-span[&step=N | &view=summary]. 묶음에서는 문항을 묶음 목록이 정한다.
 let WORK = ID_RE.test(params.get('work') ?? '') ? params.get('work') : 'dokgachon';
 let QNO = /^[0-9]{1,2}$/.test(params.get('q') ?? '') ? Number(params.get('q')) : 27;
@@ -57,6 +58,7 @@ function bundleHref({ step = null, view = null } = {}) {
 let typeBundle = null; // content/bundles.json 의 묶음 하나 {type, type_label, items}
 let bundleStep = 0; // 묶음에서 지금 문항(1부터). 결과 화면이면 0
 let works = null;
+let currentWork = null;
 
 let bundle, index, tools, title, state;
 let passageText = '';
@@ -436,7 +438,7 @@ const STATUS_LABEL = { approved: '충족', misjudgment: '다시 판단', review:
 
 function renderCondition(id, c) {
   const saved = annState(id).conditions[condKey(c)] ?? null;
-  const legend = h('legend', {}, c.label,
+  const legend = h('legend', {}, c.prompt || c.label,
     saved ? h('span', { class: 'v2-badge' }, STATUS_LABEL[saved.status] ?? '') : null);
   const target = { ann: id, tool: c.tool, key: c.key };
   return renderValueBox({
@@ -679,7 +681,7 @@ function renderQuestion() {
   // 답 제출
   const answerBox = h('div', { class: 'v2-answer' });
   if (!locked) {
-    answerBox.append(h('p', { class: 'v2-muted' }, '답을 고르고 제출하세요.'));
+    answerBox.append(h('p', { class: 'v2-muted' }, `선지 판정 ${Object.keys(state.choices).length}/${bundle.choices.length} · 답을 고르고 제출하세요.`));
     const row = h('div', { class: 'v2-options', role: 'group', 'aria-label': '답 고르기' });
     for (const c of bundle.choices) {
       row.append(h('button', {
@@ -694,6 +696,13 @@ function renderQuestion() {
     answerBox.append(renderResult(ui.result));
   }
   if (locked && typeBundle) answerBox.append(renderBundleNext());
+  if (locked && currentWork) {
+    const next = currentWork.questions.find(n => n > QNO);
+    answerBox.append(h('div', { class: 'after-submit' },
+      h('button', { type: 'button', class: 'v2-small', dataset: { action: 'reset' } }, '다시 풀기'),
+      h('a', { class: 'editorial-primary', href: next ? questionHref(WORK, next) : './' },
+        next ? `다음 문항 · ${next}번 →` : '작품 목록으로 →')));
+  }
   box.append(answerBox);
 }
 
@@ -717,7 +726,7 @@ function renderJudge(n, locked) {
       dataset: { action: 'verdict', n: String(n), v },
     }, VERDICT[v]));
   }
-  row.append(h('span', { class: 'v2-conf-label' }, '확신도'));
+  row.append(h('span', { class: 'v2-conf-label', title: '1 낮음 · 2 보통 · 3 높음' }, '확신도'));
   for (const k of [1, 2, 3]) {
     row.append(h('button', {
       type: 'button', class: `v2-small v2-conf${cur.confidence === k ? ' is-chosen' : ''}`,
@@ -754,8 +763,27 @@ function passageLine(p) {
     RELATION[p.relation] ? h('span', { class: `v2-rel is-${p.relation}` }, RELATION[p.relation]) : null);
 }
 
+// 제출 뒤에만 정답·내 답과 관련된 주석과 지문 근거를 모아 읽을 수 있다.
+function choiceReview(c) {
+  const refs = bundle.links.flatMap((link, i) => {
+    if (link.choice !== c.id) return [];
+    const id = link.annotation ?? link.synthesis;
+    const fact = id ? sourceLabel(id) : t(`${WORK}.q${QNO}#passage${i}`);
+    const notes = link.annotation ? [t(id + '#core'), t(id + '#qnote')] : link.synthesis ? [t(id + '#note')] : [];
+    return [h('li', {},
+      h('strong', {}, t(link.segment) || t(c.id)),
+      h('span', { class: 'v2-rel is-' + link.relation }, RELATION[link.relation] ?? ''),
+      fact && h('blockquote', {}, fact), notes.filter(Boolean).map(note => h('p', {}, note)))];
+  });
+  const answer = c.number === ui.result.answer;
+  const mine = c.number === state.submitted.choice;
+  return h('details', { class: 'choice-review', open: answer || mine },
+    h('summary', {}, [circled(c.number), VERDICT[c.verdict], answer && '정답', mine && '내 답'].filter(Boolean).join(' · ')),
+    h('p', {}, t(c.id)), refs.length ? h('ul', {}, refs) : h('p', { class: 'v2-muted' }, '이 선지에 등록된 세부 근거는 없습니다.'));
+}
+
 function renderResult(r) {
-  const box = h('div', { class: 'v2-result', role: 'status' });
+  const box = h('div', { class: 'v2-result', tabindex: '-1', 'aria-label': '풀이 결과' });
   box.append(h('p', { class: `v2-verdict ${r.correct ? 'is-correct' : 'is-wrong'}` },
     r.correct ? `정답입니다. (${circled(r.answer)})` : `내 답 ${circled(state.submitted.choice)}. 정답은 ${circled(r.answer)}입니다.`));
 
@@ -770,14 +798,14 @@ function renderResult(r) {
       h('td', { class: c.match === true ? 'is-correct' : c.match === false ? 'is-wrong' : '' }, c.match === true ? '일치' : c.match === false ? `불일치(${VERDICT[c.expected]})` : '—')));
   }
   table.append(tbody);
-  box.append(table);
+  box.append(h('h3', {}, '선지별 근거'), ...bundle.choices.map(choiceReview), h('h3', {}, '내 판정과 연결'), table);
 
   const group = (heading, keys, note) => h('div', { class: 'v2-link-group' },
     h('h4', {}, `${heading} ${keys.length}`),
     note ? h('p', { class: 'v2-muted' }, note) : null,
     keys.length ? h('ul', {}, keys.map(linkLine)) : null);
   box.append(group('맞게 이은 연결', r.links.matched));
-  box.append(group('검토 필요', r.links.review, '참조 연결표에 없는 연결입니다. 틀렸다고 정하지 않고 교사 검토로 보냅니다.'));
+  if (r.links.review.length) box.append(group('검토 필요', r.links.review, '등록된 근거와 다른 연결입니다. 기록을 내보내 선생님과 함께 확인하세요.'));
   box.append(group('놓친 연결', r.links.missed));
 
   // 지문 근거: 학생 연결 비교와 따로 둔다
@@ -865,7 +893,10 @@ function render() {
 }
 
 function save() {
-  try { localStorage.setItem(STORAGE_KEY, E.serialize(state)); } catch { /* 저장할 수 없는 환경이면 화면만 유지한다 */ }
+  const { answer, pending, open, order } = ui;
+  const draft = state.submitted ? undefined : { answer, pending, open, order, time: Date.now() };
+  try { localStorage.setItem(STORAGE_KEY, E.serialize({ ...state, draft })); }
+  catch { $('storage-warning').hidden = false; }
 }
 
 function setPanel(name) {
@@ -884,7 +915,8 @@ const actions = {
     const end = Number(el.dataset.end);
     ui.selected = { start, end };
     const r = E.selectSpan(state, bundle, passageText.slice(start, end));
-    if (r.status === 'found') {
+    ui.hit = r.status === 'found';
+    if (ui.hit) {
       ui.open = r.annotation;
       ui.findMsg = r.already ? '이미 찾은 구절입니다. 작업대에서 이어 가세요.' : '근거 구절을 찾았습니다. 작업대에서 주석을 만드세요.';
       if (MOBILE.matches) setPanel('bench');
@@ -950,10 +982,12 @@ const actions = {
   },
   reset() {
     if (!window.confirm('처음부터 다시 할까요? 이 문항의 기록이 지워집니다.')) return;
-    try { localStorage.removeItem(STORAGE_KEY); } catch { /* 무시 */ }
+    try { localStorage.removeItem(STORAGE_KEY); } catch { $('storage-warning').hidden = false; }
     state = E.createSession(bundle, tools, { support: 1, mode: 'exam' });
     Object.assign(ui, { open: null, selected: null, findMsg: '', toolWrong: {}, hintLocked: {}, armed: null, linkMsg: '', pending: {}, order: {}, more: {}, answer: null, result: null });
     setPanel('passage');
+    document.querySelectorAll('.v2-pane, .v2-side').forEach(pane => { pane.scrollTop = 0; });
+    window.scrollTo(0, 0);
   },
   exportRecord() {
     // 교사용 기록(G5 ③). 이 기기에 파일로만 저장한다. 외부로 보내지 않는다
@@ -997,14 +1031,36 @@ function focusSelector(el) {
     .join('');
 }
 
+let feedbackTimer;
 function handle(el) {
   const fn = actions[el.dataset.action];
   if (!fn) return;
   const sel = el === document.activeElement ? focusSelector(el) : null;
+  const previous = state;
   fn(el);
-  save();
+  if (['exportRecord', 'reset'].includes(el.dataset.action) && state === previous) return;
+  if (!['panel', 'reset'].includes(el.dataset.action)) save();
   render();
   if (sel) document.querySelector(sel)?.focus({ preventScroll: true });
+  if (el.dataset.action === 'submit') focusResult();
+  const feedback = $('selection-feedback');
+  feedback.hidden = true;
+  if (el.dataset.action === 'sentence') {
+    if (ui.hit) {
+      document.querySelector('.v2-work')?.scrollIntoView({ block: 'start' });
+    } else {
+      feedback.textContent = ui.findMsg;
+      feedback.hidden = false;
+      clearTimeout(feedbackTimer);
+      feedbackTimer = setTimeout(() => { feedback.hidden = true; }, 3200);
+    }
+  }
+}
+
+function focusResult() {
+  const result = document.querySelector('.v2-result');
+  result?.focus({ preventScroll: true });
+  result?.scrollIntoView({ block: 'start' });
 }
 
 function bindEvents() {
@@ -1041,8 +1097,22 @@ function showLoadMessage(...children) {
 }
 
 async function main() {
+  const header = document.querySelector('.v2-top');
+  header.hidden = false;
   if (MODE !== 'approved') $('preview-banner').hidden = false;
   if (BUNDLE_MODE) return startBundle();
+  if (MODE === 'approved') {
+    const library = await getJSON('../content/catalog.json');
+    if (!params.has('work') && !params.has('q')) {
+      showLibrary(library, h, storageKeyOf);
+      header.hidden = true;
+      return;
+    }
+    currentWork = library.find(w => w.work === params.get('work'));
+    if (!currentWork || !/^\d{1,2}$/.test(params.get('q') ?? '') || !currentWork.questions.includes(QNO)) {
+      return showLoadMessage(h('h2', {}, '목록에 없는 문항입니다.'), h('a', { href: './' }, '학습할 작품 고르기'));
+    }
+  }
   return startQuestion();
 }
 
@@ -1156,6 +1226,7 @@ const toolLabel = (no) => {
 };
 
 function renderSummary(parts) {
+  $('next-step').hidden = false;
   bundleStep = 0;
   renderBundleBar(0);
   const typeLabel = typeBundle.type_label ?? typeBundle.type ?? '';
@@ -1272,11 +1343,21 @@ async function startQuestion() {
   index = E.indexBundle(bundle);
   title = works.works?.[bundle.work]?.title ?? bundle.work;
   $('work-title').textContent = `${title} ${bundle.question.number}번`;
-  $('work-sub').textContent = '수능 실전 모드';
+  $('work-sub').textContent = currentWork ? `${currentWork.author} · ${currentWork.year}학년도 ${currentWork.exam}` : '수능 실전 모드';
+  if (currentWork) {
+    const bar = $('bundle-bar');
+    bar.setAttribute('aria-label', '같은 작품 문항');
+    bar.replaceChildren(h('span', { class: 'v2-bundle-where' }, '같은 작품'),
+      h('ol', { class: 'v2-bundle-steps' }, currentWork.questions.map(n =>
+        h('li', {}, h('a', { href: questionHref(WORK, n), 'aria-current': n === QNO ? 'page' : null }, n + '번')))));
+    bar.hidden = false;
+  }
   document.title = `${title} ${bundle.question.number}번 — 센토어의 국어 영역 2.0`;
 
   // 지문: 문항 범위의 구간 prose 만(label·position·source·highlights 는 쓰지 않는다)
   const order = bundle.question.scope?.passage_segments ?? [];
+  const scope = bundle.question.scope;
+  if (scope?.kind === '지정 구간' && scope.label) $('h-passage').textContent = '지문 · ' + scope.label;
   passageText = order
     .map((o) => extracted.segments.find((sg) => sg.order === o)?.prose)
     .filter((x) => typeof x === 'string')
@@ -1326,6 +1407,14 @@ async function startQuestion() {
     if (raw) saved = E.restore(raw, bundle);
   } catch { saved = null; }
   state = saved ?? E.createSession(bundle, tools, { support: 1, mode: 'exam' });
+  if (saved?.draft && !saved.submitted) {
+    const { answer, pending, open, order } = saved.draft;
+    if (bundle.choices.some(c => c.number === answer)) ui.answer = answer;
+    if (annotationById(open)) ui.open = open;
+    ui.pending = pending ?? {};
+    ui.order = order ?? {};
+  }
+  delete state.draft;
   state.support = 1; // W3: 지원 수준 1 고정
 
   if (state.submitted) {
@@ -1334,13 +1423,24 @@ async function startQuestion() {
     ui.result = E.evaluate(state, bundle, state.submitted.choice);
   }
 
-  // 모바일은 지문을 기본 화면으로 둔다(DEV_PLAN 부록 C ui-builder, QA 2026-11-15)
-  setPanel('passage');
+  setPanel(state.submitted ? 'question' : 'passage');
 
+  document.querySelector('.v2-top .actions').hidden = false;
+  $('next-step').hidden = false;
   $('app').hidden = false;
   $('tabs').hidden = false;
   bindEvents();
   render();
+  if (state.submitted) focusResult();
+  const syncHeight = () => document.body.style.setProperty('--v2-top', $('app').offsetTop + 'px');
+  syncHeight();
+  const observer = new ResizeObserver(syncHeight);
+  document.querySelectorAll('.v2-top, #bundle-bar, #next-step, #storage-warning').forEach(el => observer.observe(el));
+  window.addEventListener('pageshow', event => { if (event.persisted) location.reload(); });
 }
 
-main();
+main().catch(error => {
+  console.error(error);
+  showLoadMessage(h('h2', {}, '학습 자료를 불러오지 못했습니다.'),
+    h('a', { href: location.href }, '다시 시도'), ' · ', h('a', { href: './' }, '작품 목록'));
+});

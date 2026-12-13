@@ -54,6 +54,8 @@ export function splitSentences(text) {
     const ch = text[i];
     if (ch === '\n') { push(i); start = i + 1; continue; }
     if ('.?!'.includes(ch)) {
+      // O.L.과 같은 연속된 영문 이니셜의 안쪽 마침표는 문장 경계가 아니다.
+      if (ch === '.' && /[A-Z]/.test(text[i - 1] ?? '') && /^[A-Z]\./.test(text.slice(i + 1, i + 3))) continue;
       let j = i + 1;
       while (j < text.length && '.?!'.includes(text[j])) j++;
       while (j < text.length && text[j] === '”') j++;
@@ -248,7 +250,14 @@ export function selectSpan(state, bundle, selection) {
   // 주어진 주석은 찾는 대상이 아니다(B6)
   const matches = bundle.annotations.filter((a) => !isGiven(bundle, a.id)).filter((a) => {
     const sp = bare(a.span);
-    return sel.includes(sp) || (sel.length >= 4 && sp.includes(sel));
+    if (sel.includes(sp) || (sel.length >= 4 && sp.includes(sel))) return true;
+    // 두 문장에 걸친 인용은 첫 문장 앞이나 끝 문장 뒤가 생략될 수 있다.
+    // 인용 내부의 실제 문장 경계에서만 비교하고 짧은 조각은 받지 않는다.
+    const clauses = sp.split(/(?<=[.?!])/);
+    if (clauses.length < 2) return false;
+    const first = clauses[0], last = clauses.at(-1);
+    return (first.length >= 4 && sel.endsWith(first)) ||
+      (last.length >= 4 && sel.replace(/[.?!]+$/, '') === last);
   });
   const hit = matches.find((a) => !reached(state.annotations[a.id], 'found')) ?? matches[0];
   if (!hit) {
@@ -306,7 +315,7 @@ export function conditionsFor(state, bundle, toolConditions, annotationId) {
     .map((c) => {
       const def = toolConditions.tools.find((t) => t.no === c.tool)?.conditions.find((d) => d.key === c.key);
       return {
-        tool: c.tool, key: c.key, label: def?.label ?? c.key, input: def?.input ?? ['tap'], value_kind: def?.value_kind ?? 'free',
+        tool: c.tool, key: c.key, label: def?.label ?? c.key, prompt: def?.prompt, input: def?.input ?? ['tap'], value_kind: def?.value_kind ?? 'free',
         required: required.has(condKey(c)), status: s.conditions[condKey(c)]?.status ?? null,
       };
     });

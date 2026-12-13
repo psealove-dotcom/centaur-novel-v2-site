@@ -10,25 +10,69 @@
   <link rel="stylesheet" href="../assets/study-ui.css">
   <link rel="stylesheet" href="../assets/readability.css">
   <link rel="stylesheet" href="./app.css">
+  <link rel="stylesheet" href="./library.css">
   <script type="module" src="./app.js"></script>
 </head>
 <body class="editorial-work v2-app" data-panel="passage">
   <div id="preview-banner" class="v2-preview-banner" role="alert" hidden>검수 전 데이터 — 학생용 아님</div>
 
-  <header class="top-bar v2-top">
+  <main id="library" hidden>
+    <header class="library-top">
+      <strong><span class="book-mark" aria-hidden="true"></span>센토어의 국어 영역</strong>
+      <a href="?bundle=type-a-span">유형 묶음 연습 <span aria-hidden="true">↗</span></a>
+    </header>
+    <section class="library-intro">
+      <div>
+        <p id="edition"></p>
+        <h1>현대소설 기출 학습</h1>
+        <p class="lead">지문에서 근거를 찾고, 주석을 달아 선지를 판단해 보세요.</p>
+        <a class="editorial-primary" id="resume"></a>
+      </div>
+      <img src="./reading.svg" width="360" height="205" alt="">
+    </section>
+    <details class="how">
+      <summary>처음이라면 · 학습 방법</summary>
+      <ol>
+        <li><b>문항 읽기</b>　발문과 보기를 읽고 어떤 근거가 필요한지 생각하세요. 휴대폰에서는 아래의 ‘문항’을 누르세요.</li>
+        <li><b>근거 찾기</b>　지문의 문장을 누르세요. 근거를 찾았다면 작업대에서 독해 도구를 고르고 질문에 답해 주석을 완성하세요.</li>
+        <li><b>선지 판단하기</b>　완성한 주석과 관련된 선지 구간을 차례로 누르세요. 선지마다 적절 여부와 확신도(1 낮음~3 높음)를 고르세요.</li>
+        <li><b>복습하기</b>　답을 제출하고 선지별 근거와 내 독해 지도를 비교하세요. 틀린 문제는 아래 ‘오답’에서 다시 볼 수 있습니다.</li>
+      </ol>
+      <p>유형 묶음에서는 서로 다른 작품을 이어 풉니다. 묶음 기록은 작품별 기록과 따로 저장됩니다.</p>
+    </details>
+    <section aria-labelledby="list-heading">
+      <div class="library-heading">
+        <h2 id="list-heading">작품별 문항</h2>
+        <span id="progress"></span>
+        <progress id="meter" aria-label="전체 제출 진도"></progress>
+      </div>
+      <div class="filters">
+        <input id="search" type="search" placeholder="작품명, 작가, 회차 검색" aria-label="작품명, 작가, 회차 검색">
+        <select id="year" aria-label="학년도"><option value="">전체 학년도</option></select>
+        <div id="statuses" role="group" aria-label="학습 상태"></div>
+      </div>
+      <p id="count" role="status"></p>
+      <div id="work-list"></div>
+    </section>
+    <footer>학습 기록은 이 브라우저에만 저장됩니다. 브라우저 데이터를 삭제하면 기록도 사라집니다.</footer>
+  </main>
+  <header class="top-bar v2-top" hidden>
+    <a class="home-link" href="./">← 작품 목록</a>
     <div class="brand">
       <span class="brand-title" id="work-title">센토어의 국어 영역 2.0</span>
       <span class="brand-sub" id="work-sub"></span>
     </div>
-    <div class="actions">
+    <div class="actions" hidden>
       <button type="button" data-action="exportRecord">기록 내보내기</button>
-      <button type="button" data-action="reset">처음부터 다시 하기</button>
+      <button type="button" data-action="reset">다시 풀기</button>
     </div>
   </header>
 
   <nav id="bundle-bar" class="v2-bundle-bar" aria-label="유형 묶음 진행" hidden></nav>
 
-  <p id="next-step" class="v2-next" aria-live="polite"></p>
+  <p id="next-step" class="v2-next" aria-live="polite" hidden></p>
+  <p id="storage-warning" role="alert" hidden>이 브라우저에서는 기록이 저장되지 않습니다. 이동하기 전에 기록을 내보내세요.</p>
+  <p id="selection-feedback" role="status" hidden></p>
 
   <div id="load-message" class="study-resume v2-load" hidden></div>
 
